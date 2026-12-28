@@ -1,0 +1,226 @@
+= 1 | Mixed diagnostic and era identification | 1,2,3,4,5,6,7,8,9,10,11
+intro: Find out which eras you know well and where your points are going. Every missed question has a reason. Name the reason before you study.
+pair: Content gap | You did not know the person, law or event. Return to the concept map for that unit.
+pair: Source misread | You knew the topic but missed a clue in the quotation, map or table. Read the source line and date first.
+pair: Incomplete response | You gave an answer without explaining it. Add because and one specific fact.
+@mc 2.A | Which list places these eras in the correct order?
+*Gilded Age, Progressive Era, Roaring Twenties, Great Depression
+Progressive Era, Gilded Age, Great Depression, Roaring Twenties
+Gilded Age, Roaring Twenties, Progressive Era, Great Depression
+Roaring Twenties, Gilded Age, Progressive Era, Great Depression
+! The Gilded Age covers the late 1800s. Progressive reform followed, then the 1920s boom and the crash of 1929.
+@match 2.B | Match each year to its turning point.
+1898 => The United States gained overseas territories
+1929 => The stock market crashed
+1957 => The Soviet Union launched Sputnik
+1968 => Tet and two assassinations shook the nation
+~ The Homestead Act opened public land
+! The Homestead Act passed in 1862, before all four of these years.
+@mc 28.A | A letter from 1936 describes dirt covering the kitchen table each morning. Which era does the source come from?
+*Great Depression
+Progressive Era
+World War I
+Cold War
+! The date and the dust point to the Dust Bowl on the southern Plains.
+@scr 2.B | Choose one turning point from this course and explain one way it changed the United States.
+model: The attack on Pearl Harbor in 1941 brought the United States into World War II. Factories switched to war production, which ended mass unemployment.
+! Name the event, then explain a change that followed from it.
+
+= 2 | Founding ideas, industry and reform | 1,2,3
+intro: Connect ideas about rights and limited government to the problems of industrial America. The hardest skill here is explaining an effect fully.
+pair: Separation of powers | Each branch has its own job.
+pair: Checks and balances | One branch limits another, such as a veto or a court ruling.
+pair: Consumer protection | Laws that keep products safe and labels honest.
+pair: Antitrust | Laws that stop companies from destroying competition.
+pair: Individualism | A belief in relying on yourself.
+pair: Populism | A belief in political participation by ordinary people.
+@mc 26.A | Which statement explains an effect of cheap steel instead of only describing it?
+*Cheap steel let railroads lay more track, so farmers reached distant buyers.
+Cheap steel was produced by the Bessemer process.
+Cheap steel was a major product of Pittsburgh.
+Cheap steel was used during the late 1800s.
+! An effect tells what changed because of something else. The word so signals the link.
+@drop 19.B | When Congress overrides a veto, the [1] branch limits the [2] branch.
+1: *legislative / judicial / executive
+2: *executive / judicial / legislative
+! A veto belongs to the president. The override belongs to Congress.
+@mc 5.A | Which reform gave voters power to remove an elected official before the end of a term?
+*Recall
+Initiative
+Referendum
+Merit system
+! An initiative proposes a law, and a referendum decides on one.
+@scr 26.A | Explain two different effects of steel production on the United States in the late 1800s.
+model: Steel rails made railroads stronger, so goods could reach national markets. Steel frames held up taller buildings, so cities could grow upward as more people arrived.
+! The two effects must be different. Growth of trade and growth of cities count as two.
+
+= 3 | Imperialism and World War I | 4
+intro: Canal and naval questions were among the hardest on recent state tests. Use geography to explain power, trade and construction problems.
+pair: Mahan’s bases | Coaling stations that let a navy protect trade far from home.
+pair: Panama Canal | A shorter route that cut shipping time and let warships change oceans.
+pair: Causes of war in 1914 | Alliances, militarism, empire and nationalism in Europe.
+pair: Causes of U.S. entry in 1917 | Submarine attacks and the Zimmermann Telegram.
+pair: Big Stick | Threat of military force.
+pair: Dollar Diplomacy | Influence through investment.
+@mc 12.A | Why was controlling mosquitoes important to finishing the Panama Canal?
+*Mosquitoes spread diseases that killed and weakened workers.
+Mosquitoes destroyed the steel locks.
+Mosquitoes blocked ships from entering the harbor.
+Mosquitoes ruined crops needed for trade.
+! Yellow fever and malaria had helped defeat the earlier French effort.
+@ms 4.A | Which two benefits did the Panama Canal give the United States? Choose two.
+*Lower shipping costs between the coasts
+*Faster movement of warships between oceans
+Control of trade in Europe
+An end to the need for overseas bases
+! One benefit is economic and the other is military.
+@drop 15.D | During World War I, the military draft and lower [1] created a labor shortage. Many Black southerners moved [2] to fill factory jobs.
+1: *immigration / production / wages
+2: *north / to Europe / to Panama
+! The shortage opened jobs, and segregation and violence pushed people to leave the South.
+@scr 4.A | Explain one reason Alfred Thayer Mahan’s ideas encouraged the United States to gain territory in the Pacific.
+model: Mahan said a strong navy needed bases where ships could refuel. Islands such as Hawaii gave the navy harbors that helped protect trade with Asia.
+! Link the idea to a real place or action.
+
+= 4 | The 1920s and the New Deal | 5,6
+intro: Students often mix up causes of the Depression, effects of Prohibition and federal responses. Sort each fact before you answer.
+pair: Effect of Prohibition | Illegal sales, organized crime and less respect for the law.
+pair: Cause of the Depression | Speculation, bank failures, falling money supply and tariffs.
+pair: Relief | Help right away, such as CCC jobs.
+pair: Reform | Rules meant to prevent another crisis, such as the FDIC.
+pair: Hoover | Local and voluntary aid first.
+pair: Roosevelt | Direct federal programs.
+@mc 16.A | Which idea best describes Andrew Mellon’s tax policy?
+*Lower taxes encourage investment that creates jobs.
+Higher taxes on business pay for relief.
+Tariffs should replace all income taxes.
+Everyone should pay the same dollar amount.
+! Mellon expected business growth to spread benefits through the economy.
+@mc 19.B | Congress refused to add justices to the Supreme Court in 1937. Which principle were many members defending?
+*Independence of the judicial branch
+Freedom of the press
+Universal voting rights
+States’ power over trade
+! Critics said the plan would let the president control the Court.
+@match 16.E | Match each New Deal program to its purpose.
+FDIC => Protect bank deposits
+SEC => Set rules for the stock market
+CCC => Give young men conservation jobs
+~ Insure veterans’ home loans
+! Home loans for veterans came from the GI Bill in 1944.
+@scr 6.A | Explain one unintended effect of Prohibition.
+model: The law was meant to reduce crime, but it created an illegal market. Gangs earned money by selling alcohol and used violence to protect their business.
+! Unintended means the result was not what supporters wanted.
+
+= 5 | World War II and the Cold War | 7,8
+intro: Compare causes, goals and outcomes. Korea and Vietnam are easy to confuse because both involved a divided nation and containment.
+pair: Korea | Goal was to protect South Korea. Outcome was an armistice in 1953. The South survived.
+pair: Vietnam | Goal was to protect South Vietnam. U.S. forces left in 1973. The South fell in 1975.
+pair: HUAC | A House committee that investigated suspected communists.
+pair: McCarthy | A senator whose accusations led to his censure.
+pair: Gulf of Tonkin Resolution | Expanded presidential power in 1964.
+pair: War Powers Resolution | Limited presidential power in 1973.
+@mc 8.C | Why did China’s entry into the Korean War matter?
+*It pushed UN forces back and helped produce a stalemate.
+It ended the war within a week.
+It forced North Korea to surrender.
+It led the United States to leave South Korea.
+! Chinese troops entered after UN forces moved close to the Chinese border.
+@mc 7.A | Which action is an example of militarism in the 1930s?
+*Japan’s military leaders invaded China.
+Congress passed the Neutrality Acts.
+Britain accepted Lend-Lease aid.
+The United Nations wrote its charter.
+! Militarism puts military power at the center of national goals.
+@drop 8.E | Nixon’s policy of [1] shifted fighting to South Vietnamese troops. In [2], North Vietnamese forces captured Saigon.
+1: *Vietnamization / détente / containment
+2: *1975 / 1968 / 1964
+! U.S. withdrawal and the fall of Saigon were separate events.
+@scr 8.C | Compare the outcomes of the Korean War and the Vietnam War.
+model: Both wars were meant to contain communism. South Korea remained independent after the armistice, but South Vietnam fell to communist forces in 1975.
+! A comparison must mention both wars.
+
+= 6 | Civil rights and the Great Society | 9
+intro: Match each court case, law or program to what it did. The most common mistake is choosing something true that answers a different question.
+pair: Civil Rights Act of 1964 | Public places and employment.
+pair: 24th Amendment | No poll tax in federal elections.
+pair: Voting Rights Act of 1965 | Literacy tests and federal oversight of voting rules.
+pair: Medicare | Health insurance mainly for people 65 and older.
+pair: Medicaid | Health coverage for many people with low incomes.
+pair: Executive Order 9981 | Integration of the armed forces.
+@mc 17.D | Which program was designed to prepare young children from low-income families for school?
+*Head Start
+Medicare
+Job Corps
+GI Bill
+! Job Corps trained young adults for work.
+@mc 9.H | Why did George Wallace stand in a doorway at the University of Alabama in 1963?
+*To block the integration of the school
+To support a federal court order
+To open a new Head Start program
+To register students to vote
+! Wallace used his office to resist desegregation and stepped aside after federal action.
+@match 20.A | Match each case to its result.
+Plessy v. Ferguson => Allowed “separate but equal”
+Brown v. Board of Education => Rejected segregation in public schools
+Hernandez v. Texas => Protected Mexican Americans from exclusion on juries
+~ Allowed illegally seized evidence in court
+! Each ruling interpreted the 14th Amendment’s promise of equal protection.
+@scr 9.B | Explain how state laws limited the rights promised by the 15th Amendment.
+model: Southern states charged poll taxes and gave unfair literacy tests. These rules did not mention race, but officials used them to stop Black citizens from voting.
+! Name a law or rule, then explain how it blocked the right.
+
+= 7 | The 1970s to the present | 10,11
+intro: Three events with Iran and the Middle East cause the most confusion. Learn the action that defines each one.
+pair: Oil embargo, 1973 | Arab producers refused to sell oil after U.S. aid to Israel.
+pair: Iran hostage crisis, 1979–81 | Militants held 52 Americans for 444 days.
+pair: Iran-Contra, 1985–86 | Officials secretly sold arms to Iran and funded rebels in Nicaragua.
+pair: Push factor | Factory closings in the Rust Belt.
+pair: Pull factor | Jobs and lower costs in the Sun Belt.
+pair: Gulf War, 1991 | A coalition freed Kuwait.
+@mc 10.C | Which event involved a secret plan to fund rebels in Nicaragua?
+*Iran-Contra affair
+Iran hostage crisis
+Camp David Accords
+Oil embargo
+! Money from secret weapons sales went to the Contras, although Congress had banned the aid.
+@mc 17.E | A factory worker in Michigan opposed NAFTA in 1993. Which reason is most likely?
+*Employers might move production to Mexico.
+Imports would become too expensive.
+Farm exports would increase.
+Canada would leave the agreement.
+! Critics feared that lower wages in Mexico would draw jobs away.
+@drop 13.A | In the 1970s and 1980s, many people moved from the [1] to the [2] in search of work.
+1: *Rust Belt / Sun Belt / Great Plains
+2: *Sun Belt / Rust Belt / Northeast
+! Factory closings pushed workers out, and growing industries pulled them south and west.
+@scr 10.C | Explain how U.S. support for Israel in 1973 affected the American economy.
+model: Arab nations answered U.S. aid to Israel by refusing to sell oil to the United States. Fuel became scarce, so prices rose for gasoline and many other goods.
+! Show the chain from foreign policy to prices at home.
+
+= 8 | Mixed review and targeted corrections | 1,2,3,4,5,6,7,8,9,10,11
+intro: Return to the error types you named in Session 1. Work on the one that cost you the most points.
+pair: Content gap | Rebuild one branch of the concept map from memory. Then check it.
+pair: Source misread | Cover the choices. Say what the source shows in your own words.
+pair: Incomplete response | Write answer, because, evidence. Check for all three.
+@ms 18.B | Which two actions expanded the power or role of the federal government? Choose two.
+*The Social Security Act created national pensions.
+*The Voting Rights Act sent federal examiners to counties.
+The Supreme Court’s Plessy ruling supported state segregation laws.
+Local charities ran breadlines in 1931.
+! The first two created new federal duties. Plessy left segregation to the states, and charities were private.
+@match 5.C | Match each third party or candidate to an influence.
+Populist Party => Direct election of senators was later adopted
+Progressive Party of 1912 => Republican votes were split
+Ross Perot => Both parties gave more attention to debt
+~ Ended the Vietnam War
+! Third parties can affect ideas and results without winning.
+@mc 15.C | Which group of laws shows efforts to limit immigration?
+*Chinese Exclusion Act and National Origins Act
+Homestead Act and Pacific Railway Act
+Social Security Act and Medicare
+Title IX and the Civil Rights Act of 1964
+! Both laws used nationality to decide who could enter.
+@scr 9.I | Explain how one court case, law or protest expanded the rights of Americans.
+model: In Brown v. Board of Education, the Supreme Court ruled that separate public schools are inherently unequal. This removed the legal defense for school segregation.
+! Name the action, the group and the right that changed.
