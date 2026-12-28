@@ -4,7 +4,7 @@ file: Unit_5_The_Roaring_Twenties
 
 = 1 | Mass production and credit | 6B, 16A, 18C, 26C | https://www.loc.gov/collections/coolidge-consumerism/ https://www.senate.gov/about/powers-procedures/investigations/senate-investigates-the-teapot-dome-scandal.htm
 * photo | The Roaring Twenties
-img: assembly-line.jpg | Workers assemble cars along a moving line at a Ford plant. | Ford assembly line, 1913. | Ford assembly line 1913 Highland Park magneto
+img: assembly-line.jpg | Workers stand along a line and assemble car parts. | Ford assembly line, 1913. | https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg | Public domain in the U.S.
 Each worker here does one small task over and over. How might that change the time and money needed to build a car?
 > Today, explain how factories, tax policy and credit created a boom for many Americans.
 * text | The assembly line changed prices

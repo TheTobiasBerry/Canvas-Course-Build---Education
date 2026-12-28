@@ -87,8 +87,8 @@ Critics said charities had run out of money. They wanted the federal government 
 
 A city asks the president for federal money to feed unemployed families in 1931. Which reply fits Hoover’s philosophy?
 
-- A. The federal government will hire every unemployed worker.
-- B. Local charities and communities should lead relief efforts.
+- A. Local charities and communities should lead relief efforts.
+- B. The federal government will hire every unemployed worker.
 - C. Congress should guarantee pensions to all older Americans.
 - D. The government should take ownership of the banks.
 
@@ -96,7 +96,7 @@ A city asks the president for federal money to feed unemployed families in 1931.
 
 ## 11. Was the Dust Bowl natural?
 
-Hoover review. B matches his trust in local help. On the southern Plains, families faced a second disaster. What evidence of damage can you find in this photograph?
+Hoover review. A matches his trust in local help. On the southern Plains, families faced a second disaster. What evidence of damage can you find in this photograph?
 
 **Today, separate natural causes from human choices and explain how farming changed.**
 
@@ -135,15 +135,15 @@ Farmers were paid to use the new methods. Scientists later developed better irri
 Look again at the 1936 photograph from Oklahoma. A student wants to use it as evidence. Which claim does it support best?
 
 - A. Every farmer in Oklahoma moved to California.
-- B. Blowing soil made daily life on some farms difficult.
-- C. Drought was the only cause of the Dust Bowl.
+- B. Drought was the only cause of the Dust Bowl.
+- C. Blowing soil made daily life on some farms difficult.
 - D. New Deal programs ended the storms.
 
 **Choose one. What other source would you need to prove how much the harvest fell?**
 
 ## 16. What was new about the New Deal?
 
-Photograph review. B stays within what the picture shows. Roosevelt promised a “new deal” for Americans. In his first 100 days, Congress passed 15 major laws.
+Photograph review. C stays within what the picture shows. Roosevelt promised a “new deal” for Americans. In his first 100 days, Congress passed 15 major laws.
 
 **Today, sort New Deal programs by purpose and explain why some people opposed them.**
 
@@ -182,15 +182,15 @@ First Lady Eleanor Roosevelt traveled widely and reported what she saw. She push
 A business owner speaks against the New Deal in 1936. Which statement best fits that view?
 
 - A. The government should give every family a guaranteed income.
-- B. Federal programs interfere with free enterprise and expand government too far.
+- B. Banks should be owned by the government.
 - C. The New Deal does not spend enough on relief.
-- D. Banks should be owned by the government.
+- D. Federal programs interfere with free enterprise and expand government too far.
 
 **Choose one. Which answer sounds more like Huey Long?**
 
 ## 21. How much power should a president have?
 
-Opposition review. B fits a conservative critic. The New Deal made the federal government a part of daily life. Not every branch agreed with the change.
+Opposition review. D fits a conservative critic. The New Deal made the federal government a part of daily life. Not every branch agreed with the change.
 
 **Today, explain how the New Deal changed federal power and how the other branches answered.**
 

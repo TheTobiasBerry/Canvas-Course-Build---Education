@@ -100,7 +100,7 @@ Military review. D names a president acting through an order. On December 1, 195
 
 **Today, evaluate how local organizers turned one arrest into lasting change.**
 
-Image: Rosa Parks sits in the foreground with Martin Luther King Jr. behind her. Credit: Rosa Parks with Martin Luther King Jr., about 1955. National Archives.
+Image: A deputy takes the fingerprints of Rosa Parks as she stands beside him. Credit: Rosa Parks is fingerprinted during the bus boycott, Montgomery, February 1956.
 
 ## 12. The Montgomery Bus Boycott
 

@@ -6,7 +6,7 @@ World War I was supposed to end large wars. Twenty years later, dictators in Eur
 
 **Today, explain how aggression spread and how Roosevelt helped the Allies before the United States entered the war.**
 
-Image: Adolf Hitler and Benito Mussolini stand together in military uniform. Credit: Mussolini and Hitler, about 1940. National Archives.
+Image: Benito Mussolini and Adolf Hitler sit side by side in an open car as a crowd looks on. Credit: Mussolini and Hitler, about 1940. National Archives.
 
 ## 2. Why did dictators gain power?
 
@@ -53,7 +53,7 @@ Militarism review. C shows force used for land and resources. On December 7, 194
 
 **Today, explain how the attack turned the whole economy and population toward war.**
 
-Image: Smoke pours from a sinking battleship as a small boat pulls survivors from the water. Credit: USS West Virginia burning at Pearl Harbor, December 7, 1941. U.S. Navy.
+Image: Boats spray water on a burning battleship as black smoke rises behind its tall masts. Credit: USS West Virginia burning at Pearl Harbor, December 7, 1941. U.S. Navy, Library of Congress.
 
 ## 7. A nation mobilized
 

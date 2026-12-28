@@ -4,7 +4,7 @@ file: Unit_11_The_1990s_to_the_Present
 
 = 1 | A post-Soviet world | 2B, 11A, 26C, 27A, 27B | https://history.state.gov/milestones/1989-1992/gulf-war https://www.gps.gov/
 * photo | The 1990s to the Present
-img: gulf-war.jpg | Military jets fly above burning oil wells in the desert. | U.S. aircraft over burning oil wells in Kuwait, 1991. U.S. Air Force. | USAF F-16A F-15C F-15E Desert Storm burning oil wells Kuwait 1991
+img: gulf-war.jpg | Military jets fly above burning oil wells in the desert. | U.S. aircraft over burning oil wells in Kuwait, 1991. U.S. Air Force. | https://commons.wikimedia.org/wiki/File:USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg | Public domain in the U.S.
 In 1991 two events reshaped the world. A U.S.-led coalition won a war in the Persian Gulf, and the Soviet Union broke apart. The United States was now the only superpower.
 > Today, separate those events and explain how new technology changed work and daily life.
 * text | Why did the U.S. fight in the Gulf?
@@ -31,7 +31,7 @@ A car company installs robots that weld faster than workers can. Which effect is
 
 = 2 | Trade, elections and impeachment | 10D, 11C, 17E, 18C, 19B | https://www.oyez.org/cases/2000/00-949 https://www.archives.gov/electoral-college https://ustr.gov/
 * photo | Who gained from global trade?
-img: clinton.jpg | President Clinton speaks at a podium during an official event. | President Bill Clinton, 1993. Clinton Library. | Bill Clinton signing NAFTA 1993
+img: clinton.jpg | Bill Clinton smiles in front of an American flag. | President Bill Clinton, 1993. White House portrait. | https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg | Public domain in the U.S.
 Robotics review. B describes higher productivity. President Bill Clinton also faced a debate over trade. Would open borders for goods help American workers or hurt them?
 > Today, compare views on NAFTA and explain how third parties and a court case shaped elections.
 * text | The argument over NAFTA

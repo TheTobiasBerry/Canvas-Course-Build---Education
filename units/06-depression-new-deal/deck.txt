@@ -31,7 +31,7 @@ Four people spent money in 1928. Which one was speculating?
 
 = 2 | Unemployment and Hoover | 16C, 16D, 28B | https://hoover.archives.gov/ https://www.archives.gov/
 * photo | What did it mean to lose everything?
-img: breadline.jpg | A long line of men in coats and hats waits outside a building for free food. | Unemployed men outside a soup kitchen, Chicago, 1931. National Archives. | unemployed men queued outside depression soup kitchen Chicago Al Capone 1931
+img: breadline.jpg | A long line of men in coats and hats waits outside a building for free food. | Unemployed men outside a soup kitchen, Chicago, 1931. National Archives. | https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg | Public domain in the U.S.
 Speculation review. C shows borrowed money and a quick resale. By 1933, about one worker in four had no job. There was no national unemployment pay.
 > Today, trace how the crisis spread and compare two views of what government should do.
 * text | One loss led to another

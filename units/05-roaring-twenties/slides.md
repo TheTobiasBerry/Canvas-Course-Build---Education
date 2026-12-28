@@ -6,7 +6,7 @@ Each worker here does one small task over and over. How might that change the ti
 
 **Today, explain how factories, tax policy and credit created a boom for many Americans.**
 
-Image: Workers assemble cars along a moving line at a Ford plant. Credit: Ford assembly line, 1913.
+Image: Workers stand along a line and assemble car parts. Credit: Ford assembly line, 1913.
 
 ## 2. The assembly line changed prices
 
@@ -41,19 +41,19 @@ Scandal also hurt trust. Interior Secretary Albert Fall took bribes to lease gov
 Andrew Mellon believed high tax rates discouraged investment. Which result did he expect from tax cuts?
 
 - A. Government would spend more on social programs.
-- B. Businesses would invest more, produce more and hire more workers.
+- B. Imports would become cheaper than American goods.
 - C. Farmers would receive higher crop prices from the government.
-- D. Imports would become cheaper than American goods.
+- D. Businesses would invest more, produce more and hire more workers.
 
 **Choose one. Which later president’s tax ideas, still ahead this year, might sound similar?**
 
 ## 6. Who was welcome in the 1920s?
 
-Tax review. B describes Mellon’s theory. While the economy grew, many native-born Americans wanted fewer newcomers. In 1921, Congress set the first broad limits on European immigration.
+Tax review. D describes Mellon’s theory. While the economy grew, many native-born Americans wanted fewer newcomers. In 1921, Congress set the first broad limits on European immigration.
 
 **Today, connect fear after the war to laws that shut people out.**
 
-Image: Immigrants with bags and bundles wait in line at Ellis Island. Credit: Immigrants at Ellis Island, early 1900s. Library of Congress.
+Image: Women, men and officials wait in a crowded inspection hall behind a wire fence. Credit: Immigrants at Ellis Island, between 1907 and 1917. Library of Congress.
 
 ## 7. The first Red Scare
 
@@ -135,19 +135,19 @@ Change had limits. Employers paid women less and often fired them when they marr
 Langston Hughes wrote, “I, too, sing America.” Which effect of the Harlem Renaissance does this line show?
 
 - A. It ended segregation in northern cities.
-- B. It expressed Black identity and claimed a full place in American culture.
+- B. It created the first immigration quotas.
 - C. It persuaded most Black Americans to return to the South.
-- D. It created the first immigration quotas.
+- D. It expressed Black identity and claimed a full place in American culture.
 
 **Choose one. Which single word in the line does the most work?**
 
 ## 16. Did Prohibition work?
 
-Harlem review. B matches the word too, which claims a place. In 1920, the nation banned making and selling alcohol. Many people kept drinking.
+Harlem review. D matches the word “too,” which claims a place. In 1920, the nation banned making and selling alcohol. Many people kept drinking.
 
 **Today, explain the effects of Prohibition and the clash between modern and traditional values.**
 
-Image: Officials watch as men pour barrels of liquor into a sewer. Credit: Liquor poured into a sewer during Prohibition, New York, about 1921. Library of Congress.
+Image: Men tip a barrel of liquor into a sewer while two officials watch. Credit: Liquor poured into a sewer during Prohibition, New York, about 1921. Library of Congress.
 
 ## 17. Two effects of Prohibition
 

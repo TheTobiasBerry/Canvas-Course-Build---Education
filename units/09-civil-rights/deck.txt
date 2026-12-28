@@ -58,7 +58,7 @@ Which action is an example of a president using executive power to end segregati
 
 = 3 | Montgomery and nonviolent organizing | 9C, 9D, 22A, 25D, 28F | https://www.archives.gov/education/lessons/rosa-parks https://kinginstitute.stanford.edu/montgomery-bus-boycott
 * photo | How can ordinary people force change?
-img: parks.jpg | Rosa Parks sits in the foreground with Martin Luther King Jr. behind her. | Rosa Parks with Martin Luther King Jr., about 1955. National Archives. | Rosa Parks Martin Luther King 1955
+img: parks.jpg | A deputy takes the fingerprints of Rosa Parks as she stands beside him. | Rosa Parks is fingerprinted during the bus boycott, Montgomery, February 1956. | https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg | Public domain in the U.S.
 Military review. D names a president acting through an order. On December 1, 1955, Rosa Parks refused to give up her bus seat in Montgomery, Alabama. She was an experienced NAACP member.
 > Today, evaluate how local organizers turned one arrest into lasting change.
 * text | The Montgomery Bus Boycott
@@ -139,7 +139,7 @@ Use the Mississippi figures. Which statement goes no further than the evidence a
 
 = 6 | The Great Society | 17D, 25A | https://www.archives.gov/milestone-documents/medicare-and-medicaid-act https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-poverty-people.html
 * photo | Could government reduce poverty?
-img: medicare.jpg | President Johnson sits at a table signing a bill beside Harry Truman. | Johnson signs Medicare into law beside Harry Truman, July 30, 1965. LBJ Library. | Lyndon Johnson signing Medicare bill Harry Truman 1965
+img: medicare.jpg | President Johnson sits at a table signing a bill beside Harry Truman. | Johnson signs Medicare into law beside Harry Truman, July 30, 1965. LBJ Library. | https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Medicare_bill,_with_Harry_Truman,_July_30,_1965.jpg | Public domain in the U.S.
 Voting review. D stays within the evidence. President Johnson called his domestic plan the Great Society. It aimed to reduce poverty, improve schools and widen access to health care.
 > Today, match each program to the people it served and the change it was meant to produce.
 * text | The War on Poverty

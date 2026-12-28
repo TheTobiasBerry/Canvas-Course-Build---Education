@@ -1,12 +1,12 @@
 # Project status
 
-**Milestone.** All 11 units and the review module are built and packaged. Eleven slide photographs are still being sourced. After that, the next step belongs in a Canvas sandbox.
+**Milestone.** All 11 units and the review module are built, illustrated, packaged and checked locally. The next step belongs in a Canvas sandbox.
 
 | Unit | Deck and PDF | Photographs | Concept map | Five STAAR items with reasoning | Practice quiz | Secure test (private) | Canvas module |
 |---|---|---|---|---|---|---|---|
 | 8 | Approved, unchanged | Done | Done | Done | Done | Done | Built |
-| 9, 10, 11 | Done | See open items | Done | Done | Done | Done | Built |
-| 1 to 7 | Done | See open items | Done | Done | Done | Done | Built |
+| 9, 10, 11 | Done | Done | Done | Done | Done | Done | Built |
+| 1 to 7 | Done | Done | Done | Done | Done | Done | Built |
 | Review, 8 sessions | n/a | n/a | n/a | n/a | Done | n/a | Built |
 
 ## Rebuild
@@ -32,3 +32,6 @@ Local only, with `build/validate.py`. XML parses. Every link and file resolves. 
 
 ## Secure tests
 Source and QTI files live in `private/`, which Git ignores. They are delivered to the teacher directly and cannot be recovered from this repository.
+
+## Next action
+Import `dist/America_in_Motion_Canvas_Course.imscc` into an empty Canvas sandbox course. Record what changes, starting with the practice quizzes in New Quizzes. Update this file with the results.

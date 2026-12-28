@@ -4,7 +4,7 @@ file: Unit_7_World_War_II
 
 = 1 | Dictators and neutrality | 2B, 7A, 7B | https://www.archives.gov/milestone-documents/lend-lease-act https://history.state.gov/milestones/1921-1936/neutrality-acts
 * photo | World War II
-img: hitler-mussolini.jpg | Adolf Hitler and Benito Mussolini stand together in military uniform. | Mussolini and Hitler, about 1940. National Archives. | Hitler and Mussolini in Munich 1940 National Archives Eva Braun
+img: hitler-mussolini.jpg | Benito Mussolini and Adolf Hitler sit side by side in an open car as a crowd looks on. | Mussolini and Hitler, about 1940. National Archives. | https://commons.wikimedia.org/wiki/File:Hitler_and_Mussolini_June_1940.jpg | Public domain in the U.S.
 World War I was supposed to end large wars. Twenty years later, dictators in Europe and military leaders in Japan began taking land by force.
 > Today, explain how aggression spread and how Roosevelt helped the Allies before the United States entered the war.
 * text | Why did dictators gain power?
@@ -31,7 +31,7 @@ Which event best shows military leaders using force to gain resources and land?
 
 = 2 | Pearl Harbor and mobilization | 7A, 7F, 7G, 17A | https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan https://www.nps.gov/subjects/worldwarii/
 * photo | What brought the U.S. into the war?
-img: pearl-harbor.jpg | Smoke pours from a sinking battleship as a small boat pulls survivors from the water. | USS West Virginia burning at Pearl Harbor, December 7, 1941. U.S. Navy. | USS West Virginia Pearl Harbor burning small boat rescue 1941
+img: pearl-harbor.jpg | Boats spray water on a burning battleship as black smoke rises behind its tall masts. | USS West Virginia burning at Pearl Harbor, December 7, 1941. U.S. Navy, Library of Congress. | https://www.loc.gov/pictures/item/2017871934/ | No known restrictions on publication
 Militarism review. C shows force used for land and resources. On December 7, 1941, Japan attacked the U.S. fleet in Hawaii. More than 2,400 Americans died.
 > Today, explain how the attack turned the whole economy and population toward war.
 * text | A nation mobilized

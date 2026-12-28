@@ -31,7 +31,7 @@ Voters remove a mayor who ignored their needs and choose a new one. Which idea f
 
 = 2 | Constitution and limits on power | 1A, 19B, 31A | https://www.archives.gov/founding-docs/constitution-transcript
 * photo | How do you limit a government?
-img: constitution-signing.jpg | George Washington stands above delegates gathered to sign the Constitution. | Scene at the Signing of the Constitution. Howard Chandler Christy, 1940. | Howard Chandler Christy Scene at the Signing of the Constitution
+img: constitution-signing.jpg | George Washington stands above delegates gathered to sign the Constitution. | Scene at the Signing of the Constitution. Howard Chandler Christy, 1940. | https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg | Public domain in the U.S.
 Declaration review. D fits because voters give power and can take it away. In 1787, delegates had to build a government strong enough to work and too limited to become a tyranny.
 > Today, trace how each branch gets power and how the others can stop it.
 * text | Separation of powers
@@ -58,7 +58,7 @@ The Supreme Court rules that a law passed by Congress and signed by the presiden
 
 = 3 | Bill of Rights and the states | 1A, 1B, 20A | https://www.archives.gov/founding-docs/bill-of-rights-transcript https://www.oyez.org/cases/1960/236
 * photo | Why add a Bill of Rights?
-img: bill-of-rights.jpg | A large handwritten parchment lists the proposed amendments to the Constitution. | Bill of Rights, 1789. National Archives. | Bill of Rights original parchment National Archives 1789 Pg1of1
+img: bill-of-rights.jpg | A large handwritten parchment lists the proposed amendments to the Constitution. | Bill of Rights, 1789. National Archives. | https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg | Public domain in the U.S.
 Checks review. A is correct because a court stops a law made by the other two branches. Many Americans in 1787 still wanted their rights written down.
 > Today, explain what the first ten amendments protect and how they came to limit the states.
 * text | A promise that won support

@@ -41,15 +41,15 @@ Later reformers held the country to its own words. In 1852, Frederick Douglass a
 Voters remove a mayor who ignored their needs and choose a new one. Which idea from the Declaration does this show most clearly?
 
 - A. Unalienable rights
-- B. Consent of the governed
+- B. Loyalty to a monarch
 - C. Taxation without representation
-- D. Loyalty to a monarch
+- D. Consent of the governed
 
 **Choose one. Restate the idea in your own words before you explain the match.**
 
 ## 6. How do you limit a government?
 
-Declaration review. B fits because voters give power and can take it away. In 1787, delegates had to build a government strong enough to work and too limited to become a tyranny.
+Declaration review. D fits because voters give power and can take it away. In 1787, delegates had to build a government strong enough to work and too limited to become a tyranny.
 
 **Today, trace how each branch gets power and how the others can stop it.**
 
@@ -87,16 +87,16 @@ Try the math. The House has 435 voting members and the Senate has 100. If everyo
 
 The Supreme Court rules that a law passed by Congress and signed by the president violates the Constitution. Which description is correct?
 
-- A. The legislative branch checks the judicial branch.
+- A. The judicial branch checks the legislative and executive branches.
 - B. The executive branch checks the legislative branch.
-- C. The judicial branch checks the legislative and executive branches.
+- C. The legislative branch checks the judicial branch.
 - D. The states check the federal government.
 
 **Choose one. Name the branch that acts first, then the branches whose action is stopped.**
 
 ## 11. Why add a Bill of Rights?
 
-Checks review. C is correct because a court stops a law made by the other two branches. Many Americans in 1787 still wanted their rights written down.
+Checks review. A is correct because a court stops a law made by the other two branches. Many Americans in 1787 still wanted their rights written down.
 
 **Today, explain what the first ten amendments protect and how they came to limit the states.**
 

@@ -53,7 +53,7 @@ Robotics review. B describes higher productivity. President Bill Clinton also fa
 
 **Today, compare views on NAFTA and explain how third parties and a court case shaped elections.**
 
-Image: President Clinton speaks at a podium during an official event. Credit: President Bill Clinton, 1993. Clinton Library.
+Image: Bill Clinton smiles in front of an American flag. Credit: President Bill Clinton, 1993. White House portrait.
 
 ## 7. The argument over NAFTA
 
@@ -87,20 +87,20 @@ The 2000 election came down to Florida. In Bush v. Gore, the Supreme Court stopp
 
 A union leader speaks against NAFTA in 1993. Which statement would most likely appear in the speech?
 
-- A. Consumers will pay less for imported products.
+- A. Employers will move jobs to places with lower wages.
 - B. Farmers will sell more grain in Mexico.
-- C. Employers will move jobs to places with lower wages.
+- C. Consumers will pay less for imported products.
 - D. Canada will stop trading with the United States.
 
 **Choose one. Which two statements would a supporter use instead?**
 
 ## 11. How did one morning change policy?
 
-Trade review. C states the critics’ main fear. This photograph shows New York six months before the attacks of September 11, 2001.
+Trade review. A states the critics’ main fear. This photograph shows New York six months before the attacks of September 11, 2001.
 
 **Today, explain how the attacks led to wars abroad and a debate about rights at home.**
 
-Image: An aerial view shows the twin towers rising above lower Manhattan. Credit: World Trade Center, March 2001. Photo by Jeffmock.
+Image: An aerial view shows the twin towers rising above lower Manhattan. Credit: World Trade Center, March 2001. Photo by Jeffmock, CC BY-SA 3.0.
 
 ## 12. September 11, 2001
 
@@ -135,19 +135,19 @@ In a separate crisis, Hurricane Katrina struck the Gulf Coast in August 2005. Le
 A citizen opposes the PATRIOT Act at a public meeting. Which statement best shows the constitutional concern?
 
 - A. The law will raise the price of imported goods.
-- B. The government may search private records without enough cause.
+- B. Congress has no power to create a new department.
 - C. The law does not let the military fight overseas.
-- D. Congress has no power to create a new department.
+- D. The government may search private records without enough cause.
 
 **Choose one. How would a supporter of the law respond? State that view fairly first.**
 
 ## 16. Why was the 2008 election historic?
 
-Rights review. B raises a Fourth Amendment concern. In 2008, voters chose the first African American president during the worst financial crisis since the 1930s.
+Rights review. D raises a Fourth Amendment concern. In 2008, voters chose the first African American president during the worst financial crisis since the 1930s.
 
 **Today, trace the causes of the recession and compare policy views fairly.**
 
-Image: Barack Obama takes the oath of office with his hand raised beside Michelle Obama. Credit: Barack Obama takes the oath of office, January 20, 2009. Department of Defense.
+Image: Barack Obama smiles with folded arms in the Oval Office. Credit: President Barack Obama, December 2012. Pete Souza, White House.
 
 ## 17. How did the Great Recession begin?
 
