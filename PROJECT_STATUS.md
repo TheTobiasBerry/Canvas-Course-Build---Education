@@ -22,11 +22,23 @@ Teachers edit `deck.txt`, `concept-map.txt`, `practice.txt`, `staar.txt` and `re
 ## Tests run
 Local only, with `build/validate.py`. XML parses. Every link and file resolves. Images have alt text. Headings are in order. Every TEKS audit placement appears in a deck. Every slide photograph has a file, a source record and reuse terms. No secure item or private text is in the package. Every slide was viewed as an image. All 54 Canvas pages fit a 390-pixel phone screen without sideways scrolling.
 
-**Not tested.** Canvas import, Student View, New Quizzes migration and the official TEKS text.
+**Not tested.** Canvas import, Student View, and New Quizzes migration.
 
 **Canva.** On December 28, 2026, the ten new decks were imported into the teacher's Canva account as editable presentations. All ten slide counts match the PowerPoint files (265 slides). A visual check of 25 slides, at least two per deck, found the layout, fonts and photographs intact. The other 240 were not viewed in Canva. The existing Unit 8 Canva deck was not changed.
 
 **Item bank test.** `build/item_bank.py` writes two files to `dist/item-bank-test/`. Both hold the same five Unit 9 practice questions. Test A (QTI 2.1) carries a TEKS tag on each question and has no explanations. Test B (QTI 1.2) keeps explanations and shows TEKS codes in titles only. Instructure's public QTI reader (`qti` gem 2.33.0) read both files, the 120 course questions and the 110 secure questions without errors. That is not a Canvas import. It is unknown whether Canvas turns the TEKS data into item bank tags. Next step for this work: import both files, check the Tags and Metadata field, then build the full banks in the format that works.
+
+**STAAR item banks (private).** All obtainable released questions are in 11 unit banks: 880 questions from 2013, 2015 to 2019, 2021 to 2026, the practice test and the item sampler. The 2014 form was not found and no 2020 test was given. TEA questions and images stay in `private/` and go to the teacher directly. Set A (QTI 2.1) carries a TEKS tag on each question. Set B (QTI 1.2) carries explanations. Local checks: all XML parses, every picture resolves, no duplicate questions, and both sets were read by the `qti` gem with 880 items each. All 256 TEKS codes for 2023 to 2026 match TEA's answer keys. No bank has been imported into Canvas.
+
+## Content gaps found on December 28, 2026
+A check of the slide PDFs against the names in the official TEKS found these missing from every deck. The official codes themselves all have a lesson.
+- 11.D multinational corporations (required wording)
+- 23.A Billy Graham, Sandra Day O'Connor and Hillary Clinton (examples in the standard)
+- 24.B Tin Pan Alley and the Beat Generation (examples)
+- 14.B National Park System (example), 26.A computers (example), 31.A caucuses (example)
+- 3.B entrepreneurship (example)
+
+Adding these means editing the decks and importing the changed decks into Canva again.
 
 ## Notes for the teacher
 - Four short constructed response items have no public rationale. Their pages say that the sample answer is ours.
