@@ -1,0 +1,59 @@
+unit: 8
+title: Cold War and Vietnam completed concept map
+question: How did containment shape U.S. decisions abroad and life at home?
+alt: A concept map with two bands. The upper band follows Berlin, Korea, Cuba and Vietnam from the threat to the U.S. choice and the outcome. The lower band shows the Red Scare, defense spending, science education and public opinion at home. A full text version follows the image.
+bands:
+  - {row: 0, label: Decisions abroad}
+  - {row: 3, label: "Life at home. The same rivalry changed work, school, culture and politics."}
+nodes:
+  - {id: berlin, col: 0, row: 0, title: "Berlin, 1948–49", detail: "The Soviets blocked road, rail and canal routes into West Berlin."}
+  - {id: korea, col: 1, row: 0, title: "Korea, 1950–53", detail: "North Korean troops crossed the 38th parallel and invaded South Korea."}
+  - {id: cuba, col: 2, row: 0, title: "Cuba, 1962", detail: "U.S. photographs revealed Soviet nuclear missile sites in Cuba."}
+  - {id: vietnam, col: 3, row: 0, title: "Vietnam, 1964–75", detail: "Leaders feared a communist victory would spread. This prediction was the domino theory."}
+  - {id: airlift, col: 0, row: 1, title: Berlin Airlift, detail: "Allied crews flew in food and fuel and avoided a ground battle."}
+  - {id: limited, col: 1, row: 1, title: Limited war, detail: "A U.S.-led UN force fought back. China entered after UN troops moved north."}
+  - {id: quarantine, col: 2, row: 1, title: Naval quarantine, detail: "Kennedy blocked weapons shipments and left time to negotiate."}
+  - {id: tonkin, col: 3, row: 1, title: "Gulf of Tonkin Resolution, 1964", detail: "Congress gave Johnson broad authority to use force without declaring war."}
+  - {id: berlinout, col: 0, row: 2, title: West Berlin held, detail: "The blockade ended in May 1949. NATO formed the same year."}
+  - {id: koreaout, col: 1, row: 2, title: South Korea survived, detail: "The 1953 armistice stopped the fighting. The peninsula stayed divided."}
+  - {id: cubaout, col: 2, row: 2, title: Missiles removed, detail: "The U.S. pledged not to invade Cuba and privately agreed to remove missiles from Turkey."}
+  - {id: vietout, col: 3, row: 2, title: South Vietnam fell, detail: "Vietnamization shifted fighting to the South. U.S. forces left in 1973. Saigon fell in 1975."}
+  - {id: fear, col: 0, row: 3, kind: home, title: Fear of communism at home, detail: "Soviet power and a communist victory in China in 1949 raised suspicion."}
+  - {id: spending, col: 1, row: 3, kind: home, title: Defense spending, detail: "Military contracts brought work to factories, suppliers and nearby shops."}
+  - {id: sputnik, col: 2, row: 3, kind: home, title: "Sputnik, 1957", detail: "The first artificial satellite made Americans worry about Soviet rockets."}
+  - {id: tet, col: 3, row: 3, kind: home, title: "Tet Offensive, 1968", detail: "Attackers lost most ground they took. Television coverage challenged claims of progress."}
+  - {id: redscare, col: 0, row: 4, kind: home, title: Red Scare, detail: "HUAC investigated in the House. Senator McCarthy made accusations with little proof."}
+  - {id: jobs, col: 1, row: 4, kind: home, title: Towns tied to contracts, detail: "Local jobs grew when orders rose and shrank when orders fell."}
+  - {id: ndea, col: 2, row: 4, kind: home, title: Science and space, detail: "NASA and the National Defense Education Act began in 1958. Apollo 11 landed in 1969."}
+  - {id: dissent, col: 3, row: 4, kind: home, title: Protest and new voices, detail: "Antiwar protest grew. Tinker protected student speech. The 26th Amendment protected voting at 18."}
+  - {id: culture, col: 0, row: 5, kind: home, title: Culture pushed back, detail: "Arthur Miller’s play The Crucible warned how accusations spread."}
+  - {id: detente, col: 2, row: 5, kind: home, title: Détente, detail: "By 1972 Nixon eased tension with the USSR through SALT I and reopened contact with China."}
+  - {id: warpowers, col: 3, row: 5, kind: home, title: "War Powers Resolution, 1973", detail: "Presidents must report within 48 hours. Forces generally leave in 60 days without approval from Congress."}
+links:
+  - {from: question, to: berlin, label: was first tested in}
+  - {from: question, to: korea, label: faced an invasion in}
+  - {from: question, to: cuba, label: faced a nuclear threat in}
+  - {from: question, to: vietnam, label: reached its limits in}
+  - {from: berlin, to: airlift, label: Truman chose the}
+  - {from: korea, to: limited, label: Truman sent troops to fight a}
+  - {from: cuba, to: quarantine, label: Kennedy chose a}
+  - {from: vietnam, to: tonkin, label: led Congress to pass the}
+  - {from: airlift, to: berlinout, label: kept supplies moving until}
+  - {from: limited, to: koreaout, label: "ended in a stalemate, but"}
+  - {from: quarantine, to: cubaout, label: led to a settlement with}
+  - {from: tonkin, to: vietout, label: "allowed escalation, yet"}
+  - {from: airlift, to: limited, label: supplies alone could not stop an invasion}
+  - {from: koreaout, to: cubaout, label: both ended short of total war}
+  - {from: fear, to: redscare, label: grew into the}
+  - {from: redscare, to: culture, label: inspired criticism as}
+  - {from: spending, to: jobs, label: made}
+  - {from: sputnik, to: ndea, label: pushed Congress to fund}
+  - {from: ndea, to: detente, label: competition later gave way to}
+  - {from: tet, to: dissent, label: widened the credibility gap and fed}
+  - {from: dissent, to: warpowers, label: "helped push Congress to pass the"}
+synthesis: >-
+  Containment had one goal, which was to stop communism from spreading to more countries. Leaders used different
+  tools to reach it. An airlift worked in Berlin and troops preserved South Korea. A quarantine and a private bargain ended
+  the Cuban crisis. In Vietnam, years of escalation did not save the U.S.-backed government. The same rivalry
+  changed life at home through suspicion, defense jobs and science education. Distrust over Vietnam led Congress
+  to limit how long a president can fight without its approval.
