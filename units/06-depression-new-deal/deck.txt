@@ -112,7 +112,7 @@ A business owner speaks against the New Deal in 1936. Which statement best fits 
 
 = 5 | Courts and federal power | 18A, 18B, 19B | https://www.fjc.gov/history/timeline/fdrs-court-packing-plan https://www.archives.gov/
 * photo | How much power should a president have?
-img: fdr-signing.jpg | Franklin Roosevelt signs a bill at his desk as lawmakers stand behind him. | Roosevelt signs the Social Security Act, August 14, 1935. Library of Congress. | Franklin Roosevelt signing Social Security Act 1935
+img: fdr-signing.jpg | Franklin Roosevelt signs a bill at his desk as lawmakers stand behind him. | Roosevelt signs the Social Security Act, August 14, 1935. Library of Congress. | https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg | No known restrictions on publication
 Opposition review. D fits a conservative critic. The New Deal made the federal government a part of daily life. Not every branch agreed with the change.
 > Today, explain how the New Deal changed federal power and how the other branches answered.
 * text | The federal role grew

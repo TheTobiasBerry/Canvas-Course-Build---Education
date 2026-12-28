@@ -40,8 +40,8 @@ In 1892, a mob destroyed her Memphis newspaper office. She continued her work fr
 
 A reformer wants people to know that a company sells spoiled milk. Which action would a muckraker most likely take?
 
-- A. Buy the company and close it
-- B. Investigate and publish the findings in a magazine
+- A. Investigate and publish the findings in a magazine
+- B. Buy the company and close it
 - C. Ask workers to accept lower pay
 - D. Run for president
 
@@ -49,7 +49,7 @@ A reformer wants people to know that a company sells spoiled milk. Which action 
 
 ## 6. What was in the food?
 
-Muckraker review. B describes an investigation. In 1906, Upton Sinclair’s novel The Jungle described filthy meatpacking plants. Readers were horrified.
+Muckraker review. A describes an investigation. In 1906, Upton Sinclair’s novel The Jungle described filthy meatpacking plants. Readers were horrified.
 
 **Today, separate laws that protect consumers from laws that protect competition.**
 
@@ -87,8 +87,8 @@ Supporters replied that unsafe food also had a cost. Families paid with sickness
 
 The Pure Food and Drug Act and the Meat Inspection Act were both passed in 1906. What was their main purpose?
 
-- A. To raise money for the military
-- B. To protect the public from unsafe and mislabeled products
+- A. To protect the public from unsafe and mislabeled products
+- B. To raise money for the military
 - C. To break up large railroad companies
 - D. To give workers higher wages
 
@@ -96,7 +96,7 @@ The Pure Food and Drug Act and the Meat Inspection Act were both passed in 1906.
 
 ## 11. Who should protect the land?
 
-Food safety review. B protects the public. Roosevelt also wanted to protect land and water. He protected about 230 million acres of public land.
+Food safety review. A protects the public. Roosevelt also wanted to protect land and water. He protected about 230 million acres of public land.
 
 **Today, compare ideas about public land and solve an irrigation problem.**
 
@@ -135,15 +135,15 @@ Use five steps. Name the problem. Gather information. Compare options. Choose on
 Before 1902, few private companies would pay for large dams in dry regions. Which effect did federal projects have?
 
 - A. They ended farming in the West.
-- B. They allowed agriculture and towns to expand in dry areas.
+- B. They stopped people from using rivers.
 - C. They moved most farms to the East Coast.
-- D. They stopped people from using rivers.
+- D. They allowed agriculture and towns to expand in dry areas.
 
 **Choose one. Why might a private company refuse to build the dam?**
 
 ## 16. How could voters gain more power?
 
-Irrigation review. B is the direct effect. Reformers also believed that party bosses and big business controlled lawmakers.
+Irrigation review. D is the direct effect. Reformers also believed that party bosses and big business controlled lawmakers.
 
 **Today, explain how voters gained new tools and why Congress began to tax incomes.**
 
@@ -181,8 +181,8 @@ Wilson and Congress soon passed a lower tariff, a new income tax and the Federal
 
 Before 1913, the federal government depended heavily on tariffs, which raised prices for everyone. Which reason best explains support for a graduated income tax?
 
-- A. It asked people with higher incomes to pay a larger share.
-- B. It ended all federal spending.
+- A. It ended all federal spending.
+- B. It asked people with higher incomes to pay a larger share.
 - C. It charged every person the same dollar amount.
 - D. It gave state legislatures power to choose senators.
 
@@ -190,7 +190,7 @@ Before 1913, the federal government depended heavily on tariffs, which raised pr
 
 ## 21. How did women win the vote?
 
-Tax review. A describes a progressive tax. Women had demanded the vote since 1848. This parade took place one day before Wilson’s inauguration.
+Tax review. B describes a progressive tax. Women had demanded the vote since 1848. This parade took place one day before Wilson’s inauguration.
 
 **Today, compare strategies for changing the Constitution and ask who was still left out.**
 

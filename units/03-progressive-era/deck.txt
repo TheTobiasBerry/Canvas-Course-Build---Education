@@ -58,7 +58,7 @@ The Pure Food and Drug Act and the Meat Inspection Act were both passed in 1906.
 
 = 3 | Conservation and reclamation | 14B, 26B, 31B | https://www.nps.gov/articles/npshistory-origins.htm https://www.usbr.gov/history/
 * photo | Who should protect the land?
-img: tr-muir.jpg | Theodore Roosevelt and John Muir stand on a rock high above Yosemite Valley. | Theodore Roosevelt and John Muir at Yosemite, 1903. Library of Congress. | Theodore Roosevelt John Muir Glacier Point Yosemite 1903
+img: tr-muir.jpg | Theodore Roosevelt and John Muir stand on a rock high above Yosemite Valley. | Theodore Roosevelt and John Muir at Yosemite, 1903. Library of Congress. | https://commons.wikimedia.org/wiki/File:Muir_and_Roosevelt_restored.jpg | No known restrictions on publication
 Food safety review. A protects the public. Roosevelt also wanted to protect land and water. He protected about 230 million acres of public land.
 > Today, compare ideas about public land and solve an irrigation problem.
 * compare | Preserve it or manage it?

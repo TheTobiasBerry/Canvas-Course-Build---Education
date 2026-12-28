@@ -41,19 +41,19 @@ The Court said separate facilities were legal if they were equal. States then us
 A student must explain one way Plessy v. Ferguson affected African Americans. Which response gives a cause and its effect?
 
 - A. Plessy was a Supreme Court case about a train in 1896.
-- B. Plessy ended segregation in railroad cars across the South.
-- C. Plessy allowed separate facilities, so states could legally send Black children to poorly funded schools.
+- B. Plessy allowed separate facilities, so states could legally send Black children to poorly funded schools.
+- C. Plessy ended segregation in railroad cars across the South.
 - D. Plessy gave African Americans the right to vote.
 
 **Choose one. Then underline the word that connects the cause to the effect.**
 
 ## 6. Who had the power to end segregation?
 
-Plessy review. C is strongest because the word so links the ruling to unequal schools. Look at the soldiers. Why would students need them to enter a school?
+Plessy review. B is strongest because the word “so” links the ruling to unequal schools. Look at the signs in this protest. Why would nine Black students need protection to enter a school?
 
 **Today, compare how a president, the courts and a governor used government power.**
 
-Image: Soldiers escort Black students up the steps of Central High School. Credit: Soldiers escort the Little Rock Nine, September 1957. U.S. Army.
+Image: White protesters hold U.S. flags and signs against integration in front of the Arkansas State Capitol. Credit: Protest against integration, Little Rock, 1959. John T. Bledsoe, Library of Congress.
 
 ## 7. Truman integrated the armed forces
 
@@ -88,15 +88,15 @@ President Eisenhower sent the 101st Airborne Division and placed the state’s G
 Which action is an example of a president using executive power to end segregation in the military?
 
 - A. The Supreme Court decided Brown v. Board of Education.
-- B. Truman issued Executive Order 9981.
+- B. The NAACP filed a lawsuit against a school district.
 - C. Congress passed the Civil Rights Act of 1964.
-- D. The NAACP filed a lawsuit against a school district.
+- D. Truman issued Executive Order 9981.
 
 **Three choices expanded civil rights in some way. What clue in the question rules out the others?**
 
 ## 11. How can ordinary people force change?
 
-Military review. B names a president acting through an order. On December 1, 1955, Rosa Parks refused to give up her bus seat in Montgomery, Alabama. She was an experienced NAACP member.
+Military review. D names a president acting through an order. On December 1, 1955, Rosa Parks refused to give up her bus seat in Montgomery, Alabama. She was an experienced NAACP member.
 
 **Today, evaluate how local organizers turned one arrest into lasting change.**
 
@@ -230,14 +230,14 @@ Use the Mississippi figures. Which statement goes no further than the evidence a
 
 - A. Every eligible Black citizen in Mississippi voted in 1967.
 - B. Racism ended after the Voting Rights Act.
-- C. Black voter registration rose sharply after federal enforcement began.
-- D. The 24th Amendment caused all of the increase.
+- C. The 24th Amendment caused all of the increase.
+- D. Black voter registration rose sharply after federal enforcement began.
 
 **Registration makes voting possible. Why is it different from turnout?**
 
 ## 26. Could government reduce poverty?
 
-Voting review. C stays within the evidence. President Johnson called his domestic plan the Great Society. It aimed to reduce poverty, improve schools and widen access to health care.
+Voting review. D stays within the evidence. President Johnson called his domestic plan the Great Society. It aimed to reduce poverty, improve schools and widen access to health care.
 
 **Today, match each program to the people it served and the change it was meant to produce.**
 
@@ -276,19 +276,19 @@ Millions of older Americans gained hospital coverage. Critics argued that the pr
 A question asks for one direct result of Great Society legislation. Which answer fits?
 
 - A. Banks received federal insurance on deposits.
-- B. Older Americans gained access to health insurance.
-- C. Women won the right to vote.
+- B. Women won the right to vote.
+- C. Older Americans gained access to health insurance.
 - D. States were required to integrate the armed forces.
 
 **Sort the wrong answers. Which one belongs to the New Deal? Which to a 1920 amendment? Which was a president’s order?**
 
 ## 31. Who else organized for equal rights?
 
-Great Society review. B describes Medicare. In the same years, farmworkers, women and Native Americans built movements of their own.
+Great Society review. C describes Medicare. In the same years, farmworkers, women and Native Americans built movements of their own.
 
 **Today, connect each group’s problem to its strategy and result.**
 
-Image: Cesar Chavez stands outdoors holding folded papers. Credit: Cesar Chavez at a farmworkers’ rally, Delano, California, 1972.
+Image: Cesar Chavez stands outdoors holding folded papers. Credit: Cesar Chavez, Delano, California, 1972. Photo by Joel Levine, CC BY 3.0.
 
 ## 32. Farmworkers used a national boycott
 
@@ -335,7 +335,7 @@ Farmworker review. A turned shoppers into allies. By 1968, major laws had passed
 
 **Today, compare strategies and judge which changes lasted.**
 
-Image: Rows of people march with signs after the assassination of Martin Luther King Jr. Credit: Demonstration after King’s assassination, April 1968. Library of Congress.
+Image: Marchers fill a city street and carry signs. Credit: Poor People’s March, Washington, June 1968. Warren Leffler, Library of Congress.
 
 ## 37. King and the Black Panthers
 

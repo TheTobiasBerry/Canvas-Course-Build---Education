@@ -85,7 +85,7 @@ A question asks for one way cheaper steel changed the economy. Which answer expl
 
 = 4 | Labor and strikes | 3B, 3C, 28D | https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/rise-of-industrial-america-1876-1900/work-in-late-19th-century/ https://www.archives.gov/education/lessons/hine-photos
 * photo | Why did workers organize?
-img: spinner.jpg | A young girl stands between long rows of spinning machines in a cotton mill. | Sadie Pfeifer, a cotton mill worker, 1908. Lewis Hine, National Archives. | Lewis Hine Sadie Pfeifer cotton mill spinner Lancaster South Carolina
+img: spinner.jpg | A small girl stands beside a long row of spinning machines in a cotton mill. | Sadie Pfeifer, Lancaster, South Carolina, 1908. Lewis Hine, Library of Congress. | https://www.loc.gov/item/2018674894/ | No known restrictions on publication
 Steel review. A shows a cause and an effect. The same growth depended on workers like this child. How does her height compare with the machine?
 > Today, explain why workers formed unions and test the reliability of accounts of a strike.
 * text | Work in the new factories
@@ -166,7 +166,7 @@ Reformers were surprised that many immigrants voted for corrupt bosses. Which re
 
 = 7 | Farmers, money and Populism | 3B, 5C, 21A | https://www.archives.gov/ https://www.loc.gov/item/98502888/
 * photo | Why were farmers angry?
-img: bryan.jpg | A colorful campaign poster shows William Jennings Bryan, his family and the words of a famous speech. | William Jennings Bryan campaign poster, 1896. Library of Congress. | William Jennings Bryan 1896 campaign poster Library of Congress
+img: bryan.jpg | A colorful campaign poster shows William Jennings Bryan, his family and the words of a famous speech. | William Jennings Bryan campaigns for president, October 1896. Library of Congress. | https://www.loc.gov/pictures/item/2001697076/ | No known restrictions on publication
 Machine review. D explains the exchange. Farmers had a different problem. They grew more food than ever, yet many sank into debt.
 > Today, explain how prices and railroad rates led farmers to build a political movement.
 * text | A squeeze from both sides

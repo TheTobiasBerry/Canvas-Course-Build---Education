@@ -85,7 +85,7 @@ Eisenhower wrote that he visited the camp to be able to give firsthand evidence 
 
 = 4 | The Pacific and atomic weapons | 7B, 7C, 7D, 7E | https://www.archives.gov/education/lessons/ https://www.trumanlibrary.gov/library/online-collections/decision-to-drop-atomic-bomb
 * photo | How was the war in the Pacific won?
-img: iwo-jima.jpg | Marines raise a U.S. flag on a rocky hilltop. | Marines raise the flag on Iwo Jima, February 23, 1945. National Archives. | Raising the Flag on Iwo Jima Louis Lowery first flag 1945 Marines
+img: iwo-jima.jpg | Marines lie flat against a dark slope as smoke rises from the mountain ahead. | Marines land on Iwo Jima, February 19, 1945. Bob Campbell, Library of Congress. | https://www.loc.gov/pictures/item/94500217/ | No known restrictions on publication
 Evidence review. C matches his stated purpose. In the Pacific, Allied forces crossed thousands of miles of ocean to reach Japan.
 > Today, trace the island campaign and evaluate Truman’s decision to use the atomic bomb.
 * text | From Bataan to Midway
@@ -112,8 +112,8 @@ Historians still debate the atomic bombings. Which statement best supports the a
 
 = 5 | Rights at home and a new world order | 7B, 7C, 7G, 18B | https://www.archives.gov/milestone-documents/executive-order-9066 https://www.oyez.org/cases/1940-1955/323us214
 * photo | Whose rights were taken away?
-img: incarceration.jpg | A family with tags on their coats waits beside their luggage. | The Mochida family awaits removal, Hayward, California, 1942. Dorothea Lange, National Archives. | Dorothea Lange Mochida family Hayward California 1942
-Truman review. C is the argument he gave. Look at the tags on these children’s coats. The government gave each family a number.
+img: incarceration.jpg | A large crowd of Japanese American families stands and sits beside boxes and bags. | Families wait to be moved to a camp, 1942. U.S. Army Signal Corps, Library of Congress. | https://www.loc.gov/pictures/item/2003689108/ | No known restrictions on publication
+Truman review. C is the argument he gave. These families wait with their bags to be moved to a guarded camp. The government gave each family a number.
 > Today, explain how wartime fear limited rights and how excluded groups still served.
 * text | Executive Order 9066
 In February 1942, Roosevelt signed an order that let the army remove people from the West Coast. About 120,000 Japanese Americans were sent to guarded camps. About two-thirds were U.S. citizens. None had been convicted of spying.

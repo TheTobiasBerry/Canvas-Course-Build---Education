@@ -4,7 +4,7 @@ file: Unit_9_Civil_Rights_and_the_Great_Society
 
 = 1 | From amendments to Jim Crow | 9A, 9B, 20A | https://www.archives.gov/milestone-documents/14th-amendment https://www.archives.gov/milestone-documents/plessy-v-ferguson
 * photo | Civil Rights and the Great Society
-img: segregation.jpg | A man drinks at a water cooler marked for Colored passengers in a streetcar terminal. | Segregated water cooler, Oklahoma City, 1939. Russell Lee, Library of Congress. | Russell Lee "Colored" water fountain Oklahoma City 1939
+img: segregation.jpg | A man drinks at a water cooler marked for Colored passengers in a streetcar terminal. | Segregated water cooler, Oklahoma City, 1939. Russell Lee, Library of Congress. | https://commons.wikimedia.org/wiki/File:%22Colored%22_drinking_fountain_from_mid-20th_century_with_african-american_drinking.jpg | No known restrictions on publication
 The Constitution promised equal protection in 1868. Almost a century later, signs like this one still told Americans where to drink, sit and learn.
 > Today, explain how rights could exist on paper while states denied them in daily life.
 * text | Four amendments expanded rights
@@ -31,8 +31,8 @@ A student must explain one way Plessy v. Ferguson affected African Americans. Wh
 
 = 2 | Integration by order and by court | 9G, 9H, 9J, 20A, 23A | https://www.archives.gov/milestone-documents/executive-order-9981 https://www.archives.gov/milestone-documents/brown-v-board-of-education https://www.archives.gov/milestone-documents/executive-order-10730
 * photo | Who had the power to end segregation?
-img: littlerock.jpg | Soldiers escort Black students up the steps of Central High School. | Soldiers escort the Little Rock Nine, September 1957. U.S. Army. | 101st Airborne Little Rock Nine escort Central High School 1957
-Plessy review. B is strongest because the word “so” links the ruling to unequal schools. Look at the soldiers. Why would students need them to enter a school?
+img: littlerock.jpg | White protesters hold U.S. flags and signs against integration in front of the Arkansas State Capitol. | Protest against integration, Little Rock, 1959. John T. Bledsoe, Library of Congress. | https://www.loc.gov/pictures/item/2009632339/ | No known restrictions on publication
+Plessy review. B is strongest because the word “so” links the ruling to unequal schools. Look at the signs in this protest. Why would nine Black students need protection to enter a school?
 > Today, compare how a president, the courts and a governor used government power.
 * text | Truman integrated the armed forces
 More than one million African Americans served in World War II in segregated units. Many returned to a country that still denied them equal treatment.
@@ -193,7 +193,7 @@ Growers refuse to negotiate with farmworkers who have little money and few legal
 
 = 8 | Strategies, 1968 and lasting change | 2B, 9A, 9E, 9I, 25C, 25D, 29A | https://www.archives.gov/research/african-americans/black-power/black-panthers https://www.supremecourt.gov/about/biographies.aspx
 * photo | Did the movement reach its goals?
-img: memphis.jpg | Rows of people march with signs after the assassination of Martin Luther King Jr. | Demonstration after King’s assassination, April 1968. Library of Congress. | Warren Leffler 1968 King assassination demonstration Library of Congress march
+img: memphis.jpg | Marchers fill a city street and carry signs. | Poor People’s March, Washington, June 1968. Warren Leffler, Library of Congress. | https://commons.wikimedia.org/wiki/File:Poor_People%27s_March_at_Lafayette_Park_ppmsca.04302.jpg | No known restrictions on publication
 Farmworker review. A turned shoppers into allies. By 1968, major laws had passed, but many Black communities still faced poverty, poor housing and police violence. Marchers carried those issues to Washington.
 > Today, compare strategies and judge which changes lasted.
 * compare | King and the Black Panthers

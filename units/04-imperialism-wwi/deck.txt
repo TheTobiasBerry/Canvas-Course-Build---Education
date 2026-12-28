@@ -58,7 +58,7 @@ Which statement best explains why 1898 is considered a turning point for the Uni
 
 = 3 | Panama Canal and diplomacy | 4A, 12, 15C | https://history.state.gov/milestones/1899-1913/panama-canal https://www.loc.gov/item/today-in-history/
 * photo | Why dig across Panama?
-img: culebra.jpg | Steam shovels and trains work at the bottom of a deep cut between steep hillsides. | Digging the Culebra Cut, Panama, 1900s. Library of Congress. | Panama Canal Culebra Cut construction steam shovel 1907
+img: culebra.jpg | Workers and rail tracks fill the bottom of a deep cut between steep hillsides. | Digging the Culebra Cut, Panama, 1907. H. C. White Co., Library of Congress. | https://www.loc.gov/pictures/item/96520545/ | No known restrictions on publication
 Turning point review. A is supported by Guam, Puerto Rico and the Philippines. The U.S. now had interests in two oceans. A ship sailing between coasts had to go around South America.
 > Today, explain how geography made the canal valuable and hard to build.
 * text | Two obstacles stopped earlier builders
@@ -85,7 +85,7 @@ A question asks for one challenge that builders faced in Panama. Which answer gi
 
 = 4 | From neutrality to war | 2B, 4C, 4F | https://www.archives.gov/milestone-documents/zimmermann-telegram https://history.state.gov/milestones/1914-1920/wwi
 * photo | Why did the U.S. enter the war?
-img: lusitania.jpg | The ocean liner Lusitania with four tall funnels arrives in port. | RMS Lusitania in New York, 1907. Library of Congress. | RMS Lusitania 1907 New York Library of Congress
+img: lusitania.jpg | A crowd watches the ocean liner Lusitania, with four tall funnels, reach the dock. | RMS Lusitania arrives in New York, September 13, 1907. Library of Congress. | https://www.loc.gov/pictures/item/2002721371/ | No known restrictions on publication
 Canal review. B names a cause and its effect. In 1914, war broke out in Europe. The United States stayed out for almost three years.
 > Today, separate the causes of war in Europe from the reasons Americans joined in 1917.
 * compare | Two different questions
@@ -139,7 +139,7 @@ An army’s attacks keep failing because machine guns stop its soldiers in front
 
 = 6 | The war at home | 13A, 15D, 18B | https://www.archives.gov/exhibits/ https://www.loc.gov/exhibits/world-war-i-american-experiences/
 * photo | Who did the work of war?
-img: ww1-women.jpg | Women in work clothes operate machines in a wartime factory. | Women war workers, 1918. National Archives. | women workers munitions factory 1918 National Archives World War I United States
+img: ww1-women.jpg | Women in work clothes pose together at a railroad yard. | Railroad workers, Lorain, Ohio, 1917. Bain News Service, Library of Congress. | https://www.loc.gov/pictures/item/2014704630/ | No known restrictions on publication
 Weapons review. C is correct because tanks crossed wire and shielded troops. At home, factories needed workers just as millions of men left for the army.
 > Today, explain how the war changed jobs, migration and the right to speak freely.
 * text | The economy turned to war
@@ -166,7 +166,7 @@ World War I changed the American workforce. Choose the two statements that descr
 
 = 7 | Versailles and the League | 4F, 28F, 29C | https://www.archives.gov/milestone-documents/president-wilsons-14-points https://www.senate.gov/about/powers-procedures/treaties.htm
 * photo | How do you build a lasting peace?
-img: big-four.jpg | Four leaders in dark suits, including Woodrow Wilson, stand together in Paris. | Lloyd George, Orlando, Clemenceau and Wilson in Paris, May 1919. U.S. Army. | Big Four Paris Peace Conference 1919 Lloyd George Orlando Clemenceau Wilson
+img: big-four.jpg | Four leaders in dark suits, including Woodrow Wilson, stand together in Paris. | Lloyd George, Orlando, Clemenceau and Wilson in Paris, 1919. Bain News Service, Library of Congress. | https://www.loc.gov/pictures/item/2014709196/ | No known restrictions on publication
 Home front review. A and C both came from the need for workers. The guns were silent, but leaders now disagreed over the peace.
 > Today, compare Wilson’s plan with the treaty and defend a position on the League of Nations.
 * compare | The plan and the treaty

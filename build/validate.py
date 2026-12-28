@@ -68,4 +68,14 @@ miss = [f"{t} {l}" for t, ls in want.items() for l in ls if not l.startswith("8.
 ok(not miss, f"TEKS audit placements missing from decks: {miss}")
 les = collections.Counter(r["Unit"] for r in csv.DictReader(open(ROOT / "course/lessons.csv")))
 for f in (ROOT / "units").glob("*/deck.txt"): d = read_deck(f); ok(les[str(d["unit"])] == len(d["meetings"]), f"unit {d['unit']} meetings")
+photos = 0
+for f in sorted((ROOT / "units").glob("*/deck.txt")):
+    for m in read_deck(f)["meetings"]:
+        for s in m["slides"]:
+            im = s.get("img")
+            if s["kind"] != "photo": continue
+            photos += 1
+            ok((f.parent / "images" / im["file"]).exists(), f"{f.parent.name} photograph {im['file']} is missing")
+            ok(im.get("url", "").startswith("https://") and im.get("license"), f"{f.parent.name} {im['file']} needs a source record and reuse terms")
+print(f"{photos} slide photographs checked")
 print(f"{len(res)} resources, {len(modids)} modules, {imgs} images, {len(want)} standards audited"); print("\n".join("FAIL " + b for b in bad) or "ALL LOCAL CHECKS PASSED"); sys.exit(bool(bad))

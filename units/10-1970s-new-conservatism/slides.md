@@ -41,19 +41,19 @@ Courts also set limits. In Wisconsin v. Yoder (1972), the Supreme Court ruled th
 The Supreme Court ordered a sitting president to turn over evidence. Which principle does this best show?
 
 - A. Presidents may ignore courts during an investigation.
-- B. No person, including the president, is above the law.
-- C. Congress can appoint a new president at any time.
+- B. Congress can appoint a new president at any time.
+- C. No person, including the president, is above the law.
 - D. States may overrule the Supreme Court.
 
 **Choose one. Name the two branches that checked the executive branch in this case.**
 
 ## 6. Why did gasoline run short?
 
-Watergate review. B is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel. Shortages returned in 1979, when this photograph was taken.
+Watergate review. C is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel. Shortages returned in 1979, when this photograph was taken.
 
 **Today, separate three Middle East events that are easy to confuse.**
 
-Image: A sign at a gas station tells drivers that no gas is available. Credit: Gas station during the fuel shortage, 1973–74. National Archives.
+Image: Cars and pickup trucks jam a street as drivers wait for gasoline. Credit: Drivers wait for gasoline in Maryland, June 1979. Warren Leffler, Library of Congress.
 
 ## 7. The oil embargo, 1973–74
 
@@ -87,8 +87,8 @@ Read these clues. Leaders shake hands at a presidential retreat. Drivers buy gas
 
 Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best connects the hostage crisis to the result?
 
-- A. It ended the oil embargo of 1973.
-- B. It convinced many voters that Carter’s leadership was weak.
+- A. It convinced many voters that Carter’s leadership was weak.
+- B. It ended the oil embargo of 1973.
 - C. It led Egypt and Israel to declare war.
 - D. It gave Carter credit for a successful rescue.
 
@@ -96,11 +96,11 @@ Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best c
 
 ## 11. Why did the political map shift?
 
-Iran review. B connects the crisis to voters’ judgment. Reagan also gained from a movement that had been growing for years, especially in the South and West.
+Iran review. A connects the crisis to voters’ judgment. Reagan also gained from a movement that had been growing for years, especially in the South and West.
 
 **Today, use migration data and organized groups to explain the rise of a new conservatism.**
 
-Image: Ronald Reagan waves to supporters beside Nancy Reagan. Credit: Ronald and Nancy Reagan, 1980. Reagan Library.
+Image: Ronald Reagan smiles behind a podium with U.S. flags behind him. Credit: President Ronald Reagan, December 1981. Library of Congress.
 
 ## 12. From the Rust Belt to the Sun Belt
 

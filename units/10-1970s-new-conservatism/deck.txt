@@ -31,7 +31,7 @@ The Supreme Court ordered a sitting president to turn over evidence. Which princ
 
 = 2 | Energy, Israel and Iran | 10C, 17E, 29B | https://history.state.gov/milestones/1969-1976/oil-embargo https://history.state.gov/milestones/1977-1980/camp-david
 * photo | Why did gasoline run short?
-img: gas-line.jpg | A sign at a gas station tells drivers that no gas is available. | Gas station during the fuel shortage, 1973–74. National Archives. | DOCUMERICA gas shortage 1973 gas station sign
+img: gas-line.jpg | Cars and pickup trucks jam a street as drivers wait for gasoline. | Drivers wait for gasoline in Maryland, June 1979. Warren Leffler, Library of Congress. | https://commons.wikimedia.org/wiki/File:Line_at_a_gas_station,_June_15,_1979.jpg | No known restrictions on publication
 Watergate review. C is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel. Shortages returned in 1979, when this photograph was taken.
 > Today, separate three Middle East events that are easy to confuse.
 * text | The oil embargo, 1973–74
@@ -58,7 +58,7 @@ Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best c
 
 = 3 | Migration and the conservative movement | 10B, 10D, 13A, 30B | https://www.reaganlibrary.gov/ https://www.census.gov/data/tables/time-series/dec/popchange-data-text.html
 * photo | Why did the political map shift?
-img: reagan-1980.jpg | Ronald Reagan waves to supporters beside Nancy Reagan. | Ronald and Nancy Reagan, 1980. Reagan Library. | Ronald Reagan Nancy Reagan campaign 1980
+img: reagan-1980.jpg | Ronald Reagan smiles behind a podium with U.S. flags behind him. | President Ronald Reagan, December 1981. Library of Congress. | https://www.loc.gov/pictures/item/2026160333/ | No known restrictions on publication
 Iran review. A connects the crisis to voters’ judgment. Reagan also gained from a movement that had been growing for years, especially in the South and West.
 > Today, use migration data and organized groups to explain the rise of a new conservatism.
 * text | From the Rust Belt to the Sun Belt

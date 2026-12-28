@@ -134,20 +134,20 @@ Congress began to respond. The Interstate Commerce Act (1887) said railroad rate
 
 A question asks for one way cheaper steel changed the economy. Which answer explains the effect fully?
 
-- A. Steel was made in Pittsburgh.
+- A. Cheaper steel rails extended railroads, so farmers and factories could sell to distant markets.
 - B. Steel was important to the economy.
-- C. Cheaper steel rails extended railroads, so farmers and factories could sell to distant markets.
+- C. Steel was made in Pittsburgh.
 - D. Steel replaced farming as the only job in the country.
 
 **Choose one. Then write a second effect that uses the word because.**
 
 ## 16. Why did workers organize?
 
-Steel review. C shows a cause and an effect. The same growth depended on workers like this child. How does her height compare with the machine?
+Steel review. A shows a cause and an effect. The same growth depended on workers like this child. How does her height compare with the machine?
 
 **Today, explain why workers formed unions and test the reliability of accounts of a strike.**
 
-Image: A young girl stands between long rows of spinning machines in a cotton mill. Credit: Sadie Pfeifer, a cotton mill worker, 1908. Lewis Hine, National Archives.
+Image: A small girl stands beside a long row of spinning machines in a cotton mill. Credit: Sadie Pfeifer, Lancaster, South Carolina, 1908. Lewis Hine, Library of Congress.
 
 ## 17. Work in the new factories
 
@@ -275,20 +275,20 @@ The Pendleton Civil Service Act (1883) required exams for some federal jobs and 
 
 Reformers were surprised that many immigrants voted for corrupt bosses. Which reason best explains their choice?
 
-- A. Machines gave practical help when few public services existed.
+- A. Machines supported a ban on immigration.
 - B. Machines ended all corruption in city government.
 - C. Federal law required new immigrants to join a machine.
-- D. Machines supported a ban on immigration.
+- D. Machines gave practical help when few public services existed.
 
 **Choose one. What service could a reformer offer to win these voters honestly?**
 
 ## 31. Why were farmers angry?
 
-Machine review. A explains the exchange. Farmers had a different problem. They grew more food than ever, yet many sank into debt.
+Machine review. D explains the exchange. Farmers had a different problem. They grew more food than ever, yet many sank into debt.
 
 **Today, explain how prices and railroad rates led farmers to build a political movement.**
 
-Image: A colorful campaign poster shows William Jennings Bryan, his family and the words of a famous speech. Credit: William Jennings Bryan campaign poster, 1896. Library of Congress.
+Image: A colorful campaign poster shows William Jennings Bryan, his family and the words of a famous speech. Credit: William Jennings Bryan campaigns for president, October 1896. Library of Congress.
 
 ## 32. A squeeze from both sides
 

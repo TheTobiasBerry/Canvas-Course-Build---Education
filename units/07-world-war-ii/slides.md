@@ -41,15 +41,15 @@ The Lend-Lease Act (1941) let him send weapons and supplies to Britain, China an
 Which event best shows military leaders using force to gain resources and land?
 
 - A. Congress passed the Neutrality Acts.
-- B. Japan invaded China in 1937.
-- C. Britain received supplies through Lend-Lease.
+- B. Britain received supplies through Lend-Lease.
+- C. Japan invaded China in 1937.
 - D. France surrendered to Germany.
 
 **Choose one. Explain why the wrong answers show a different idea, even though all relate to war.**
 
 ## 6. What brought the U.S. into the war?
 
-Militarism review. B shows force used for land and resources. On December 7, 1941, Japan attacked the U.S. fleet in Hawaii. More than 2,400 Americans died.
+Militarism review. C shows force used for land and resources. On December 7, 1941, Japan attacked the U.S. fleet in Hawaii. More than 2,400 Americans died.
 
 **Today, explain how the attack turned the whole economy and population toward war.**
 
@@ -88,15 +88,15 @@ Labor leader A. Philip Randolph planned a march on Washington against job discri
 Between 1940 and 1945, the number of women working outside the home rose by about six million. Which cause best explains this change?
 
 - A. Factories cut production during the war.
-- B. Men entered the military as defense plants needed more workers.
+- B. Wages for women became higher than wages for men.
 - C. A new law required women to work.
-- D. Wages for women became higher than wages for men.
+- D. Men entered the military as defense plants needed more workers.
 
 **Choose one. Predict what might happen to these jobs when millions of soldiers return.**
 
 ## 11. How did the Allies free Europe?
 
-Workforce review. B links the draft to factory jobs. This photograph looks out from a landing craft. What dangers can you identify?
+Workforce review. D links the draft to factory jobs. This photograph looks out from a landing craft. What dangers can you identify?
 
 **Today, explain the D-Day invasion and what Allied soldiers found as they moved into Germany.**
 
@@ -135,19 +135,19 @@ Lieutenant Vernon Baker led an attack on German positions in Italy in 1945. The 
 Eisenhower wrote that he visited the camp to be able to give firsthand evidence in case anyone later called the stories propaganda. What was his main purpose?
 
 - A. To plan the invasion of Normandy
-- B. To make sure the crimes would be recorded and believed
-- C. To persuade Congress to enter the war
+- B. To persuade Congress to enter the war
+- C. To make sure the crimes would be recorded and believed
 - D. To compare the camps with American prisons
 
 **Choose one. How do photographs, documents and testimony support one another?**
 
 ## 16. How was the war in the Pacific won?
 
-Evidence review. B matches his stated purpose. In the Pacific, Allied forces crossed thousands of miles of ocean to reach Japan.
+Evidence review. C matches his stated purpose. In the Pacific, Allied forces crossed thousands of miles of ocean to reach Japan.
 
 **Today, trace the island campaign and evaluate Truman’s decision to use the atomic bomb.**
 
-Image: Marines raise a U.S. flag on a rocky hilltop. Credit: Marines raise the flag on Iwo Jima, February 23, 1945. National Archives.
+Image: Marines lie flat against a dark slope as smoke rises from the mountain ahead. Credit: Marines land on Iwo Jima, February 19, 1945. Bob Campbell, Library of Congress.
 
 ## 17. From Bataan to Midway
 
@@ -190,11 +190,11 @@ Historians still debate the atomic bombings. Which statement best supports the a
 
 ## 21. Whose rights were taken away?
 
-Truman review. C is the argument he gave. Look at the tags on these children’s coats. The government gave each family a number.
+Truman review. C is the argument he gave. These families wait with their bags to be moved to a guarded camp. The government gave each family a number.
 
 **Today, explain how wartime fear limited rights and how excluded groups still served.**
 
-Image: A family with tags on their coats waits beside their luggage. Credit: The Mochida family awaits removal, Hayward, California, 1942. Dorothea Lange, National Archives.
+Image: A large crowd of Japanese American families stands and sits beside boxes and bags. Credit: Families wait to be moved to a camp, 1942. U.S. Army Signal Corps, Library of Congress.
 
 ## 22. Executive Order 9066
 

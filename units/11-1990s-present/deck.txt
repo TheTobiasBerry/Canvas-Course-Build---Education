@@ -85,7 +85,7 @@ A citizen opposes the PATRIOT Act at a public meeting. Which statement best show
 
 = 4 | Digital change, recession and debate | 2B, 11B, 11D, 18D, 29C | https://www.federalreservehistory.org/essays/great-recession-of-200709 https://www.congress.gov/bill/111th-congress/house-bill/1
 * photo | Why was the 2008 election historic?
-img: obama.jpg | Barack Obama takes the oath of office with his hand raised beside Michelle Obama. | Barack Obama takes the oath of office, January 20, 2009. Department of Defense. | Barack Obama oath of office January 20 2009 inauguration
+img: obama.jpg | Barack Obama smiles with folded arms in the Oval Office. | President Barack Obama, December 2012. Pete Souza, White House. | https://www.loc.gov/pictures/item/2017645540/ | Public domain in the U.S.
 Rights review. D raises a Fourth Amendment concern. In 2008, voters chose the first African American president during the worst financial crisis since the 1930s.
 > Today, trace the causes of the recession and compare policy views fairly.
 * text | How did the Great Recession begin?

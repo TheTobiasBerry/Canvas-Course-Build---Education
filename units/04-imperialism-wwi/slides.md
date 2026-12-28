@@ -14,7 +14,7 @@ Naval officer Alfred Thayer Mahan published an influential book in 1890. He argu
 
 Steamships burned coal and could carry only so much. A fleet crossing the Pacific needed safe harbors where it could refuel and make repairs. Mahan’s ideas helped justify bases on distant islands.
 
-**Look at a map of the Pacific. Why would a navy value a tiny island with a deep harbor?**
+**Imagine crossing the Pacific by steamship. Why would a navy value a tiny island with a deep harbor?**
 
 ## 3. How did the U.S. gain Hawaii?
 
@@ -40,8 +40,8 @@ Secretary of State John Hay asked other powers to keep trade with China open to 
 
 A naval planner in 1895 wants the United States to acquire islands in the Pacific. Which reason follows Mahan’s ideas most closely?
 
-- A. The islands could supply cheap farmland for homesteaders.
-- B. The islands could serve as coaling stations that support a fleet and protect trade.
+- A. The islands could serve as coaling stations that support a fleet and protect trade.
+- B. The islands could supply cheap farmland for homesteaders.
 - C. The islands would help the United States avoid foreign trade.
 - D. The islands would reduce the size of the navy.
 
@@ -49,7 +49,7 @@ A naval planner in 1895 wants the United States to acquire islands in the Pacifi
 
 ## 6. Why is 1898 a turning point?
 
-Mahan review. B links bases to trade. In February 1898, the USS Maine exploded in Cuba, a Spanish colony. More than 260 Americans died.
+Mahan review. A links bases to trade. In February 1898, the USS Maine exploded in Cuba, a Spanish colony. More than 260 Americans died.
 
 **Today, explain why war began and judge an argument about ruling other lands.**
 
@@ -87,20 +87,20 @@ The Anti-Imperialist League answered that governing people without their consent
 
 Which statement best explains why 1898 is considered a turning point for the United States?
 
-- A. The United States ended all trade with Europe.
-- B. The United States became a world power with overseas territories.
+- A. The United States became a world power with overseas territories.
+- B. The United States ended all trade with Europe.
 - C. The United States joined a military alliance with Spain.
 - D. The United States gave up its navy.
 
-**Choose one. Give one piece of evidence from the map of new territories.**
+**Choose one. Give one piece of evidence from the list of new territories.**
 
 ## 11. Why dig across Panama?
 
-Turning point review. B is supported by Guam, Puerto Rico and the Philippines. The U.S. now had interests in two oceans. A ship sailing between coasts had to go around South America.
+Turning point review. A is supported by Guam, Puerto Rico and the Philippines. The U.S. now had interests in two oceans. A ship sailing between coasts had to go around South America.
 
 **Today, explain how geography made the canal valuable and hard to build.**
 
-Image: Steam shovels and trains work at the bottom of a deep cut between steep hillsides. Credit: Digging the Culebra Cut, Panama, 1900s. Library of Congress.
+Image: Workers and rail tracks fill the bottom of a deep cut between steep hillsides. Credit: Digging the Culebra Cut, Panama, 1907. H. C. White Co., Library of Congress.
 
 ## 12. Two obstacles stopped earlier builders
 
@@ -135,19 +135,19 @@ President William Howard Taft encouraged American banks and companies to invest 
 A question asks for one challenge that builders faced in Panama. Which answer gives a full explanation?
 
 - A. It was hard to build.
-- B. Panama is in Central America.
-- C. Mosquitoes spread yellow fever and malaria, which killed workers and slowed construction.
+- B. Mosquitoes spread yellow fever and malaria, which killed workers and slowed construction.
+- C. Panama is in Central America.
 - D. Roosevelt wanted a canal.
 
 **Choose one. Write a second full answer about landslides or mountains.**
 
 ## 16. Why did the U.S. enter the war?
 
-Canal review. C names a cause and its effect. In 1914, war broke out in Europe. The United States stayed out for almost three years.
+Canal review. B names a cause and its effect. In 1914, war broke out in Europe. The United States stayed out for almost three years.
 
 **Today, separate the causes of war in Europe from the reasons Americans joined in 1917.**
 
-Image: The ocean liner Lusitania with four tall funnels arrives in port. Credit: RMS Lusitania in New York, 1907. Library of Congress.
+Image: A crowd watches the ocean liner Lusitania, with four tall funnels, reach the dock. Credit: RMS Lusitania arrives in New York, September 13, 1907. Library of Congress.
 
 ## 17. Two different questions
 
@@ -228,20 +228,20 @@ The attack helped break German defenses and cost more than 26,000 American lives
 
 An army’s attacks keep failing because machine guns stop its soldiers in front of the wire. Which technology was developed to solve this problem?
 
-- A. The tank
+- A. The telegraph
 - B. The submarine
-- C. The telegraph
+- C. The tank
 - D. The steam engine
 
 **Choose one. Explain two features of the weapon that answer the problem.**
 
 ## 26. Who did the work of war?
 
-Weapons review. A is correct because tanks crossed wire and shielded troops. At home, factories needed workers just as millions of men left for the army.
+Weapons review. C is correct because tanks crossed wire and shielded troops. At home, factories needed workers just as millions of men left for the army.
 
 **Today, explain how the war changed jobs, migration and the right to speak freely.**
 
-Image: Women in work clothes operate machines in a wartime factory. Credit: Women war workers, 1918. National Archives.
+Image: Women in work clothes pose together at a railroad yard. Credit: Railroad workers, Lorain, Ohio, 1917. Bain News Service, Library of Congress.
 
 ## 27. The economy turned to war
 
@@ -288,7 +288,7 @@ Home front review. A and C both came from the need for workers. The guns were si
 
 **Today, compare Wilson’s plan with the treaty and defend a position on the League of Nations.**
 
-Image: Four leaders in dark suits, including Woodrow Wilson, stand together in Paris. Credit: Lloyd George, Orlando, Clemenceau and Wilson in Paris, May 1919. U.S. Army.
+Image: Four leaders in dark suits, including Woodrow Wilson, stand together in Paris. Credit: Lloyd George, Orlando, Clemenceau and Wilson in Paris, 1919. Bain News Service, Library of Congress.
 
 ## 32. The plan and the treaty
 
