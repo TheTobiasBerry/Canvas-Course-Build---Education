@@ -1,0 +1,43 @@
+@mc 1.A | Which purpose did the Declaration of Independence serve in 1776?
+*It explained to the world why the colonies were leaving the British Empire.
+It created three branches of national government.
+It listed the freedoms protected from the national government.
+It settled a border dispute between Britain and France.
+! The Declaration announced and justified independence. The Constitution created the branches, and the Bill of Rights listed protected freedoms.
+@mc 19.B | Congress passes a bill, and the president refuses to sign it. Two-thirds of each house then votes for the bill again. What happens?
+*The bill becomes law because Congress overrode the veto.
+The bill goes to the Supreme Court for approval.
+The bill dies because a veto is final.
+The bill is sent to the states to be ratified.
+! An override is a legislative check on the president. States ratify amendments, not ordinary laws.
+@mc 1.C | A city holds a festival where neighbors share food and music from twenty countries and then recite the Pledge of Allegiance together. Which idea does this best show?
+*E Pluribus Unum
+Laissez-faire
+Judicial review
+Federalism
+! E Pluribus Unum means “out of many, one.” People keep different traditions and still share one national identity.
+@mc 20.A | How did Mapp v. Ohio (1961) change criminal trials?
+*State courts could no longer use evidence from illegal searches.
+Police could search any home during an investigation.
+Accused people lost the right to a lawyer.
+Federal courts took over all state trials.
+! The Court applied the Fourth Amendment’s protection to the states through the 14th Amendment.
+@ms 21.A | A man starts a repair shop with his own savings and expects little help or interference from government. Which two values described by Tocqueville does this show? Choose two.
+*Individualism
+*Laissez-faire
+Egalitarianism
+Populism
+! He relies on himself, which is individualism. He expects government to leave business alone, which is laissez-faire. Populism would involve ordinary people taking part in government.
+@drop 19.B | When the Senate rejects a treaty, the [1] branch checks the [2] branch.
+1: *legislative / judicial / executive
+2: *executive / legislative / judicial
+! The Senate is part of Congress, the legislative branch. The president, who heads the executive branch, negotiates treaties.
+@match 1.A | Match each document or idea to its best description.
+Declaration of Independence => States natural rights and complaints against the king
+Constitution => Divides power among three branches
+Bill of Rights => Protects speech, religion and fair trials
+~ Gives the president power to write laws
+! Each document has a separate job. No founding document gives the president power to write laws.
+@scr 1.B | Explain one way Americans after 1776 used an idea from the Declaration of Independence to demand change. Use one specific example.
+model: Suffragists used the idea that all people are created equal. They argued that women should be able to vote because a fair government needs the consent of all the people it governs.
+! A complete answer names an idea, names a group or person and explains how the idea supported the demand.

@@ -1,0 +1,43 @@
+@mc 15.A | In 1893, Frederick Jackson Turner argued that the frontier had shaped the American character. Which evidence prompted him to say an era had ended?
+*The 1890 census reported that a clear frontier line no longer existed.
+The Homestead Act was declared unconstitutional.
+Railroads stopped carrying settlers west.
+Gold was found in the Klondike.
+! The census report showed that settlement had spread across the West. The Klondike rush began three years after Turner spoke.
+@mc 3.A | How did the Dawes Act try to change Native American life?
+*It divided shared tribal land into plots for individual families.
+It returned western land to tribal governments.
+It gave tribes control over boarding schools.
+It moved all tribes east of the Mississippi River.
+! Supporters expected private farms to replace shared landownership and tribal culture. Much of the remaining land was sold to settlers.
+@mc 21.A | Which statement would a supporter of laissez-faire make in 1885?
+*Business grows best when the government does not interfere.
+The government should set a fair price for every product.
+Workers should own the factories where they work.
+Congress should break up large companies.
+! Laissez-faire opposes government involvement in business. The other statements call for control or a change in ownership.
+@mc 13.B | Why did many immigrants support political machines in the late 1800s?
+*Machines helped them find work and housing in return for votes.
+Machines promised to end immigration.
+Machines required every voter to pass a civics exam.
+Machines gave federal land to city residents.
+! Machines offered help when few public services existed. The exchange also gave bosses power that they often misused.
+@ms 3.B | Which two problems led farmers to support the Populist Party? Choose two.
+*Falling crop prices
+*High railroad shipping rates
+A shortage of farm machines
+Too much silver money in circulation
+! Farmers earned less for each bushel and paid high rates to ship it. They wanted more silver in circulation, not less, and new machines had raised production.
+@drop 3.B | William Jennings Bryan wanted to add silver to the money supply. He expected crop prices to [1], which would make farm debts [2] to repay.
+1: *rise / fall / stay the same
+2: *easier / harder / illegal
+! More money in circulation tends to raise prices. Farmers would earn more per bushel while their debt payments stayed the same.
+@match 15.B | Match each law to the problem it addressed.
+Interstate Commerce Act => Unfair railroad rates
+Sherman Antitrust Act => Business combinations that limited trade
+Pendleton Act => Government jobs given for political loyalty
+~ Unsafe food and false labels
+! The food laws came later, in 1906, during the Progressive Era.
+@scr 26.A | Explain one economic effect of the Bessemer process on the United States in the late 1800s.
+model: The Bessemer process made steel cheaper, so companies could build longer and stronger railroads. Farmers and factories could then sell their goods in distant markets.
+! A complete answer links cheaper steel to a result. Saying only that steel was important does not explain an effect.

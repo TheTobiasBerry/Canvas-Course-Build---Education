@@ -1,0 +1,43 @@
+@mc 8.C | Why did President Truman send troops to Korea in 1950?
+*To stop communist North Korea from taking over South Korea
+To help China win its civil war
+To force Japan to surrender
+To remove missiles from an island
+! Containment aimed to stop communism from spreading to additional countries. The missile crisis took place in Cuba in 1962.
+@mc 8.E | Which action best describes Vietnamization?
+*Shifting combat duties to South Vietnamese forces as U.S. troops withdrew
+Sending more U.S. combat troops each month
+Giving North Vietnam control of Saigon
+Asking the United Nations to govern Vietnam
+! Nixon wanted to reduce the U.S. combat role without an immediate departure.
+@mc 19.A | How did the War Powers Resolution of 1973 limit presidents?
+*It required a report to Congress within 48 hours of sending forces into hostilities.
+It banned presidents from commanding the military.
+It gave the Supreme Court power to declare war.
+It required states to approve every deployment.
+! Congress wanted a stronger voice after Vietnam. The Gulf of Tonkin Resolution of 1964 had given the president broad authority.
+@mc 17.B | How did the GI Bill help expand suburbs?
+*It guaranteed home loans for many veterans.
+It required cities to tear down apartments.
+It banned factories from building in cities.
+It gave free cars to new parents.
+! Loan guarantees made lenders more willing to finance homes. Discrimination kept many Black veterans from using the benefit fully.
+@ms 8.B | Which two statements about the Red Scare are accurate? Choose two.
+*HUAC was a committee of the House of Representatives.
+*McCarthy often made accusations with little proof.
+McCarthy served as chairman of HUAC.
+The Senate praised McCarthy’s methods in 1954.
+! McCarthy was a senator, so he did not serve on a House committee. The Senate censured him in 1954.
+@drop 8.D | [1] was the goal of stopping the spread of communism. [2] was the prediction that one country’s fall would lead nearby countries to fall.
+1: *Containment / Détente / Isolationism
+2: *Domino theory / Vietnamization / Deterrence
+! One describes what leaders wanted. The other describes what they feared.
+@match 8.A | Match each threat to the U.S. response.
+Soviet blockade of West Berlin => Airlift of food and fuel
+Soviet missiles in Cuba => Naval quarantine
+War-damaged economies in Western Europe => Marshall Plan aid
+~ Vietnamization
+! Each response tried to resist Soviet pressure while avoiding a wider war.
+@scr 8.F | Explain how the Tet Offensive changed American public opinion about the Vietnam War.
+model: Officials had said the war was going well. Television showed large surprise attacks across South Vietnam, so many Americans stopped trusting those reports and support for the war fell.
+! A complete answer connects what people saw to a change in trust or support.

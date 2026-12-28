@@ -1,0 +1,43 @@
+@mc 26.C | How did the moving assembly line help more families buy cars?
+*It cut production time, which lowered the price.
+It required workers to buy the cars they built.
+It replaced steel with cheaper wood.
+It allowed only wealthy buyers to order custom cars.
+! Higher productivity spread costs over more cars. Ford could lower the price and still make a profit.
+@mc 16.A | Andrew Mellon supported lower income tax rates in the 1920s. What did he expect to happen?
+*Business owners would invest more and create jobs.
+The government would hire more workers.
+Imports would replace American goods.
+Farm prices would be set by Congress.
+! Mellon believed tax cuts would leave more money to invest in production.
+@mc 25.C | Where did jazz begin?
+*In Black communities in New Orleans
+In theaters in Harlem
+On radio stations in Chicago
+In dance halls in Paris
+! Musicians carried jazz north during the Great Migration. Harlem helped make it famous, and radio helped spread it.
+@mc 6.A | Which belief best explains support for the National Origins Act of 1924?
+*Immigrants from northern and western Europe were more desirable than others.
+All immigrants should be welcomed equally.
+Native Americans should leave the United States.
+Factories needed many more workers from Asia.
+! The quotas used the 1890 population to limit southern and eastern Europeans. This reflects nativism.
+@ms 6.A | Which two statements describe women’s lives after the 19th Amendment? Choose two.
+*Women could vote in national elections but often earned less than men.
+*Some women campaigned for an Equal Rights Amendment.
+All women held the same jobs as men.
+Congress ended every law that treated women differently.
+! Voting was a major gain. The new campaign shows that activists still saw unequal treatment.
+@drop 6.B | In the Scopes Trial, a teacher was charged with teaching [1]. The case showed a conflict between modern science and [2] values.
+1: *evolution / communism / jazz
+2: *traditional religious / foreign military / consumer
+! The jury found Scopes guilty, but the national argument over science and religion continued.
+@match 6.A | Match each 1920s event to its description.
+Palmer Raids => Arrests of suspected radicals, often without warrants
+Teapot Dome => Bribes for government oil leases
+Indian Citizenship Act => Citizenship for Native Americans born in the U.S.
+~ A treaty that ended World War I
+! The first involves fear, the second corruption and the third legal status. Citizenship did not guarantee access to the ballot in every state.
+@scr 6.A | Explain one effect of Prohibition on American society.
+model: Prohibition led to more organized crime. People still wanted alcohol, so gangsters made money by selling it illegally and used violence to control the business.
+! A complete answer explains why the effect happened. The words because and so can help.

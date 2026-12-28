@@ -1,0 +1,43 @@
+@mc 10.C | Why did Arab oil producers stop selling oil to the United States in 1973?
+*The United States supported Israel in a war.
+The United States signed the Camp David Accords.
+Iran took American hostages.
+Congress banned foreign oil.
+! The embargo answered U.S. aid to Israel. Camp David and the hostage crisis came later in the decade.
+@mc 10.D | Which goal did the Moral Majority support?
+*Bringing traditional religious values into politics
+Expanding federal regulation of business
+Reducing military spending
+Ending all political campaigning by churches
+! Jerry Falwell’s group organized religious conservatives to vote.
+@mc 13.A | What helped cause migration from the Rust Belt to the Sun Belt in the 1970s and 1980s?
+*Factory closings in the North and job growth in the South and West
+Free farmland offered by the Homestead Act
+A new law that closed northern cities
+Higher heating costs in Texas than in Ohio
+! Job losses pushed people out, while jobs and lower costs pulled them in.
+@mc 18.C | What principle did the Supreme Court support in United States v. Nixon?
+*A president must obey the law like everyone else.
+A president may keep any record secret.
+Congress may choose the next president.
+Reporters may not write about investigations.
+! The Court ordered Nixon to turn over the tapes for a criminal case.
+@ms 10.B | Which two policies were part of Reaganomics? Choose two.
+*Lower income tax rates
+*Fewer regulations on business
+Higher taxes on corporations to fund relief
+Government ownership of factories
+! Reagan expected lower taxes and fewer rules to increase investment. Critics pointed to the growing national debt.
+@drop 10.C | In the [1] affair, officials secretly sold weapons to Iran. They sent the money to rebels in [2].
+1: *Iran-Contra / Watergate / Teapot Dome
+2: *Nicaragua / Lebanon / Cuba
+! Congress had banned military aid to the Contras, so the secret plan broke its rules.
+@match 10.C | Match each event to the best description.
+Oil embargo => Refusal to sell oil
+Camp David Accords => Agreement between Egypt and Israel
+Iran hostage crisis => Seizure of the U.S. Embassy
+~ Attack on a Marine barracks
+! The barracks attack took place in Lebanon in 1983.
+@scr 13.A | Explain one reason the population of Sun Belt states grew faster than that of Rust Belt states after 1970.
+model: Many factories in the Midwest closed because of foreign competition. Workers moved to states such as Texas because new industries there offered jobs.
+! A complete answer names a cause and connects it to people moving.

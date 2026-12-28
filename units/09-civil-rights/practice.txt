@@ -1,0 +1,43 @@
+@mc 9.G | How did President Truman use executive power to support civil rights?
+*He ordered equal treatment and opportunity in the armed forces.
+He argued Brown v. Board of Education.
+He signed the Voting Rights Act.
+He led the Montgomery Bus Boycott.
+! Executive Order 9981 came in 1948. Truman could act without Congress because he commanded the military.
+@mc 17.D | Which program from the Great Society helped older Americans pay for medical care?
+*Medicare
+Head Start
+Job Corps
+VISTA
+! Head Start served young children. Job Corps and VISTA addressed job skills and poverty.
+@mc 9.H | What did Governors Orval Faubus and George Wallace have in common?
+*Both used state power to resist school integration.
+Both ordered federal troops to protect students.
+Both argued cases for the NAACP.
+Both supported the Civil Rights Act of 1964.
+! Faubus acted in Little Rock, and Wallace acted at the University of Alabama. Presidents responded with federal power in each case.
+@mc 9.E | How did the Black Panther Party differ from Martin Luther King Jr.?
+*It supported armed self-defense.
+It opposed all community programs.
+It supported segregation in schools.
+It ignored police violence.
+! King led nonviolent protests. The Panthers also ran community programs such as free breakfasts.
+@ms 9.G | Which two problems did the Voting Rights Act of 1965 address? Choose two.
+*Literacy tests used to block voters
+*States changing voting rules in unfair ways
+Segregated lunch counters
+Unequal pay for women
+! The Civil Rights Act of 1964 covered segregated restaurants. The Voting Rights Act focused on access to the ballot.
+@drop 20.A | In [1], the Supreme Court allowed “separate but equal” facilities. In [2], it ruled that separate public schools are inherently unequal.
+1: *Plessy v. Ferguson / Mapp v. Ohio / Korematsu v. United States
+2: *Brown v. Board of Education / Tinker v. Des Moines / Bush v. Gore
+! Plessy supported segregation in 1896. Brown rejected it in public schools in 1954.
+@match 9.C | Match each leader to the cause.
+Dolores Huerta => Fair pay and safer conditions for farmworkers
+Betty Friedan => Equal opportunities for women
+Thurgood Marshall => Court cases against school segregation
+~ Land for western railroads
+! Different groups used different tools, including boycotts, organizations and lawsuits.
+@scr 20.A | Explain one effect of Plessy v. Ferguson on African Americans.
+model: The Court said separate facilities were legal, so states could require Black children to attend separate schools. Those schools usually received less money, which limited opportunities.
+! A complete answer links the ruling to a result in people’s lives. Defining the case without an effect is incomplete.

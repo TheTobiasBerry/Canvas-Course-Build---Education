@@ -1,0 +1,43 @@
+@mc 11.A | Why did the United States lead a coalition against Iraq in 1991?
+*Iraq had invaded Kuwait and threatened oil supplies.
+Iraq had attacked the World Trade Center.
+Iraq had joined the Soviet Union.
+Iraq had closed the Panama Canal.
+! The coalition had a limited goal, which was to free Kuwait. The September 11 attacks came ten years later and were carried out by al-Qaeda.
+@mc 17.E | Which concern did critics raise about NAFTA?
+*Companies would move jobs to countries with lower wages.
+Prices for all imports would rise.
+The United States would lose its military bases.
+Canada would refuse to buy American goods.
+! Supporters expected lower prices and more exports. Critics focused on factory jobs.
+@mc 11.C | How did Ross Perot affect the election of 1992?
+*He drew attention to the national debt and won votes from both parties.
+He won the electoral vote in Texas and became president.
+He persuaded the Supreme Court to stop a recount.
+He withdrew the United States from NATO.
+! Perot won about 19 percent of the popular vote but no electoral votes.
+@mc 26.C | What is one likely effect of using robots in factories?
+*Production rises while some workers need new skills.
+Products become slower to make.
+Factories hire more people for the same repeated task.
+Companies stop using computers.
+! Robots raise productivity. They can replace some jobs and create others in programming and repair.
+@ms 18.D | Which two statements describe arguments about the USA PATRIOT Act? Choose two.
+*Supporters said it would help stop terrorist attacks.
+*Critics said it threatened protection from unreasonable searches.
+Supporters said it would end the income tax.
+Critics said it reduced government power too much.
+! The debate weighed security against liberty.
+@drop 11.C | In 2000, the Supreme Court case [1] ended a recount in [2] and settled the presidential election.
+1: *Bush v. Gore / United States v. Nixon / Schenck v. United States
+2: *Florida / Texas / Ohio
+! Bush won the electoral vote even though Gore received more popular votes.
+@match 2.B | Match each year to its event.
+1991 => The Soviet Union broke apart
+2001 => Terrorists attacked New York and the Pentagon
+2008 => Barack Obama was elected president
+~ The Berlin Airlift began
+! These turning points changed foreign policy, security and politics. The airlift began in 1948.
+@scr 18.D | Explain one cause of the recession that began in 2007.
+model: Banks gave home loans to people who could not afford them. When housing prices fell, many borrowers stopped paying, and large financial companies lost money and cut lending.
+! A complete answer explains how the cause spread through the economy.

@@ -1,0 +1,43 @@
+@mc 5.B | What did muckrakers such as Ida Tarbell and Upton Sinclair have in common?
+*They published investigations that exposed problems to the public.
+They served in Congress and wrote reform laws.
+They led strikes against railroad companies.
+They managed national forests.
+! Both writers informed the public. Voters and lawmakers then acted on what they learned.
+@mc 15.B | How is the Pure Food and Drug Act different from the Sherman Antitrust Act?
+*The first protects buyers from unsafe products, and the second protects competition.
+The first raises taxes, and the second lowers them.
+The first applies to railroads, and the second applies to farms.
+The first ended child labor, and the second ended strikes.
+! Both laws regulate business, but they solve different problems.
+@mc 26.B | How did irrigation projects under the Newlands Reclamation Act affect the West?
+*They allowed farms and towns to grow in dry regions.
+They ended the need for railroads.
+They moved farm production to eastern cities.
+They returned dammed rivers to their natural paths.
+! Dams and canals brought water to dry land. They also changed rivers, which harmed some fisheries and communities.
+@mc 5.A | Which change did the 17th Amendment make?
+*Voters began to elect U.S. senators directly.
+Congress gained power to tax incomes.
+Women gained voting rights nationwide.
+States gained power to recall presidents.
+! Before 1913, state legislatures chose senators. The income tax came from the 16th Amendment.
+@ms 22.A | Which two actions are examples of lobbying lawmakers for women’s suffrage? Choose two.
+*Meeting with members of Congress to ask for their votes
+*Organizing letters from voters to state legislators
+Voting illegally to test a law in court
+Refusing to eat while in jail
+! Lobbying tries to persuade lawmakers directly. Test cases and hunger strikes are other forms of protest.
+@drop 5.A | A progressive tax takes a [1] share from people with higher incomes. The [2] Amendment allowed Congress to tax incomes.
+1: *larger / smaller / equal
+2: *16th / 17th / 18th
+! Progressive means the rate rises as income rises. The amendment was ratified in 1913.
+@match 20.B | Match each reform to the situation that shows it.
+Initiative => Citizens gather signatures to propose a law
+Referendum => Voters approve or reject a law on the ballot
+Recall => Voters remove an official before the term ends
+~ A governor vetoes a bill
+! The first three give power directly to voters. A veto is an executive power.
+@scr 5.C | Explain one way the Progressive Party of 1912 influenced American politics even though it lost the election.
+model: The party supported ideas such as limits on child labor and more power for voters. Major parties saw that these ideas were popular and later adopted some of them.
+! A complete answer names an idea and explains how it moved into the major parties or into law.

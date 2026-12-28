@@ -1,0 +1,43 @@
+@mc 16.B | Which action is an example of speculation in the 1920s?
+*Borrowing money to buy stock in hopes of a quick profit
+Keeping savings in a bank account
+Buying a tractor to plant more wheat
+Paying a monthly bill for a radio
+! Speculators take a risk because they expect prices to rise soon. Buying a radio on credit is consumer debt.
+@mc 16.C | What was one effect of Mexican repatriation in the 1930s?
+*Many U.S. citizens of Mexican descent were pressured to leave the country.
+Unemployment ended in the Southwest.
+Mexico joined the New Deal.
+Congress raised immigration quotas for Mexico.
+! Officials blamed one group for a job shortage with many causes. Many people who left had been born in the United States.
+@mc 16.D | Which criticism did conservatives make of the New Deal?
+*It gave the federal government too much power.
+It gave too little power to the president.
+It did not protect bank deposits.
+It cut federal spending too quickly.
+! Conservatives objected to cost and federal power. Critics such as Huey Long complained that the New Deal did too little.
+@mc 19.B | Why did many members of Congress oppose Roosevelt’s 1937 plan to add Supreme Court justices?
+*They believed it would weaken the Court’s independence.
+They believed the Court had too few cases.
+They wanted the states to choose all justices.
+They wanted Roosevelt to become a justice.
+! Adding friendly justices could let one branch control another, which would upset checks and balances.
+@ms 16.E | Which two New Deal reforms still operate today? Choose two.
+*Insurance on bank deposits through the FDIC
+*Pensions through Social Security
+Jobs planting trees in the CCC
+Construction jobs in the WPA
+! The CCC and WPA gave temporary relief and ended in the 1940s. The FDIC and Social Security were meant to last.
+@drop 18.B | Social Security became law in 1935 when [1] passed the bill and [2] signed it.
+1: *Congress / the Supreme Court / the states
+2: *President Roosevelt / President Hoover / the chief justice
+! The program enlarged the federal role. The legislative branch still had to pass the law.
+@match 12.A | Match each part of the Dust Bowl to its role.
+Drought => A natural cause
+Plowing up grassland => A human cause
+Migration to California => An effect
+~ A New Deal bank reform
+! Dry weather and farming practices worked together. Families then left ruined farms.
+@scr 16.B | Explain one reason many banks failed during the early 1930s.
+model: Many people became afraid and withdrew their savings at the same time. Banks had lent out most of the money, so they could not pay everyone and had to close.
+! A complete answer explains how a cause led to failure. Loans that borrowers could not repay would also work.

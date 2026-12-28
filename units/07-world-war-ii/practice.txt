@@ -1,0 +1,43 @@
+@mc 7.A | Which event directly brought the United States into World War II?
+*Japan attacked Pearl Harbor.
+Germany invaded Poland.
+Italy invaded Ethiopia.
+Congress passed Lend-Lease.
+! Several acts of aggression came first, but Congress declared war after the attack on December 7, 1941.
+@mc 7.F | How did victory gardens support the war effort?
+*Families grew some of their own food, which left more for the troops.
+Farmers sold vegetables to raise money for bonds.
+Soldiers planted gardens on the battlefield.
+The government ended rationing in 1942.
+! Home gardens reduced the demand for canned and shipped food.
+@mc 7.E | Which leader commanded the Allied invasion of Normandy?
+*Dwight D. Eisenhower
+Chester Nimitz
+Douglas MacArthur
+George Marshall
+! Nimitz and MacArthur led forces in the Pacific.
+@mc 7.D | Why is the Battle of Midway considered a turning point?
+*Japan lost four aircraft carriers and its advance stopped.
+Germany lost control of France.
+The United States dropped the first atomic bomb.
+The Philippines became independent.
+! Without those carriers, Japan could no longer expand across the Pacific.
+@ms 17.A | Which two changes in the workforce took place during World War II? Choose two.
+*Women took jobs in defense plants.
+*Black workers moved to cities with war industries.
+Unemployment rose above 25 percent.
+Factories stopped hiring because of the draft.
+! The military took workers while production rose, so employers hired people they had often excluded.
+@drop 7.B | Before the attack on Pearl Harbor, Roosevelt aided the Allies through [1]. He called the United States the “arsenal of [2].”
+1: *Lend-Lease / the Neutrality Acts / the League of Nations
+2: *democracy / Europe / industry
+! Lend-Lease sent weapons and supplies to nations fighting the Axis powers.
+@match 7.G | Match each group to its contribution.
+Tuskegee Airmen => Black pilots who flew combat missions in Europe
+Navajo Code Talkers => Marines who sent messages the enemy could not read
+Flying Tigers => American volunteer pilots who defended China
+~ Sailors who captured Hawaii
+! Each group served in a different way. Two of them faced discrimination at home while they served.
+@scr 18.B | Explain how Executive Order 9066 affected the rights of Japanese Americans.
+model: The order let the army force about 120,000 people from their homes into camps. Most were citizens, but the government took their freedom without charging them with a crime.
+! A complete answer names what happened and the right that was denied, such as liberty or due process.
