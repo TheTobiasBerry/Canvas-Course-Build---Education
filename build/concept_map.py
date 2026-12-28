@@ -1,10 +1,11 @@
-"""Render a completed concept map from units/<unit>/concept-map.yaml.
+"""Render a completed concept map from units/<unit>/concept-map.yaml or concept-map.txt.
 
 Outputs concept-map.svg, .png, .pdf and concept-map.html (map plus text equivalent).
 Usage: python3 build/concept_map.py units/08-cold-war
 The map is a grid. Links join neighbouring cells, so every label sits in a clear gap.
 """
 import sys, html, subprocess, json, pathlib, yaml
+from source import cmap
 
 NAVY, GOLD, TEAL, PALE, SAND = "#0D1B2A", "#FFCE76", "#00645E", "#EAF4F3", "#FFF6E3"
 CW, GX, X0 = 380, 104, 40          # cell width, horizontal gap, left margin
@@ -37,7 +38,8 @@ def text(x, y, lines, size, color, weight=400, anchor="start", lh=LH):
 
 def build(unit):
     unit = pathlib.Path(unit)
-    m = yaml.safe_load((unit / "concept-map.yaml").read_text())
+    y = unit / "concept-map.yaml"
+    m = yaml.safe_load(y.read_text()) if y.exists() else cmap(unit / "concept-map.txt")
     nodes = {n["id"]: n for n in m["nodes"]}
     # An unquoted comma inside a YAML flow mapping silently truncates text, so reject stray keys.
     assert all(set(l) == {"from", "to", "label"} for l in m["links"]), "quote link labels that contain commas"

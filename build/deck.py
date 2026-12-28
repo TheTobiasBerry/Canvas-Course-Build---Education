@@ -1,11 +1,12 @@
-"""Build one editable unit deck from units/<unit>/deck.yaml.
+"""Build one editable unit deck from units/<unit>/deck.txt.
 
 Outputs <file>.pptx (editable, imports into Canva), <file>.pdf (classroom copy) and slides.md.
 Usage: python3 build/deck.py units/09-civil-rights
 Slide kinds: photo (navy, archival image), text, compare, choice, close (navy, no image).
 Speaker notes carry TEKS codes, sources and image credits only. They never hold scripts or answers.
 """
-import sys, pathlib, subprocess, yaml
+import sys, pathlib, subprocess
+from source import deck as read_deck
 from PIL import Image, ImageFont
 from pptx import Presentation
 from pptx.util import Emu, Pt
@@ -35,7 +36,7 @@ def lines_needed(text, width, size, bold):
 class Deck:
     def __init__(self, unit):
         self.dir = pathlib.Path(unit)
-        self.d = yaml.safe_load((self.dir / "deck.yaml").read_text())
+        self.d = read_deck(self.dir / "deck.txt")
         self.p = Presentation()
         self.p.slide_width, self.p.slide_height = Emu(1280 * PX), Emu(720 * PX)
         self.slides = [(m, s) for m in self.d["meetings"] for s in m["slides"]]
