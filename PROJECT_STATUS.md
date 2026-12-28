@@ -26,6 +26,8 @@ Local only, with `build/validate.py`. XML parses. Every link and file resolves. 
 
 **Canva.** On December 28, 2026, the ten new decks were imported into the teacher's Canva account as editable presentations. All ten slide counts match the PowerPoint files (265 slides). A visual check of 25 slides, at least two per deck, found the layout, fonts and photographs intact. The other 240 were not viewed in Canva. The existing Unit 8 Canva deck was not changed.
 
+**Item bank test.** `build/item_bank.py` writes two files to `dist/item-bank-test/`. Both hold the same five Unit 9 practice questions. Test A (QTI 2.1) carries a TEKS tag on each question and has no explanations. Test B (QTI 1.2) keeps explanations and shows TEKS codes in titles only. Instructure's public QTI reader (`qti` gem 2.33.0) read both files, the 120 course questions and the 110 secure questions without errors. That is not a Canvas import. It is unknown whether Canvas turns the TEKS data into item bank tags. Next step for this work: import both files, check the Tags and Metadata field, then build the full banks in the format that works.
+
 ## Notes for the teacher
 - Four short constructed response items have no public rationale. Their pages say that the sample answer is ours.
 - Reasoning notes were written from the TEA rationales, not from the full released questions.
