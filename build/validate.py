@@ -51,7 +51,7 @@ teks = collections.defaultdict(set)
 for f in (ROOT / "units").glob("*/deck.txt"):
     d = read_deck(f)
     for k in d["meetings"]:
-        ok(len(k["slides"]) == 5, f"{f.parent.name} meeting {k['n']} slide count")
+        ok(len(k["slides"]) == 6 and sum(x["kind"] == "source" for x in k["slides"]) == 1, f"{f.parent.name} meeting {k['n']} slide count")
         for t in k["teks"].split(","): teks[t.strip()].add(f"{d['unit']}.{k['n']}")
     ps = Presentation(next(f.parent.glob("*.pptx")))
     for i, s in enumerate(ps.slides, 1):
@@ -73,9 +73,17 @@ for f in sorted((ROOT / "units").glob("*/deck.txt")):
     for m in read_deck(f)["meetings"]:
         for s in m["slides"]:
             im = s.get("img")
-            if s["kind"] != "photo": continue
+            if not im: continue
             photos += 1
             ok((f.parent / "images" / im["file"]).exists(), f"{f.parent.name} photograph {im['file']} is missing")
             ok(im.get("url", "").startswith("https://") and im.get("license"), f"{f.parent.name} {im['file']} needs a source record and reuse terms")
-print(f"{photos} slide photographs checked")
+from quiz import parse
+qs = {f.parent.name: parse(f) for f in sorted((ROOT / "units").glob("*/practice.txt"))}
+for u, q in qs.items():
+    ok(len(q) == 8, f"{u} practice count"); ok(sum(bool(x["ev"]) for x in q) >= 3, f"{u} practice needs more evidence")
+    for x in q:
+        ok(x["kind"] not in ("mc", "ms") or all(o in x["notes"] for o, c in x["opts"] if not c), f"{u} wrong choice without a note: {x['stem'][:50]}")
+        for k, v in x["ev"]: ok(k != "img" or (v[1] and f"web_resources/quiz/{v[0]}" in names), f"{u} quiz image {v[0]}")
+print(sum(map(len, qs.values())), "unit practice questions,", sum(bool(x["ev"]) for q in qs.values() for x in q), "with evidence")
+print(f"{photos} slide images checked")
 print(f"{len(res)} resources, {len(modids)} modules, {imgs} images, {len(want)} standards audited"); print("\n".join("FAIL " + b for b in bad) or "ALL LOCAL CHECKS PASSED"); sys.exit(bool(bad))

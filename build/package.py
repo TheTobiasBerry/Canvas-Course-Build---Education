@@ -7,6 +7,7 @@ import csv, html, pathlib, re, sys, zipfile
 from PIL import Image
 from quiz import parse, assessment, meta, gid, images
 from source import deck as read_deck
+import lesson_plans
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 E = html.escape
@@ -179,7 +180,11 @@ def build():
     tiles.append((gid("module", "review"), "$IMS-CC-FILEBASE$/home/review.jpg", "Exam prep", "STAAR Review", "8 sessions"))
     guide = (ROOT / "course/teacher-guide.html").read_text() + "<h2>Editable presentations</h2><ul>" + "".join(
         f'<li><a href="{u["pptx"]}">Unit {n}. {E(u["title"])} (PowerPoint)</a></li>' if u.get("pptx") else f"<li>Unit {n}. The approved deck’s source is ColdWar.zip in the project repository.</li>" for n, u in c.units.items()) + "</ul>"
-    c.module("teacher", "Teacher Resources (keep unpublished)", [c.page("teacher-guide", "Teacher Guide", guide)])
+    tp, meets = [c.page("teacher-guide", "Teacher Guide", guide)], 0
+    for n, u in c.units.items():
+        b, k = lesson_plans.unit(u["dir"], u["lessons"]); meets += k
+        tp.append(c.page(f"unit-{n}-lesson-plans", f"Unit {n} Lesson Plans", b))
+    c.module("teacher", "Teacher Resources (keep unpublished)", tp)
     # Homepage: flex tiles with inline styles only. No scripts, because Canvas removes them.
     tile = "".join(
         f'<div style="flex:1 1 280px;max-width:420px;margin:10px;background-color:#ffffff;border:1px solid #b8c4d0;border-radius:10px;overflow:hidden;">'
@@ -194,7 +199,7 @@ def build():
             f'<p><a style="{B2}" href="{MODS}">Go to Modules</a></p></div></div><h2 style="color:{TEAL};margin-top:28px;">Choose a unit</h2><div style="display:flex;flex-wrap:wrap;margin:0;">{tile}</div>{credits}</div>')
     c.page("america-in-motion", "America in Motion", home, front=True)
     write(c)
-    print(f"modules {len(c.mods)}, pages {sum(k.startswith('wiki_content') for k in c.files)}, quizzes {len(c.quizzes)}, files {len(c.assets)}, STAAR explanations {covered}/55")
+    print(f"modules {len(c.mods)}, pages {sum(k.startswith('wiki_content') for k in c.files)}, quizzes {len(c.quizzes)}, files {len(c.assets)}, STAAR explanations {covered}/55, lesson plans {meets}")
 
 
 def write(c):

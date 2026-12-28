@@ -6,6 +6,7 @@ optional label (points to mark on a line), pct (add a percent sign) or fmt (a Py
 import pathlib, sys, yaml
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.ticker
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INK, GRID, COLORS = "#102844", "#D5DCE4", ["#00897B", "#C27A00"]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 13, "text.color": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK})
@@ -21,7 +22,9 @@ def draw(c, out):
         if c["kind"] == "line":
             a.plot(xs, v, color=COLORS[i], lw=2.5, marker="o" if i == 0 else "s", ms=8, label=n)
             show = c["label"] if "label" in c else range(len(v)) if len(v) <= 8 and len(names) == 1 else (0, len(v) - 1)
-            for k in show: a.annotate(lab(v[k]), (k, v[k]), textcoords="offset points", xytext=(0, 11), ha="center", fontsize=12)
+            for k in show:  # low points get their label underneath, so the line never crosses it
+                low = all(v[j] > v[k] for j in (k - 1, k + 1) if 0 <= j < len(v))
+                a.annotate(lab(v[k]), (k, v[k]), textcoords="offset points", xytext=(0, -20 if low else 11), ha="center", fontsize=12)
         else:
             w = .62 if len(names) == 1 else .38
             pos = [k + (0 if len(names) == 1 else (i - .5) * .41) for k in range(len(xs))]
@@ -29,6 +32,7 @@ def draw(c, out):
             for p, y in zip(pos, v): a.annotate(lab(y), (p, y), textcoords="offset points", xytext=(0, 5), ha="center", fontsize=12)
     a.set_xticks(range(len(xs)), xs); a.set_ylim(0, top * 1.16)
     a.set_ylabel(c["y"]); a.set_title(c["title"], loc="left", fontsize=15, fontweight="bold", pad=34 if len(names) > 1 else 14)
+    a.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(nbins=7, steps=[1, 2, 5, 10], integer=True))
     a.yaxis.set_major_formatter(lambda v, _: format(int(v), ","))
     a.grid(axis="y", color=GRID, lw=.8); a.set_axisbelow(True)
     for s in ("top", "right", "left"): a.spines[s].set_visible(False)

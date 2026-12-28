@@ -1,0 +1,32 @@
+= 1
+a: Students describe the scene and predict what could cause a president to leave office.
+a: The burglary was one crime. The cover-up showed that the president had used his power to block justice.
+a: Teapot Dome was about money. Watergate was about keeping power.
+a: The EPA limits polluters. The Community Reinvestment Act guides banks. Federal rules on speed limits or voting affect states.
+a: Some would say that a pardon put one man above the law. Others would say that it helped the nation move on.
+a: C. Congress and the courts checked the president.
+mixup: Nixon was not removed from office. He resigned before the House voted on impeachment.
+= 2
+a: Students describe the line of cars and list the effects of a fuel shortage.
+a: Higher prices for gas and for goods moved by truck, which increased inflation.
+a: Camp David shows him as a mediator. During the hostage crisis he seemed unable to act.
+a: “Refused to sell” means embargo. “Agreement” means accords. “Held captive” means hostages.
+a: Either view works with a reason. Patience protected lives, but voters saw weakness.
+a: A. The release seemed to belong to Reagan, even though Carter’s team had negotiated it.
+mixup: The embargo came in 1973. The hostage crisis began in 1979.
+= 3
+a: Students describe the closed factory or new growth and predict where people would move.
+a: Push factors include factory closings. Pull factors include jobs, warm weather and lower costs.
+a: The Moral Majority turned out voters. The Heritage Foundation wrote policy.
+a: A supporter might choose job growth. A critic might choose the rising national debt.
+a: Roosevelt saw federal action as the answer to a crisis. Reagan saw federal power as part of the problem.
+a: C. The clue is that members were conservative Christians.
+mixup: The Rust Belt lost factory jobs. The Sun Belt gained people and electoral votes.
+= 4
+a: Students describe the crowd and wall and recall why the wall was built.
+a: Beirut was the attack. Iran-Contra was the secret plan.
+a: Lower defense spending could cost local jobs.
+a: Critics said that the government did too little about AIDS and that some drug sentences were too harsh.
+a: The speech is not enough proof. Look for Soviet records, protests in East Germany and Gorbachev’s reforms.
+a: Accept Watergate, the embargo or the hostage crisis with a clear link to voters’ trust.
+mixup: The Berlin Wall opened in 1989. The Soviet Union broke apart in 1991.

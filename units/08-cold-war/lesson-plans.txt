@@ -1,0 +1,88 @@
+= 1
+a: The three places connect through containment, the goal of stopping the spread of communism.
+a: The shared enemy was gone. The Soviet Union wanted control in Eastern Europe, and the United States wanted elected governments and open trade.
+a: The Marshall Plan. The clue is “replace equipment,” which is economic aid.
+a: C supplies the city with less risk of war. Risks include crashes, bad weather and running out of supplies.
+a: An attacker would face many nations at once, so an attack would cost much more.
+src: “I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures. . . . I believe that our help should be primarily through economic and financial aid.” || President Harry S. Truman, address to Congress, March 12, 1947
+ask: What does “subjugation” mean here? It means being brought under someone else’s control.
+ask: Which kind of help does Truman stress? How does the Marshall Plan fit?
+ask: Is this a promise to fight everywhere? Underline the word that limits it.
+mixup: Containment means holding communism where it was. It does not mean removing it from places that already had it.
+= 2
+a: No. Food can help people survive, but an invasion called for a military response.
+a: North Korea invaded the South in June 1950. Before that, the border divided two governments.
+a: The goal had grown from saving South Korea to uniting Korea by force.
+a: It stopped the fighting near the old border and kept South Korea independent. No peace treaty followed.
+a: South Korea remained independent, so communism did not spread to it.
+src: “The whole purpose of what we are doing is to prevent world war III. Starting a war is no way to make peace. . . . A third world war might dig the grave not only of our Communist opponents but also of our own society.” || President Harry S. Truman, Farewell Address, January 1953
+ask: What does Truman want to prevent? What new danger makes that war different?
+ask: How would General MacArthur answer him?
+ask: What does this source help explain about a limited war?
+mixup: The Korean War ended with an armistice near the 38th parallel. South Korea did not fall.
+= 3
+a: Credible evidence includes documents, more than one witness or a confirmed act. A rumor is not enough.
+a: Each side built weapons to feel safe, and the other side saw the weapons as a threat.
+a: “Chaired HUAC.” HUAC was a House committee, and McCarthy was a senator.
+a: It establishes only that someone claims the teacher was at a meeting.
+a: The Crucible used a story about witch trials to question fear. Rock and roll let young people question social rules.
+src: “I don’t want to see the Republican Party ride to political victory on the Four Horsemen of Calumny—Fear, Ignorance, Bigotry and Smear.” || Senator Margaret Chase Smith, June 1, 1950
+ask: “Calumny” means false charges that damage a person’s name. Whom is Smith criticizing?
+ask: She was a Republican, as McCarthy was. Why does that make the speech stronger?
+ask: Which of the four “horsemen” can you find in the teacher example?
+mixup: McCarthy did not lead HUAC. HUAC belonged to the House, and he served in the Senate.
+= 4
+a: Families would need furniture, appliances and cars, so stores, factories and gas stations would gain customers.
+a: The lender could refuse the loan. The benefit depended on private banks and local rules.
+a: Refrigerators use steel, motors and glass, so more sales mean more factory orders.
+a: A contract adds jobs in the factory and nearby shops. A canceled contract can remove both.
+a: The best detail connects a federal action, such as a guaranteed loan, to families buying homes.
+src: “In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex.” || President Dwight D. Eisenhower, Farewell Address, January 17, 1961
+ask: Which two groups make up the “military-industrial complex”?
+ask: Why would a former general give this warning?
+ask: How could a town that depends on defense jobs disagree with him?
+mixup: The GI Bill backed loans. It did not give veterans free houses.
+= 5
+a: Success in space showed scientific skill, and the same rockets could carry weapons.
+a: Leaders believed that better math, science and language skills would help the nation compete with the Soviet Union.
+a: Kennedy’s goals included the Peace Corps, a moon landing and stronger defense.
+a: The quarantine gave both sides time to talk. Air strikes could have started a war.
+a: Each president used pressure without a direct attack and left the Soviets a way to step back.
+src: “We choose to go to the moon in this decade and do the other things, not because they are easy, but because they are hard, because that goal will serve to organize and measure the best of our energies and skills.” || President John F. Kennedy, Rice University, Houston, September 12, 1962
+ask: What reason does Kennedy give for choosing a hard goal?
+ask: Which Cold War reason does he leave out of this sentence?
+ask: Why was Houston a useful place to give this speech?
+mixup: The Bay of Pigs invasion came in 1961. The Cuban Missile Crisis came in 1962.
+= 6
+a: The United States wanted to keep South Vietnam from falling to communism.
+a: Containment is what leaders wanted. The domino theory is what they feared would happen.
+a: The nationalist might see a fight for independence. The official might see communist expansion.
+a: Congress voted for wide war powers based partly on an attack that did not happen.
+a: The words let the president decide what steps to take, so Congress did not vote on each one.
+src: “We must also recognize that . . . to ignore aggression now would only increase the danger of a much larger war.” || President Lyndon B. Johnson, State of the Union Address, January 1965
+ask: What does Johnson say would happen if the nation did nothing?
+ask: Which events of the 1930s might he have in mind?
+ask: How could a critic use the same words to argue against escalation?
+mixup: Congress did not declare war on North Vietnam. The Gulf of Tonkin Resolution gave broad permission.
+= 7
+a: Tet shocked viewers who had been told that the war was going well.
+a: Television made the distance between official claims and events easier to see.
+a: A crowd shows that many people care. It does not measure the views of those who stayed home.
+a: The Tinker decision was a court ruling. The 26th Amendment needed approval by the states.
+a: The attackers lost many soldiers and positions, yet the scale of the attack convinced many Americans that victory was not near.
+src: “We found that not only was it a civil war, an effort by a people who had for years been seeking their liberation from any colonial influence whatsoever . . .” || John Kerry, Vietnam veteran, testimony to the Senate, April 1971
+ask: How does Kerry’s service affect the way listeners judge his words?
+ask: How does his view of the war differ from the domino theory?
+ask: Which clause in the First Amendment protects this testimony?
+mixup: The attackers did not win Tet on the battlefield. Its effect was on public opinion.
+= 8
+a: Nixon moved combat duties to South Vietnamese forces while U.S. troops withdrew.
+a: South Korea’s government survived. South Vietnam’s did not.
+a: The War Powers Resolution, because the president must report within 48 hours.
+a: China and the Soviet Union distrusted each other, so each had a reason to improve relations with the United States.
+a: Vietnam is a strong choice. South Korea survived with U.S. help, while South Vietnam fell even after a long war.
+src: “We have great differences with both powers. We shall continue to have great differences. But peace depends on the ability of great powers to live together on the same planet despite their differences.” || President Richard Nixon, State of the Union Address, January 1972
+ask: Which two powers does Nixon mean?
+ask: Which word from this lesson names the policy he describes?
+ask: Does this statement end containment or change its method? Explain.
+mixup: U.S. combat troops left in 1973. Saigon fell in 1975.
