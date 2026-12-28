@@ -24,15 +24,15 @@ Scandal also hurt trust. Interior Secretary Albert Fall took bribes to lease gov
 * choice | What was the purpose of Mellon’s tax policy?
 Andrew Mellon believed high tax rates discouraged investment. Which result did he expect from tax cuts?
 - Government would spend more on social programs.
-- Businesses would invest more, produce more and hire more workers.
-- Farmers would receive higher crop prices from the government.
 - Imports would become cheaper than American goods.
+- Farmers would receive higher crop prices from the government.
+- Businesses would invest more, produce more and hire more workers.
 > Choose one. Which later president’s tax ideas, still ahead this year, might sound similar?
 
 = 2 | Immigration and nativism | 6A, 15C, 22B | https://history.state.gov/milestones/1921-1936/immigration-act https://www.archives.gov/
 * photo | Who was welcome in the 1920s?
 img: ellis-island.jpg | Immigrants with bags and bundles wait in line at Ellis Island. | Immigrants at Ellis Island, early 1900s. Library of Congress. | Ellis Island immigrants arriving Library of Congress 1900s
-Tax review. B describes Mellon’s theory. While the economy grew, many native-born Americans wanted fewer newcomers. In 1921, Congress set the first broad limits on European immigration.
+Tax review. D describes Mellon’s theory. While the economy grew, many native-born Americans wanted fewer newcomers. In 1921, Congress set the first broad limits on European immigration.
 > Today, connect fear after the war to laws that shut people out.
 * text | The first Red Scare
 In 1917, communists took power in Russia. In 1919, strikes and mail bombs in the United States frightened many people. They feared a revolution at home.
@@ -58,7 +58,7 @@ The law based each country’s limit on the U.S. population in 1890, before most
 
 = 3 | Harlem and changing roles | 6A, 6B, 24A, 24B, 24C, 25C | https://www.loc.gov/collections/ https://www.archives.gov/publications/prologue/
 * photo | How did new voices change culture?
-img: harlem-jazz.jpg | A jazz band poses with trumpets, a trombone, a banjo, drums and a piano. | King Oliver’s Creole Jazz Band with Louis Armstrong, 1923. | King Oliver Creole Jazz Band 1923 Louis Armstrong
+img: harlem-jazz.jpg | Langston Hughes wears a dark suit and looks to one side. | Writer Langston Hughes, 1936. Carl Van Vechten, Library of Congress. | https://www.loc.gov/pictures/item/2004663043/ | No known restrictions on publication
 Quota review. B explains the choice of 1890. The Great Migration was also changing who lived in northern cities, and those cities began to sound different.
 > Today, trace how Black artists and modern women challenged old expectations.
 * text | The Harlem Renaissance
@@ -78,15 +78,15 @@ Change had limits. Employers paid women less and often fired them when they marr
 * choice | What did the Harlem Renaissance accomplish?
 Langston Hughes wrote, “I, too, sing America.” Which effect of the Harlem Renaissance does this line show?
 - It ended segregation in northern cities.
-- It expressed Black identity and claimed a full place in American culture.
-- It persuaded most Black Americans to return to the South.
 - It created the first immigration quotas.
+- It persuaded most Black Americans to return to the South.
+- It expressed Black identity and claimed a full place in American culture.
 > Choose one. Which single word in the line does the most work?
 
 = 4 | Prohibition and a divided culture | 6A, 6B, 28B | https://www.archives.gov/milestone-documents/volstead-act https://www.loc.gov/item/today-in-history/july-10/
 * photo | Did Prohibition work?
 img: prohibition.jpg | Officials watch as men pour barrels of liquor into a sewer. | Liquor poured into a sewer during Prohibition, New York, about 1921. Library of Congress. | Prohibition liquor poured into sewer New York deputy police commissioner Leach 1921
-Harlem review. B matches the word too, which claims a place. In 1920, the nation banned making and selling alcohol. Many people kept drinking.
+Harlem review. D matches the word “too,” which claims a place. In 1920, the nation banned making and selling alcohol. Many people kept drinking.
 > Today, explain the effects of Prohibition and the clash between modern and traditional values.
 * text | Two effects of Prohibition
 Demand for alcohol did not disappear, so illegal sales became a business. Gangsters such as Al Capone made millions and used violence to control it. They paid police and officials to look away.

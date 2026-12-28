@@ -288,7 +288,7 @@ Great Society review. B describes Medicare. In the same years, farmworkers, wome
 
 **Today, connect each group’s problem to its strategy and result.**
 
-Image: Cesar Chavez speaks with a United Farm Workers flag behind him. Credit: Cesar Chavez, 1970s. National Archives.
+Image: Cesar Chavez stands outdoors holding folded papers. Credit: Cesar Chavez at a farmworkers’ rally, Delano, California, 1972.
 
 ## 32. Farmworkers used a national boycott
 
@@ -331,7 +331,7 @@ Growers refuse to negotiate with farmworkers who have little money and few legal
 
 ## 36. Did the movement reach its goals?
 
-Farmworker review. A turned shoppers into allies. By 1968, major laws had passed, but many Black communities still faced poverty, poor housing and police violence.
+Farmworker review. A turned shoppers into allies. By 1968, major laws had passed, but many Black communities still faced poverty, poor housing and police violence. Marchers carried those issues to Washington.
 
 **Today, compare strategies and judge which changes lasted.**
 

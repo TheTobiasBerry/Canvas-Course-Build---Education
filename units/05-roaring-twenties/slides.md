@@ -100,7 +100,7 @@ Quota review. B explains the choice of 1890. The Great Migration was also changi
 
 **Today, trace how Black artists and modern women challenged old expectations.**
 
-Image: A jazz band poses with trumpets, a trombone, a banjo, drums and a piano. Credit: King Oliver’s Creole Jazz Band with Louis Armstrong, 1923.
+Image: Langston Hughes wears a dark suit and looks to one side. Credit: Writer Langston Hughes, 1936. Carl Van Vechten, Library of Congress.
 
 ## 12. The Harlem Renaissance
 

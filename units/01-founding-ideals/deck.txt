@@ -4,7 +4,7 @@ file: Unit_1_Founding_Documents_and_American_Ideals
 
 = 1 | Declaration and natural rights | 1A, 28A, 29B | https://www.archives.gov/founding-docs/declaration-transcript
 * photo | Founding Documents and American Ideals
-img: declaration.jpg | The first printed copy of the Declaration of Independence in dense black type. | Declaration of Independence, July 1776 printing. Continental Congress. | https://commons.wikimedia.org/wiki/File:US-original-Declaration-1776.jpg
+img: declaration.jpg | The first printed copy of the Declaration of Independence in dense black type. | Declaration of Independence, July 1776 printing. Continental Congress. | https://commons.wikimedia.org/wiki/File:US-original-Declaration-1776.jpg | Public domain in the U.S.
 Americans still quote a document written in 1776. Reformers used its words to end slavery, win the vote and challenge segregation.
 > Today, explain what the Declaration was written to do and which ideas gave it lasting power.
 * text | Why declare independence?
@@ -24,15 +24,15 @@ Later reformers held the country to its own words. In 1852, Frederick Douglass a
 * choice | Which idea is at work?
 Voters remove a mayor who ignored their needs and choose a new one. Which idea from the Declaration does this show most clearly?
 - Unalienable rights
-- Consent of the governed
-- Taxation without representation
 - Loyalty to a monarch
+- Taxation without representation
+- Consent of the governed
 > Choose one. Restate the idea in your own words before you explain the match.
 
 = 2 | Constitution and limits on power | 1A, 19B, 31A | https://www.archives.gov/founding-docs/constitution-transcript
 * photo | How do you limit a government?
 img: constitution-signing.jpg | George Washington stands above delegates gathered to sign the Constitution. | Scene at the Signing of the Constitution. Howard Chandler Christy, 1940. | Howard Chandler Christy Scene at the Signing of the Constitution
-Declaration review. B fits because voters give power and can take it away. In 1787, delegates had to build a government strong enough to work and too limited to become a tyranny.
+Declaration review. D fits because voters give power and can take it away. In 1787, delegates had to build a government strong enough to work and too limited to become a tyranny.
 > Today, trace how each branch gets power and how the others can stop it.
 * text | Separation of powers
 The Constitution divides power among three branches. Congress makes laws. The president carries them out and commands the military. Federal courts interpret laws and the Constitution.
@@ -50,16 +50,16 @@ Try the math. The House has 435 voting members and the Senate has 100. If everyo
 > Two-thirds means 290 in the House and 67 in the Senate. Why did the framers make this difficult?
 * choice | Who checks whom?
 The Supreme Court rules that a law passed by Congress and signed by the president violates the Constitution. Which description is correct?
-- The legislative branch checks the judicial branch.
-- The executive branch checks the legislative branch.
 - The judicial branch checks the legislative and executive branches.
+- The executive branch checks the legislative branch.
+- The legislative branch checks the judicial branch.
 - The states check the federal government.
 > Choose one. Name the branch that acts first, then the branches whose action is stopped.
 
 = 3 | Bill of Rights and the states | 1A, 1B, 20A | https://www.archives.gov/founding-docs/bill-of-rights-transcript https://www.oyez.org/cases/1960/236
 * photo | Why add a Bill of Rights?
 img: bill-of-rights.jpg | A large handwritten parchment lists the proposed amendments to the Constitution. | Bill of Rights, 1789. National Archives. | Bill of Rights original parchment National Archives 1789 Pg1of1
-Checks review. C is correct because a court stops a law made by the other two branches. Many Americans in 1787 still wanted their rights written down.
+Checks review. A is correct because a court stops a law made by the other two branches. Many Americans in 1787 still wanted their rights written down.
 > Today, explain what the first ten amendments protect and how they came to limit the states.
 * text | A promise that won support
 Federalists supported the new Constitution. Antifederalists feared a powerful national government that could crush personal liberty. Several states approved the Constitution but asked for a list of rights.
@@ -85,7 +85,7 @@ A state officer searches a home without a warrant or a legal reason. Because of 
 
 = 4 | Citizenship and national ideals | 1C, 2A, 21A, 21B, 22C | https://www.archives.gov/founding-docs https://www.loc.gov/exhibits/religion/
 * photo | What holds a diverse nation together?
-img: great-seal.jpg | An eagle holds an olive branch, arrows and a ribbon reading E Pluribus Unum. | Great Seal of the United States, first engraving, 1786. James Trenchard. | Great Seal of the United States 1786 Trenchard engraving
+img: great-seal.jpg | An eagle holds an olive branch, arrows and a ribbon reading E Pluribus Unum. | The Great Seal design, 1890s print. Andrew B. Graham, Library of Congress. | https://www.loc.gov/pictures/item/2014648403/ | No known restrictions on publication
 Mapp review. A follows from the ruling. Look for the Latin words on the ribbon. They mean “out of many, one.”
 > Today, explain two national mottos and five values that visitors noticed in the young United States.
 * compare | Two mottos, two messages

@@ -24,15 +24,15 @@ The Court said separate facilities were legal if they were equal. States then us
 * choice | Which claim explains the long reach of Plessy?
 A student must explain one way Plessy v. Ferguson affected African Americans. Which response gives a cause and its effect?
 - Plessy was a Supreme Court case about a train in 1896.
-- Plessy ended segregation in railroad cars across the South.
 - Plessy allowed separate facilities, so states could legally send Black children to poorly funded schools.
+- Plessy ended segregation in railroad cars across the South.
 - Plessy gave African Americans the right to vote.
 > Choose one. Then underline the word that connects the cause to the effect.
 
 = 2 | Integration by order and by court | 9G, 9H, 9J, 20A, 23A | https://www.archives.gov/milestone-documents/executive-order-9981 https://www.archives.gov/milestone-documents/brown-v-board-of-education https://www.archives.gov/milestone-documents/executive-order-10730
 * photo | Who had the power to end segregation?
 img: littlerock.jpg | Soldiers escort Black students up the steps of Central High School. | Soldiers escort the Little Rock Nine, September 1957. U.S. Army. | 101st Airborne Little Rock Nine escort Central High School 1957
-Plessy review. C is strongest because the word so links the ruling to unequal schools. Look at the soldiers. Why would students need them to enter a school?
+Plessy review. B is strongest because the word “so” links the ruling to unequal schools. Look at the soldiers. Why would students need them to enter a school?
 > Today, compare how a president, the courts and a governor used government power.
 * text | Truman integrated the armed forces
 More than one million African Americans served in World War II in segregated units. Many returned to a country that still denied them equal treatment.
@@ -51,15 +51,15 @@ President Eisenhower sent the 101st Airborne Division and placed the state’s G
 * choice | Match the action to the power
 Which action is an example of a president using executive power to end segregation in the military?
 - The Supreme Court decided Brown v. Board of Education.
-- Truman issued Executive Order 9981.
-- Congress passed the Civil Rights Act of 1964.
 - The NAACP filed a lawsuit against a school district.
+- Congress passed the Civil Rights Act of 1964.
+- Truman issued Executive Order 9981.
 > Three choices expanded civil rights in some way. What clue in the question rules out the others?
 
 = 3 | Montgomery and nonviolent organizing | 9C, 9D, 22A, 25D, 28F | https://www.archives.gov/education/lessons/rosa-parks https://kinginstitute.stanford.edu/montgomery-bus-boycott
 * photo | How can ordinary people force change?
 img: parks.jpg | Rosa Parks sits in the foreground with Martin Luther King Jr. behind her. | Rosa Parks with Martin Luther King Jr., about 1955. National Archives. | Rosa Parks Martin Luther King 1955
-Military review. B names a president acting through an order. On December 1, 1955, Rosa Parks refused to give up her bus seat in Montgomery, Alabama. She was an experienced NAACP member.
+Military review. D names a president acting through an order. On December 1, 1955, Rosa Parks refused to give up her bus seat in Montgomery, Alabama. She was an experienced NAACP member.
 > Today, evaluate how local organizers turned one arrest into lasting change.
 * text | The Montgomery Bus Boycott
 Jo Ann Robinson and the Women’s Political Council spread the call to stay off the buses. Leaders chose a young minister, Martin Luther King Jr., as spokesman. Volunteers ran a car pool for thousands of riders.
@@ -85,7 +85,7 @@ Claim. The Montgomery boycott succeeded because it was well organized. Which two
 
 = 4 | Birmingham, Washington and a new law | 9F, 9G, 9H, 18B | https://www.archives.gov/milestone-documents/civil-rights-act https://www.archives.gov/exhibits/featured-documents/mlk-speech
 * photo | How did protest become law?
-img: march.jpg | Leaders link arms at the front of a huge crowd carrying signs for jobs and rights. | March on Washington, August 28, 1963. National Archives 542010. | https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg
+img: march.jpg | Leaders link arms at the front of a huge crowd carrying signs for jobs and rights. | March on Washington, August 28, 1963. National Archives 542010. | https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg | Public domain in the U.S.
 Montgomery review. The rides and the year of commitment both show planning. In 1963, organizers faced a harder test in Birmingham, one of the most segregated cities in the country.
 > Today, connect King’s arguments to the Civil Rights Act of 1964 and to the officials who fought it.
 * text | Birmingham, 1963
@@ -112,7 +112,7 @@ President Johnson signed the act in July 1964. It banned segregation in public p
 
 = 5 | Selma and voting rights | 9G, 9I, 20B, 22B, 30A | https://www.archives.gov/milestone-documents/voting-rights-act https://www.usccr.gov/
 * photo | Why march for the vote in 1965?
-img: selma.jpg | Marchers carrying U.S. flags walk along a road from Selma to Montgomery. | Marchers from Selma to Montgomery, 1965. Peter Pettus, Library of Congress. | Peter Pettus Selma to Montgomery march 1965
+img: selma.jpg | Marchers carrying U.S. flags walk along a road from Selma to Montgomery. | Marchers from Selma to Montgomery, 1965. Peter Pettus, Library of Congress. | https://commons.wikimedia.org/wiki/File:Selma_to_Montgomery_Marches.jpg | Public domain in the U.S.
 Rights review. B is correct because the 1964 act covered restaurants. Black citizens in Selma still faced unfair tests and threats when they tried to register.
 > Today, separate two voting reforms and use evidence to judge their effect.
 * compare | Two reforms, two barriers
@@ -133,14 +133,14 @@ Draw two bars on a scale from 0 to 100 percent. Label the years. Then write one 
 Use the Mississippi figures. Which statement goes no further than the evidence allows?
 - Every eligible Black citizen in Mississippi voted in 1967.
 - Racism ended after the Voting Rights Act.
-- Black voter registration rose sharply after federal enforcement began.
 - The 24th Amendment caused all of the increase.
+- Black voter registration rose sharply after federal enforcement began.
 > Registration makes voting possible. Why is it different from turnout?
 
 = 6 | The Great Society | 17D, 25A | https://www.archives.gov/milestone-documents/medicare-and-medicaid-act https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-poverty-people.html
 * photo | Could government reduce poverty?
 img: medicare.jpg | President Johnson sits at a table signing a bill beside Harry Truman. | Johnson signs Medicare into law beside Harry Truman, July 30, 1965. LBJ Library. | Lyndon Johnson signing Medicare bill Harry Truman 1965
-Voting review. C stays within the evidence. President Johnson called his domestic plan the Great Society. It aimed to reduce poverty, improve schools and widen access to health care.
+Voting review. D stays within the evidence. President Johnson called his domestic plan the Great Society. It aimed to reduce poverty, improve schools and widen access to health care.
 > Today, match each program to the people it served and the change it was meant to produce.
 * text | The War on Poverty
 The Economic Opportunity Act of 1964 attacked poverty by building skills. Job Corps trained young people for work. VISTA sent volunteers to poor communities. Local groups received funds to run their own programs.
@@ -159,15 +159,15 @@ Millions of older Americans gained hospital coverage. Critics argued that the pr
 * choice | Which outcome belongs to the Great Society?
 A question asks for one direct result of Great Society legislation. Which answer fits?
 - Banks received federal insurance on deposits.
-- Older Americans gained access to health insurance.
 - Women won the right to vote.
+- Older Americans gained access to health insurance.
 - States were required to integrate the armed forces.
 > Sort the wrong answers. Which one belongs to the New Deal? Which to a 1920 amendment? Which was a president’s order?
 
 = 7 | A wider movement for rights | 9C, 9D, 17D, 20A, 24B, 25A | https://www.loc.gov/exhibits/ https://www.oyez.org/cases/1940-1955/347us475
 * photo | Who else organized for equal rights?
-img: chavez.jpg | Cesar Chavez speaks with a United Farm Workers flag behind him. | Cesar Chavez, 1970s. National Archives. | Cesar Chavez United Farm Workers 1970s National Archives
-Great Society review. B describes Medicare. In the same years, farmworkers, women and Native Americans built movements of their own.
+img: chavez.jpg | Cesar Chavez stands outdoors holding folded papers. | Cesar Chavez, Delano, California, 1972. Photo by Joel Levine, CC BY 3.0. | https://commons.wikimedia.org/wiki/File:Cesar_chavez_crop2.jpg | CC BY 3.0
+Great Society review. C describes Medicare. In the same years, farmworkers, women and Native Americans built movements of their own.
 > Today, connect each group’s problem to its strategy and result.
 * text | Farmworkers used a national boycott
 Cesar Chavez and Dolores Huerta founded a farmworkers’ union in 1962. Many field workers were Mexican American or Filipino. They faced low pay, unsafe pesticides and little legal protection.
@@ -194,7 +194,7 @@ Growers refuse to negotiate with farmworkers who have little money and few legal
 = 8 | Strategies, 1968 and lasting change | 2B, 9A, 9E, 9I, 25C, 25D, 29A | https://www.archives.gov/research/african-americans/black-power/black-panthers https://www.supremecourt.gov/about/biographies.aspx
 * photo | Did the movement reach its goals?
 img: memphis.jpg | Rows of people march with signs after the assassination of Martin Luther King Jr. | Demonstration after King’s assassination, April 1968. Library of Congress. | Warren Leffler 1968 King assassination demonstration Library of Congress march
-Farmworker review. A turned shoppers into allies. By 1968, major laws had passed, but many Black communities still faced poverty, poor housing and police violence.
+Farmworker review. A turned shoppers into allies. By 1968, major laws had passed, but many Black communities still faced poverty, poor housing and police violence. Marchers carried those issues to Washington.
 > Today, compare strategies and judge which changes lasted.
 * compare | King and the Black Panthers
 ## Martin Luther King Jr.

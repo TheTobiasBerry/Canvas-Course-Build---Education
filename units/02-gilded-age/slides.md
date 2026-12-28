@@ -6,7 +6,7 @@ Look at the walls of this house. The family built it from the ground itself. Wha
 
 **Today, explain how federal land policy and railroads moved people west and changed the frontier.**
 
-Image: A family stands with their livestock in front of a house built from blocks of sod. Credit: A Nebraska family at their sod house, 1880s. Solomon Butcher.
+Image: A family sits and stands in front of a sod house built into a hillside. A cow stands on the hill above the roof. Credit: The Rawding family at their sod house, Nebraska, 1886. Solomon Butcher.
 
 ## 2. Land and rails pulled settlers west
 
@@ -34,7 +34,7 @@ The land was flat and open, with few trees and little rain. Railroads made suppl
 
 Gold drew about 100,000 people toward Canada’s Yukon by way of Alaska. Steep mountain passes, bitter cold and few supply routes stopped most of them.
 
-**The same nation, two very different journeys. Which physical feature made the biggest difference?**
+**These were two very different journeys. Which physical feature made the biggest difference?**
 
 ## 5. Which policy best explains the change?
 
@@ -53,7 +53,7 @@ Settlement review. B connects policy to migration. Railroads and farms spread ac
 
 **Today, compare two federal policies and explain what forced assimilation was meant to do.**
 
-Image: Rows of Native American students in uniforms sit and stand outside a school building. Credit: Students at Carlisle Indian School, Pennsylvania, 1880s.
+Image: Native American students in school uniforms read at desks as a teacher stands at the chalkboard. Credit: A class at Carlisle Indian School, Pennsylvania, 1901. Frances B. Johnston, Library of Congress.
 
 ## 7. From treaties to reservations
 
@@ -100,7 +100,7 @@ Dawes review. B names both land and culture. While farms spread west, mills like
 
 **Today, trace the effects of steel and judge how much power one company should have.**
 
-Image: Smoke rises from the tall stacks of a steel mill beside a river. Credit: Steel works at Homestead, Pennsylvania, about 1905. Library of Congress.
+Image: A long row of smokestacks rises above a steel mill. A locomotive and workers stand in front. Credit: Homestead Steel Works, Pennsylvania, about 1907. Library of Congress.
 
 ## 12. One invention, many effects
 
@@ -226,7 +226,7 @@ Then come the steps. The applicant files a form, attends an interview and passes
 
 ## 25. Which effect did rapid urban growth cause?
 
-Between 1870 and 1900, New York and Chicago grew by millions of people. Which problem was the most direct result?
+Between 1870 and 1900, New York and Chicago each gained more than a million people. Which problem was the most direct result?
 
 - A. Farmland became more crowded than cities.
 - B. Housing and sanitation could not keep up with population.
@@ -237,11 +237,11 @@ Between 1870 and 1900, New York and Chicago grew by millions of people. Which pr
 
 ## 26. Who really ran the city?
 
-Urban growth review. B names the direct result. City bosses offered help that governments did not. What does the artist suggest by replacing the head with a money bag?
+Urban growth review. B names the direct result. City bosses offered help that governments did not. In this cartoon, what does the artist suggest about who controls the count of votes?
 
 **Today, explain how political machines gained votes and how reformers tried to change government jobs.**
 
-Image: A cartoon shows a heavy politician with a money bag in place of his head. Credit: “The Brains,” a cartoon of Boss Tweed, 1871. Thomas Nast, Harper’s Weekly.
+Image: In a cartoon, Boss Tweed leans on a box marked “In counting there is strength.” A ballot jar stands behind him. Credit: “That’s What’s the Matter,” 1871. Thomas Nast, Harper’s Weekly.
 
 ## 27. Why did people support machines?
 

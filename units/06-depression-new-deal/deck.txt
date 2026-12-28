@@ -4,7 +4,7 @@ file: Unit_6_The_Great_Depression_and_New_Deal
 
 = 1 | Speculation and bank failures | 2B, 16B | https://www.federalreservehistory.org/essays/great-depression https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
 * photo | The Great Depression and New Deal
-img: crash.jpg | A large crowd gathers outside the New York Stock Exchange on Wall Street. | Crowd outside the New York Stock Exchange, 1929. | crowd Wall Street stock exchange October 1929 crash
+img: crash.jpg | A large crowd gathers outside the New York Stock Exchange on Wall Street. | Crowd outside the New York Stock Exchange, 1929. | https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg | Public domain in the U.S.
 In September 1929, stock prices had never been higher. By mid-November, they had lost almost half their value. Why did so many people rush to Wall Street?
 > Today, separate the causes of the Great Depression from the event that announced it.
 * text | What is speculation?
@@ -50,16 +50,16 @@ Critics said charities had run out of money. They wanted the federal government 
 > Hoover did take action. Why did many people believe it was not enough?
 * choice | Which statement matches Hoover’s view?
 A city asks the president for federal money to feed unemployed families in 1931. Which reply fits Hoover’s philosophy?
-- The federal government will hire every unemployed worker.
 - Local charities and communities should lead relief efforts.
+- The federal government will hire every unemployed worker.
 - Congress should guarantee pensions to all older Americans.
 - The government should take ownership of the banks.
 > Choose one. How would a mayor with an empty budget respond?
 
 = 3 | Dust Bowl and migration | 12, 26B, 28A | https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/ https://www.nrcs.usda.gov/
 * photo | Was the Dust Bowl natural?
-img: dust-storm.jpg | A farmer and two boys hurry toward a shed through blowing dust. | Dust storm, Cimarron County, Oklahoma, 1936. Arthur Rothstein. | https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg
-Hoover review. B matches his trust in local help. On the southern Plains, families faced a second disaster. What evidence of damage can you find in this photograph?
+img: dust-storm.jpg | A farmer and two boys hurry toward a shed through blowing dust. | Dust storm, Cimarron County, Oklahoma, 1936. Arthur Rothstein. | https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg | Public domain in the U.S.
+Hoover review. A matches his trust in local help. On the southern Plains, families faced a second disaster. What evidence of damage can you find in this photograph?
 > Today, separate natural causes from human choices and explain how farming changed.
 * compare | Two causes came together
 ## Drought
@@ -78,15 +78,15 @@ Farmers were paid to use the new methods. Scientists later developed better irri
 * choice | What can this photograph prove?
 Look again at the 1936 photograph from Oklahoma. A student wants to use it as evidence. Which claim does it support best?
 - Every farmer in Oklahoma moved to California.
-- Blowing soil made daily life on some farms difficult.
 - Drought was the only cause of the Dust Bowl.
+- Blowing soil made daily life on some farms difficult.
 - New Deal programs ended the storms.
 > Choose one. What other source would you need to prove how much the harvest fell?
 
 = 4 | Relief, recovery and reform | 16D, 16E, 25D | https://www.archives.gov/milestone-documents/social-security-act https://www.fdic.gov/about/history/
 * photo | What was new about the New Deal?
-img: ccc.jpg | Young men in work clothes use tools at a Civilian Conservation Corps site. | Civilian Conservation Corps workers, 1930s. National Archives. | Civilian Conservation Corps workers 1930s National Archives enrollees
-Photograph review. B stays within what the picture shows. Roosevelt promised a “new deal” for Americans. In his first 100 days, Congress passed 15 major laws.
+img: ccc.jpg | Young men dig in rocky ground with picks and shovels. | Civilian Conservation Corps workers, Maryland, 1935. Carl Mydans, Library of Congress. | https://www.loc.gov/pictures/item/2017713888/ | No known restrictions on publication
+Photograph review. C stays within what the picture shows. Roosevelt promised a “new deal” for Americans. In his first 100 days, Congress passed 15 major laws.
 > Today, sort New Deal programs by purpose and explain why some people opposed them.
 * text | Relief, recovery and reform
 Relief gave people help right away. The Civilian Conservation Corps (CCC) hired young men to plant trees and build parks. The Works Progress Administration (WPA) built roads and schools and hired artists.
@@ -105,15 +105,15 @@ First Lady Eleanor Roosevelt traveled widely and reported what she saw. She push
 * choice | Which argument would a conservative critic make?
 A business owner speaks against the New Deal in 1936. Which statement best fits that view?
 - The government should give every family a guaranteed income.
-- Federal programs interfere with free enterprise and expand government too far.
-- The New Deal does not spend enough on relief.
 - Banks should be owned by the government.
+- The New Deal does not spend enough on relief.
+- Federal programs interfere with free enterprise and expand government too far.
 > Choose one. Which answer sounds more like Huey Long?
 
 = 5 | Courts and federal power | 18A, 18B, 19B | https://www.fjc.gov/history/timeline/fdrs-court-packing-plan https://www.archives.gov/
 * photo | How much power should a president have?
 img: fdr-signing.jpg | Franklin Roosevelt signs a bill at his desk as lawmakers stand behind him. | Roosevelt signs the Social Security Act, August 14, 1935. Library of Congress. | Franklin Roosevelt signing Social Security Act 1935
-Opposition review. B fits a conservative critic. The New Deal made the federal government a part of daily life. Not every branch agreed with the change.
+Opposition review. D fits a conservative critic. The New Deal made the federal government a part of daily life. Not every branch agreed with the change.
 > Today, explain how the New Deal changed federal power and how the other branches answered.
 * text | The federal role grew
 Before the 1930s, most Americans had little contact with Washington except through the mail. States and charities handled relief. The New Deal made the federal government responsible for jobs, pensions and bank safety.

@@ -50,16 +50,16 @@ The 2000 election came down to Florida. In Bush v. Gore, the Supreme Court stopp
 > The House impeaches. The Senate holds the trial. Which branch ended the 2000 recount?
 * choice | Which argument would a NAFTA critic make?
 A union leader speaks against NAFTA in 1993. Which statement would most likely appear in the speech?
-- Consumers will pay less for imported products.
-- Farmers will sell more grain in Mexico.
 - Employers will move jobs to places with lower wages.
+- Farmers will sell more grain in Mexico.
+- Consumers will pay less for imported products.
 - Canada will stop trading with the United States.
 > Choose one. Which two statements would a supporter use instead?
 
 = 3 | September 11 and its effects | 2B, 11A, 12, 18B, 18D | https://www.archives.gov/research/9-11 https://www.congress.gov/bill/107th-congress/house-bill/3162 https://www.weather.gov/mob/katrina
 * photo | How did one morning change policy?
-img: wtc.jpg | An aerial view shows the twin towers rising above lower Manhattan. | World Trade Center, March 2001. Photo by Jeffmock. | https://commons.wikimedia.org/wiki/File:World_Trade_Center%2C_New_York_City_-_aerial_view_%28March_2001%29.jpg | CC BY-SA 3.0
-Trade review. C states the critics’ main fear. This photograph shows New York six months before the attacks of September 11, 2001.
+img: wtc.jpg | An aerial view shows the twin towers rising above lower Manhattan. | World Trade Center, March 2001. Photo by Jeffmock, CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:World_Trade_Center%2C_New_York_City_-_aerial_view_%28March_2001%29.jpg | CC BY-SA 3.0
+Trade review. A states the critics’ main fear. This photograph shows New York six months before the attacks of September 11, 2001.
 > Today, explain how the attacks led to wars abroad and a debate about rights at home.
 * text | September 11, 2001
 Members of al-Qaeda, a terrorist group led by Osama bin Laden, hijacked four airplanes. Two destroyed the World Trade Center in New York. One struck the Pentagon. Passengers on the fourth fought back, and it crashed in Pennsylvania.
@@ -78,15 +78,15 @@ In a separate crisis, Hurricane Katrina struck the Gulf Coast in August 2005. Le
 * choice | Which concern did critics raise?
 A citizen opposes the PATRIOT Act at a public meeting. Which statement best shows the constitutional concern?
 - The law will raise the price of imported goods.
-- The government may search private records without enough cause.
-- The law does not let the military fight overseas.
 - Congress has no power to create a new department.
+- The law does not let the military fight overseas.
+- The government may search private records without enough cause.
 > Choose one. How would a supporter of the law respond? State that view fairly first.
 
 = 4 | Digital change, recession and debate | 2B, 11B, 11D, 18D, 29C | https://www.federalreservehistory.org/essays/great-recession-of-200709 https://www.congress.gov/bill/111th-congress/house-bill/1
 * photo | Why was the 2008 election historic?
 img: obama.jpg | Barack Obama takes the oath of office with his hand raised beside Michelle Obama. | Barack Obama takes the oath of office, January 20, 2009. Department of Defense. | Barack Obama oath of office January 20 2009 inauguration
-Rights review. B raises a Fourth Amendment concern. In 2008, voters chose the first African American president during the worst financial crisis since the 1930s.
+Rights review. D raises a Fourth Amendment concern. In 2008, voters chose the first African American president during the worst financial crisis since the 1930s.
 > Today, trace the causes of the recession and compare policy views fairly.
 * text | How did the Great Recession begin?
 Lenders gave home loans to many buyers who could not afford them. Banks bundled the loans and sold them to investors worldwide. When housing prices fell, borrowers defaulted and large financial firms failed.

@@ -4,7 +4,7 @@ file: Unit_10_The_1970s_and_New_Conservatism
 
 = 1 | Watergate and executive power | 14B, 18C, 18D, 20A | https://www.archives.gov/milestone-documents/president-nixons-letter-of-resignation https://www.oyez.org/cases/1973/73-1766 https://www.oyez.org/cases/1971/70-110
 * photo | The 1970s and New Conservatism
-img: nixon-resigns.jpg | Richard Nixon raises both arms at the door of a helicopter on the White House lawn. | Nixon leaves the White House, August 9, 1974. National Archives. | Nixon departure helicopter White House August 9 1974
+img: nixon-resigns.jpg | Seen from inside a helicopter, Richard and Pat Nixon say goodbye to Gerald and Betty Ford on the White House lawn. | Nixon leaves the White House, August 9, 1974. | https://commons.wikimedia.org/wiki/File:Nixon_leaving_whitehouse.jpg | Public domain in the U.S.
 In 1972 Richard Nixon won 49 states. Less than two years later he became the only president to resign. What could end a presidency so quickly?
 > Today, explain how Watergate changed trust in government and tested the limits on a president.
 * text | What was Watergate?
@@ -24,15 +24,15 @@ Courts also set limits. In Wisconsin v. Yoder (1972), the Supreme Court ruled th
 * choice | Which principle did the tapes case show?
 The Supreme Court ordered a sitting president to turn over evidence. Which principle does this best show?
 - Presidents may ignore courts during an investigation.
-- No person, including the president, is above the law.
 - Congress can appoint a new president at any time.
+- No person, including the president, is above the law.
 - States may overrule the Supreme Court.
 > Choose one. Name the two branches that checked the executive branch in this case.
 
 = 2 | Energy, Israel and Iran | 10C, 17E, 29B | https://history.state.gov/milestones/1969-1976/oil-embargo https://history.state.gov/milestones/1977-1980/camp-david
 * photo | Why did gasoline run short?
 img: gas-line.jpg | A sign at a gas station tells drivers that no gas is available. | Gas station during the fuel shortage, 1973–74. National Archives. | DOCUMERICA gas shortage 1973 gas station sign
-Watergate review. B is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel.
+Watergate review. C is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel. Shortages returned in 1979, when this photograph was taken.
 > Today, separate three Middle East events that are easy to confuse.
 * text | The oil embargo, 1973–74
 In October 1973, Egypt and Syria attacked Israel. The United States sent weapons to Israel. Arab oil-producing nations answered with an embargo, which means they refused to sell oil to the United States.
@@ -50,8 +50,8 @@ Read these clues. Leaders shake hands at a presidential retreat. Drivers buy gas
 > Match each clue to a word. Explain which part of the clue gave it away.
 * choice | Why did the hostage crisis matter in 1980?
 Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best connects the hostage crisis to the result?
-- It ended the oil embargo of 1973.
 - It convinced many voters that Carter’s leadership was weak.
+- It ended the oil embargo of 1973.
 - It led Egypt and Israel to declare war.
 - It gave Carter credit for a successful rescue.
 > The hostages were freed minutes after Reagan took office on January 20, 1981. Why would that timing affect how people remember Carter?
@@ -59,7 +59,7 @@ Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best c
 = 3 | Migration and the conservative movement | 10B, 10D, 13A, 30B | https://www.reaganlibrary.gov/ https://www.census.gov/data/tables/time-series/dec/popchange-data-text.html
 * photo | Why did the political map shift?
 img: reagan-1980.jpg | Ronald Reagan waves to supporters beside Nancy Reagan. | Ronald and Nancy Reagan, 1980. Reagan Library. | Ronald Reagan Nancy Reagan campaign 1980
-Iran review. B connects the crisis to voters’ judgment. Reagan also gained from a movement that had been growing for years, especially in the South and West.
+Iran review. A connects the crisis to voters’ judgment. Reagan also gained from a movement that had been growing for years, especially in the South and West.
 > Today, use migration data and organized groups to explain the rise of a new conservatism.
 * text | From the Rust Belt to the Sun Belt
 Between 1970 and 1990, Texas grew from 11.2 million to 17.0 million people. Arizona grew from 1.8 to 3.7 million. Ohio grew only from 10.7 to 10.8 million.
@@ -85,7 +85,7 @@ A voter guide from 1980 lists candidates by their positions. Which position woul
 
 = 4 | Iran-Contra and the end of the Cold War | 10B, 10C, 10E, 17C | https://www.reaganlibrary.gov/archives/topic-guide/iran-contra-affair https://history.state.gov/milestones/1989-1992/collapse-soviet-union
 * photo | How did the Cold War end?
-img: inf-treaty.jpg | Mikhail Gorbachev and Ronald Reagan sign documents at a table. | Gorbachev and Reagan sign the INF Treaty, 1987. Reagan Library. | https://commons.wikimedia.org/wiki/File:Reagan_and_Gorbachev_signing.jpg
+img: inf-treaty.jpg | Mikhail Gorbachev and Ronald Reagan sign documents at a table. | Gorbachev and Reagan sign the INF Treaty, 1987. Reagan Library. | https://commons.wikimedia.org/wiki/File:Reagan_and_Gorbachev_signing.jpg | Public domain in the U.S.
 Conservative movement review. C fits a group led by religious conservatives. Reagan promised “peace through strength.” He built up the military, then negotiated with Soviet leader Mikhail Gorbachev.
 > Today, distinguish two crises and explain why defense spending rose and then fell.
 * compare | Lebanon and Iran-Contra

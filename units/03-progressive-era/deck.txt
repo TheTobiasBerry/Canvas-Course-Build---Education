@@ -4,7 +4,7 @@ file: Unit_3_The_Progressive_Era
 
 = 1 | Muckrakers and city reformers | 5B, 28C | https://www.loc.gov/collections/chronicling-america/ https://www.nobelprize.org/prizes/peace/1931/addams/biographical/
 * photo | The Progressive Era
-img: riis-children.jpg | Three small barefoot children huddle together asleep in a corner of a city street. | Children sleeping on Mulberry Street, New York, 1890. Jacob Riis. | Jacob Riis Children sleeping in Mulberry Street 1890
+img: riis-children.jpg | Three small boys huddle together on the ground beside a stairway. | Homeless boys, New York, about 1888. Jacob Riis, Library of Congress. | https://www.loc.gov/pictures/item/2002710294/ | No known restrictions on publication
 Industrial cities had created wealth and misery side by side. Photographs like this one made problems hard to ignore.
 > Today, explain how writers and reformers turned private suffering into a public debate.
 * text | Muckrakers exposed problems
@@ -23,16 +23,16 @@ In 1892, a mob destroyed her Memphis newspaper office. She continued her work fr
 > Why was it powerful to use reports from newspapers that disagreed with her?
 * choice | Which action fits a muckraker?
 A reformer wants people to know that a company sells spoiled milk. Which action would a muckraker most likely take?
-- Buy the company and close it
 - Investigate and publish the findings in a magazine
+- Buy the company and close it
 - Ask workers to accept lower pay
 - Run for president
 > Choose one. What evidence should the article include so readers can trust it?
 
 = 2 | Consumer safety and antitrust | 5B, 15B | https://www.archives.gov/ https://www.fda.gov/about-fda/histories-product-regulation/pure-food-and-drug-act-1906
 * photo | What was in the food?
-img: meatpacking.jpg | Workers handle rows of hanging carcasses inside a Chicago meatpacking plant. | Meatpacking plant, Chicago, about 1906. Library of Congress. | Chicago meatpacking stockyards workers 1906 Library of Congress carcasses
-Muckraker review. B describes an investigation. In 1906, Upton Sinclair’s novel The Jungle described filthy meatpacking plants. Readers were horrified.
+img: meatpacking.jpg | Workers bend over carcasses on the crowded floor of a packing house. | Swift packing house, Chicago, 1906. H. C. White Co., Library of Congress. | https://www.loc.gov/pictures/item/2006679959/ | No known restrictions on publication
+Muckraker review. A describes an investigation. In 1906, Upton Sinclair’s novel The Jungle described filthy meatpacking plants. Readers were horrified.
 > Today, separate laws that protect consumers from laws that protect competition.
 * text | From The Jungle to federal law
 Sinclair hoped readers would care about workers. Most worried about their dinner instead. President Theodore Roosevelt sent investigators, who confirmed many of the problems.
@@ -50,8 +50,8 @@ Supporters replied that unsafe food also had a cost. Families paid with sickness
 > Who paid before the law? Who paid after it?
 * choice | Which goal did these laws share?
 The Pure Food and Drug Act and the Meat Inspection Act were both passed in 1906. What was their main purpose?
-- To raise money for the military
 - To protect the public from unsafe and mislabeled products
+- To raise money for the military
 - To break up large railroad companies
 - To give workers higher wages
 > Choose one. Which wrong answer describes antitrust work instead?
@@ -59,7 +59,7 @@ The Pure Food and Drug Act and the Meat Inspection Act were both passed in 1906.
 = 3 | Conservation and reclamation | 14B, 26B, 31B | https://www.nps.gov/articles/npshistory-origins.htm https://www.usbr.gov/history/
 * photo | Who should protect the land?
 img: tr-muir.jpg | Theodore Roosevelt and John Muir stand on a rock high above Yosemite Valley. | Theodore Roosevelt and John Muir at Yosemite, 1903. Library of Congress. | Theodore Roosevelt John Muir Glacier Point Yosemite 1903
-Food safety review. B protects the public. Roosevelt also wanted to protect land and water. He protected about 230 million acres of public land.
+Food safety review. A protects the public. Roosevelt also wanted to protect land and water. He protected about 230 million acres of public land.
 > Today, compare ideas about public land and solve an irrigation problem.
 * compare | Preserve it or manage it?
 ## Preservation
@@ -78,15 +78,15 @@ Use five steps. Name the problem. Gather information. Compare options. Choose on
 * choice | Why did federal irrigation projects matter?
 Before 1902, few private companies would pay for large dams in dry regions. Which effect did federal projects have?
 - They ended farming in the West.
-- They allowed agriculture and towns to expand in dry areas.
-- They moved most farms to the East Coast.
 - They stopped people from using rivers.
+- They moved most farms to the East Coast.
+- They allowed agriculture and towns to expand in dry areas.
 > Choose one. Why might a private company refuse to build the dam?
 
 = 4 | Democratic reforms and taxation | 5A, 5C, 20B, 31A | https://www.archives.gov/milestone-documents/16th-amendment https://www.archives.gov/milestone-documents/17th-amendment
 * photo | How could voters gain more power?
-img: tr-speech.jpg | Theodore Roosevelt leans over a platform and gestures as he speaks to a crowd. | Theodore Roosevelt campaigns in the 1912 era. Library of Congress. | Theodore Roosevelt speaking crowd 1912 campaign Library of Congress
-Irrigation review. B is the direct effect. Reformers also believed that party bosses and big business controlled lawmakers.
+img: tr-speech.jpg | A huge crowd fills a city street and surrounds several cars. | A Chicago crowd listens to Theodore Roosevelt, 1912. Library of Congress. | https://www.loc.gov/pictures/item/2014690550/ | No known restrictions on publication
+Irrigation review. D is the direct effect. Reformers also believed that party bosses and big business controlled lawmakers.
 > Today, explain how voters gained new tools and why Congress began to tax incomes.
 * text | Three tools for voters
 An initiative lets citizens propose a law by collecting signatures. A referendum lets voters approve or reject a law. A recall lets voters remove an official before the term ends.
@@ -104,16 +104,16 @@ Wilson and Congress soon passed a lower tariff, a new income tax and the Federal
 > Recall the Populists. How did both third parties influence laws without winning the presidency?
 * choice | Why did Progressives support an income tax?
 Before 1913, the federal government depended heavily on tariffs, which raised prices for everyone. Which reason best explains support for a graduated income tax?
-- It asked people with higher incomes to pay a larger share.
 - It ended all federal spending.
+- It asked people with higher incomes to pay a larger share.
 - It charged every person the same dollar amount.
 - It gave state legislatures power to choose senators.
 > Choose one. How would the owner of a large company answer this argument?
 
 = 5 | Suffrage, temperance and limits | 5A, 5B, 9A, 20B, 22A, 22B | https://www.archives.gov/milestone-documents/19th-amendment https://www.archives.gov/milestone-documents/volstead-act
 * photo | How did women win the vote?
-img: suffrage.jpg | Women in uniform play instruments as they march down a street in a suffrage parade. | Suffrage parade band, Washington, 1913. Bain News Service, Library of Congress. | https://commons.wikimedia.org/wiki/File:Woman_band_-_Suffrage_parade_LOC_2615545809.jpg
-Tax review. A describes a progressive tax. Women had demanded the vote since 1848. This parade took place one day before Wilson’s inauguration.
+img: suffrage.jpg | Women in uniform play instruments as they march down a street in a suffrage parade. | Suffrage parade band, Washington, 1913. Bain News Service, Library of Congress. | https://commons.wikimedia.org/wiki/File:Woman_band_-_Suffrage_parade_LOC_2615545809.jpg | No known restrictions on publication
+Tax review. B describes a progressive tax. Women had demanded the vote since 1848. This parade took place one day before Wilson’s inauguration.
 > Today, compare strategies for changing the Constitution and ask who was still left out.
 * text | A long campaign used many tactics
 Susan B. Anthony was arrested for voting in 1872. She used her trial to argue that citizenship should include the vote. Carrie Chapman Catt later led a careful state-by-state lobbying plan.

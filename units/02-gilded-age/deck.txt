@@ -4,7 +4,7 @@ file: Unit_2_Westward_Expansion_and_the_Gilded_Age
 
 = 1 | Settlement and the frontier | 1B, 12, 13A, 15A | https://www.archives.gov/milestone-documents/homestead-act https://www.archives.gov/milestone-documents/pacific-railway-act
 * photo | Westward Expansion and the Gilded Age
-img: homestead.jpg | A family stands with their livestock in front of a house built from blocks of sod. | A Nebraska family at their sod house, 1880s. Solomon Butcher. | Solomon Butcher sod house Nebraska family 1886
+img: homestead.jpg | A family sits and stands in front of a sod house built into a hillside. A cow stands on the hill above the roof. | The Rawding family at their sod house, Nebraska, 1886. Solomon Butcher. | https://www.loc.gov/pictures/item/2005693378/ | No known restrictions on publication
 Look at the walls of this house. The family built it from the ground itself. What does that suggest about the trees, money and supplies they had?
 > Today, explain how federal land policy and railroads moved people west and changed the frontier.
 * text | Land and rails pulled settlers west
@@ -31,7 +31,7 @@ Between 1870 and 1890, the number of farms in Kansas and Nebraska grew sharply. 
 
 = 2 | Native nations and federal policy | 3A, 25B | https://www.archives.gov/milestone-documents/dawes-act
 * photo | What did expansion cost Native nations?
-img: carlisle.jpg | Rows of Native American students in uniforms sit and stand outside a school building. | Students at Carlisle Indian School, Pennsylvania, 1880s. | Carlisle Indian School students group 1884 Choate
+img: carlisle.jpg | Native American students in school uniforms read at desks as a teacher stands at the chalkboard. | A class at Carlisle Indian School, Pennsylvania, 1901. Frances B. Johnston, Library of Congress. | https://www.loc.gov/pictures/item/98503023/ | No known restrictions on publication
 Settlement review. B connects policy to migration. Railroads and farms spread across land that treaties had promised to Native nations. These children were sent far from home.
 > Today, compare two federal policies and explain what forced assimilation was meant to do.
 * text | From treaties to reservations
@@ -58,7 +58,7 @@ Supporters of the Dawes Act said owning private farms would “civilize” Nativ
 
 = 3 | Railroads, steel and big business | 3B, 15B, 21A, 23A, 26A | https://www.archives.gov/milestone-documents/interstate-commerce-act https://www.archives.gov/milestone-documents/sherman-anti-trust-act
 * photo | How did steel build modern America?
-img: steelworks.jpg | Smoke rises from the tall stacks of a steel mill beside a river. | Steel works at Homestead, Pennsylvania, about 1905. Library of Congress. | Homestead Steel Works Pennsylvania Library of Congress Detroit Publishing
+img: steelworks.jpg | A long row of smokestacks rises above a steel mill. A locomotive and workers stand in front. | Homestead Steel Works, Pennsylvania, about 1907. Library of Congress. | https://www.loc.gov/pictures/item/93507480/ | No known restrictions on publication
 Dawes review. B names both land and culture. While farms spread west, mills like this one changed cities in the East and Midwest.
 > Today, trace the effects of steel and judge how much power one company should have.
 * text | One invention, many effects
@@ -77,16 +77,16 @@ Congress began to respond. The Interstate Commerce Act (1887) said railroad rate
 > A senator in 1885 says the market will correct itself. Is that laissez-faire or regulation? How do you know?
 * choice | Explain an economic effect of steel
 A question asks for one way cheaper steel changed the economy. Which answer explains the effect fully?
-- Steel was made in Pittsburgh.
-- Steel was important to the economy.
 - Cheaper steel rails extended railroads, so farmers and factories could sell to distant markets.
+- Steel was important to the economy.
+- Steel was made in Pittsburgh.
 - Steel replaced farming as the only job in the country.
 > Choose one. Then write a second effect that uses the word because.
 
 = 4 | Labor and strikes | 3B, 3C, 28D | https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/rise-of-industrial-america-1876-1900/work-in-late-19th-century/ https://www.archives.gov/education/lessons/hine-photos
 * photo | Why did workers organize?
 img: spinner.jpg | A young girl stands between long rows of spinning machines in a cotton mill. | Sadie Pfeifer, a cotton mill worker, 1908. Lewis Hine, National Archives. | Lewis Hine Sadie Pfeifer cotton mill spinner Lancaster South Carolina
-Steel review. C shows a cause and an effect. The same growth depended on workers like this child. How does her height compare with the machine?
+Steel review. A shows a cause and an effect. The same growth depended on workers like this child. How does her height compare with the machine?
 > Today, explain why workers formed unions and test the reliability of accounts of a strike.
 * text | Work in the new factories
 Many people worked ten to twelve hours a day, six days a week. Injured workers rarely received help. Families often needed wages from children, and women earned less than men for similar work.
@@ -112,7 +112,7 @@ You want to know how many people were injured in a strike. Which source would he
 
 = 5 | Immigration and growing cities | 3C, 13A, 13B, 14A, 15C, 22D, 25B | https://www.archives.gov/milestone-documents/chinese-exclusion-act https://www.uscis.gov/citizenship
 * photo | Who built the industrial city?
-img: mulberry.jpg | Men look out from doorways and stairs in a narrow New York alley hung with laundry. | Bandits’ Roost, Mulberry Street, New York, 1888. Jacob Riis. | https://commons.wikimedia.org/wiki/File:Bandits_Roost%2C_59_and_a_half_Mulberry_Street.jpg
+img: mulberry.jpg | Men look out from doorways and stairs in a narrow New York alley hung with laundry. | Bandits’ Roost, Mulberry Street, New York, 1888. Jacob Riis. | https://commons.wikimedia.org/wiki/File:Bandits_Roost%2C_59_and_a_half_Mulberry_Street.jpg | Public domain in the U.S.
 Strike review. B gives independent evidence. Millions of people crowded into cities for factory jobs. How many signs of crowding can you find here?
 > Today, explain why people moved, what they faced and how a person becomes a citizen.
 * compare | Two streams into the city
@@ -139,8 +139,8 @@ Between 1870 and 1900, New York and Chicago each gained more than a million peop
 
 = 6 | Political machines and civil service | 3A, 22C | https://www.archives.gov/milestone-documents/pendleton-act
 * photo | Who really ran the city?
-img: tweed.jpg | A cartoon shows a heavy politician with a money bag in place of his head. | “The Brains,” a cartoon of Boss Tweed, 1871. Thomas Nast, Harper’s Weekly. | Thomas Nast The Brains Boss Tweed money bag 1871
-Urban growth review. B names the direct result. City bosses offered help that governments did not. What does the artist suggest by replacing the head with a money bag?
+img: tweed.jpg | In a cartoon, Boss Tweed leans on a box marked “In counting there is strength.” A ballot jar stands behind him. | “That’s What’s the Matter,” 1871. Thomas Nast, Harper’s Weekly. | https://commons.wikimedia.org/wiki/File:Boss_Tweed,_Nast.jpg | Public domain in the U.S.
+Urban growth review. B names the direct result. City bosses offered help that governments did not. In this cartoon, what does the artist suggest about who controls the count of votes?
 > Today, explain how political machines gained votes and how reformers tried to change government jobs.
 * text | Why did people support machines?
 A political machine was an organization that controlled votes in a city. Its leaders met immigrants at the docks and helped them find housing, jobs and coal for winter. In return, they expected votes.
@@ -158,16 +158,16 @@ The Pendleton Civil Service Act (1883) required exams for some federal jobs and 
 > Trace the cause and effect. Patronage, assassination, public anger, new law. Which link is strongest?
 * choice | Why did immigrants often back political machines?
 Reformers were surprised that many immigrants voted for corrupt bosses. Which reason best explains their choice?
-- Machines gave practical help when few public services existed.
+- Machines supported a ban on immigration.
 - Machines ended all corruption in city government.
 - Federal law required new immigrants to join a machine.
-- Machines supported a ban on immigration.
+- Machines gave practical help when few public services existed.
 > Choose one. What service could a reformer offer to win these voters honestly?
 
 = 7 | Farmers, money and Populism | 3B, 5C, 21A | https://www.archives.gov/ https://www.loc.gov/item/98502888/
 * photo | Why were farmers angry?
 img: bryan.jpg | A colorful campaign poster shows William Jennings Bryan, his family and the words of a famous speech. | William Jennings Bryan campaign poster, 1896. Library of Congress. | William Jennings Bryan 1896 campaign poster Library of Congress
-Machine review. A explains the exchange. Farmers had a different problem. They grew more food than ever, yet many sank into debt.
+Machine review. D explains the exchange. Farmers had a different problem. They grew more food than ever, yet many sank into debt.
 > Today, explain how prices and railroad rates led farmers to build a political movement.
 * text | A squeeze from both sides
 Railroads opened distant markets for cattle and grain. New machines raised production, so crop prices fell. Farmers had borrowed money for land and equipment, and those payments did not shrink.

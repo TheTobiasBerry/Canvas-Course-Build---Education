@@ -6,7 +6,7 @@ In 1890 the United States had few lands overseas. By 1900 it held islands across
 
 **Today, explain why naval strategy and trade pushed the United States to expand.**
 
-Image: A line of white battleships steams across open water with smoke rising. Credit: The Great White Fleet, 1907–09. U.S. Navy.
+Image: A long line of battleships trails smoke across the sea, seen from the deck of a ship. Credit: American battleships leave Virginia for the Pacific, 1907. Library of Congress.
 
 ## 2. Why did sea power matter?
 
@@ -53,7 +53,7 @@ Mahan review. B links bases to trade. In February 1898, the USS Maine exploded i
 
 **Today, explain why war began and judge an argument about ruling other lands.**
 
-Image: The twisted wreck of a battleship lies in the water of Havana harbor. Credit: Wreck of the USS Maine, Havana harbor, 1898. National Archives.
+Image: The twisted wreck of a battleship rests in the water of Havana harbor. Credit: Wreck of the USS Maine, Havana harbor, 1898. Library of Congress.
 
 ## 7. What caused the war?
 
@@ -194,7 +194,7 @@ Entry review. C is the most direct cause. American soldiers reached a war that h
 
 **Today, connect five technologies to the way soldiers fought.**
 
-Image: American soldiers move forward through a shattered forest. Credit: American troops in the Argonne, September 1918. National Archives 530748.
+Image: American tanks and soldiers move along a road beside a shattered forest. Credit: American troops in the Argonne, September 1918. National Archives 530748.
 
 ## 22. Why did armies dig trenches?
 
@@ -220,7 +220,7 @@ Tanks could cross trenches, crush wire and shield soldiers from machine guns. Ea
 
 General John J. Pershing commanded the American Expeditionary Forces. He insisted that Americans fight as their own army. More than one million of them took part in the Meuse-Argonne offensive in the fall of 1918.
 
-The attack helped break German defenses and cost more than 26,000 American lives. Corporal Alvin York captured 132 Germans there and earned the Medal of Honor. Fighting ended on November 11.
+The attack helped break German defenses and cost more than 26,000 American lives. Corporal Alvin York led a small group that captured 132 Germans. He earned the Medal of Honor. Fighting ended on November 11.
 
 **How did fresh American troops change a war of tired armies?**
 

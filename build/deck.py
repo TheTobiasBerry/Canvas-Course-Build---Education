@@ -5,18 +5,29 @@ Usage: python3 build/deck.py units/09-civil-rights
 Slide kinds: photo (navy, archival image), text, compare, choice, close (navy, no image).
 Speaker notes carry TEKS codes, sources and image credits only. They never hold scripts or answers.
 """
-import sys, pathlib, subprocess
+import re, sys, pathlib, subprocess
 from source import deck as read_deck
 from PIL import Image, ImageFont
 from pptx import Presentation
 from pptx.util import Emu, Pt
 from pptx.dml.color import RGBColor
+from pptx.oxml import parse_xml
+from pptx.oxml.ns import qn
 from pptx.enum.text import MSO_ANCHOR
 
 PX = 9525                                   # 1280 x 720 px canvas at 96 dpi
 NAVY, WHITE, GOLD = "0D1B2A", "FFFFFF", "FFCE76"
 TEAL, INK, MIST = "00645E", "102844", "DEE7F2"
 FD = "/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf"   # Verdana-compatible widths
+
+
+def wrap(text, width, size):
+    f = ImageFont.truetype(FD % "", size); out = [""]
+    for w in text.split():
+        t = (out[-1] + " " + w).strip()
+        if f.getlength(t) > width and out[-1]: out.append(w)
+        else: out[-1] = t
+    return "\n".join(out)
 
 
 def lines_needed(text, width, size, bold):
@@ -39,6 +50,9 @@ class Deck:
         self.d = read_deck(self.dir / "deck.txt")
         self.p = Presentation()
         self.p.slide_width, self.p.slide_height = Emu(1280 * PX), Emu(720 * PX)
+        for part in self.p.part.package.iter_parts():
+            if "theme" in str(part.partname):    # links read as pale text on navy
+                part._blob = re.sub(rb'(<a:(?:hlink|folHlink)><a:srgbClr val=")[0-9A-F]{6}', rb'\g<1>' + MIST.encode(), part.blob)
         self.slides = [(m, s) for m in self.d["meetings"] for s in m["slides"]]
         self.warn, self.md = [], [f"# {self.d['title']}\n"]
 
@@ -61,6 +75,10 @@ class Deck:
             r.font.color.rgb = RGBColor.from_string(color)
             if link:
                 r.hyperlink.address = link
+                # Keep the run's own color. The default link blue cannot be read on navy.
+                r._r.rPr.find(qn("a:hlinkClick")).append(parse_xml(
+                    '<a:extLst xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:ext uri="{A12FA001-AC4F-418D-AE19-62706E023703}">'
+                    '<ahyp:hlinkClr xmlns:ahyp="http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor" val="tx"/></a:ext></a:extLst>'))
         return b
 
     def build(self):
@@ -91,15 +109,16 @@ class Deck:
             if photo:
                 self.put(s, x, 216, 630, 232, d["body"], 26, WHITE, floor=22)
                 self.put(s, x, 466, 630, 188, d["prompt"], 25, GOLD, True, floor=21)
-                im = d["img"]; path = self.dir / "images" / im["file"]
+                im = d["img"]; path = self.dir / "images" / im["file"]; cy = 592
                 if path.exists():
                     w, h = Image.open(path).size
                     k = min(528 / w, 535 / h); w, h = w * k, h * k
                     pic = s.shapes.add_picture(str(path), *(Emu(int(v * PX)) for v in (714 + (528 - w) / 2, 42 + (535 - h) / 2, w, h)))
+                    cy = 42 + (535 + h) / 2 + 14
                     pic._element.nvPicPr.cNvPr.set("descr", im["alt"])
                 else:
                     self.warn.append(f"slide {self.n}: missing image {im['file']}")
-                self.put(s, 714, 592, 528, 66, im["caption"], 17, MIST, link=im.get("url"), floor=15)
+                self.put(s, 714, cy, 528, 66, wrap(im["caption"], 500, 17), 17, MIST, link=im.get("url"), floor=15)
                 notes.append(f"Image credit: {im['caption']} {im.get('url','')} {im.get('license','')}".strip())
             elif d["kind"] in ("text", "close"):
                 a, b = d["body"]
@@ -127,7 +146,7 @@ class Deck:
         out = self.dir / (self.d["file"] + ".pptx")
         self.p.save(out)
         (self.dir / "slides.md").write_text("\n".join(self.md))
-        subprocess.run(["soffice", "--headless", "--convert-to", 'pdf:impress_pdf_Export:{"UseTaggedPDF":{"type":"boolean","value":"true"},"ExportNotes":{"type":"boolean","value":"false"}}',
+        subprocess.run(["soffice", f"-env:UserInstallation=file:///tmp/soffice-{self.dir.name}", "--headless", "--convert-to", 'pdf:impress_pdf_Export:{"UseTaggedPDF":{"type":"boolean","value":"true"},"ExportNotes":{"type":"boolean","value":"false"}}',
                         "--outdir", str(self.dir), str(out)], check=True, capture_output=True)
         print(f"{self.dir.name}: {len(self.slides)} slides, {len(self.warn)} warnings")
         for w in self.warn: print("  ", w)

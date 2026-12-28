@@ -6,7 +6,7 @@ In 1972 Richard Nixon won 49 states. Less than two years later he became the onl
 
 **Today, explain how Watergate changed trust in government and tested the limits on a president.**
 
-Image: Richard Nixon raises both arms at the door of a helicopter on the White House lawn. Credit: Nixon leaves the White House, August 9, 1974. National Archives.
+Image: Seen from inside a helicopter, Richard and Pat Nixon say goodbye to Gerald and Betty Ford on the White House lawn. Credit: Nixon leaves the White House, August 9, 1974.
 
 ## 2. What was Watergate?
 
@@ -49,7 +49,7 @@ The Supreme Court ordered a sitting president to turn over evidence. Which princ
 
 ## 6. Why did gasoline run short?
 
-Watergate review. B is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel.
+Watergate review. B is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel. Shortages returned in 1979, when this photograph was taken.
 
 **Today, separate three Middle East events that are easy to confuse.**
 

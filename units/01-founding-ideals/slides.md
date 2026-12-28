@@ -147,7 +147,7 @@ Mapp review. A follows from the ruling. Look for the Latin words on the ribbon. 
 
 **Today, explain two national mottos and five values that visitors noticed in the young United States.**
 
-Image: An eagle holds an olive branch, arrows and a ribbon reading E Pluribus Unum. Credit: Great Seal of the United States, first engraving, 1786. James Trenchard.
+Image: An eagle holds an olive branch, arrows and a ribbon reading E Pluribus Unum. Credit: The Great Seal design, 1890s print. Andrew B. Graham, Library of Congress.
 
 ## 17. Two mottos, two messages
 

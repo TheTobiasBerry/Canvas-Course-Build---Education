@@ -4,13 +4,13 @@ file: Unit_4_Imperialism_and_World_War_I
 
 = 1 | Expansion and sea power | 4A, 4B, 15C | https://history.state.gov/milestones/1866-1898/mahan https://history.state.gov/milestones/1899-1913/hawaii https://history.state.gov/milestones/1899-1913/hay-and-china
 * photo | Imperialism and World War I
-img: white-fleet.jpg | A line of white battleships steams across open water with smoke rising. | The Great White Fleet, 1907–09. U.S. Navy. | Great White Fleet 1907 battleships
+img: white-fleet.jpg | A long line of battleships trails smoke across the sea, seen from the deck of a ship. | American battleships leave Virginia for the Pacific, 1907. Library of Congress. | https://www.loc.gov/pictures/item/2023631518/ | No known restrictions on publication
 In 1890 the United States had few lands overseas. By 1900 it held islands across two oceans. These battleships later circled the world to show American power.
 > Today, explain why naval strategy and trade pushed the United States to expand.
 * text | Why did sea power matter?
 Naval officer Alfred Thayer Mahan published an influential book in 1890. He argued that great nations need foreign trade, merchant ships to carry it and a strong navy to protect it.
 Steamships burned coal and could carry only so much. A fleet crossing the Pacific needed safe harbors where it could refuel and make repairs. Mahan’s ideas helped justify bases on distant islands.
-> Look at a map of the Pacific. Why would a navy value a tiny island with a deep harbor?
+> Imagine crossing the Pacific by steamship. Why would a navy value a tiny island with a deep harbor?
 * text | How did the U.S. gain Hawaii?
 American sugar planters grew rich in Hawaii. In 1893, a group of them overthrew Queen Liliuokalani with help from U.S. Marines. Sanford B. Dole led the new government.
 President Cleveland opposed taking the islands. During the war with Spain in 1898, Congress annexed Hawaii. Annex means to add territory to a country. Pearl Harbor became a key naval base.
@@ -23,16 +23,16 @@ Secretary of State John Hay asked other powers to keep trade with China open to 
 > In which case did the United States want markets without ruling the land?
 * choice | Which reason best fits Mahan’s argument?
 A naval planner in 1895 wants the United States to acquire islands in the Pacific. Which reason follows Mahan’s ideas most closely?
-- The islands could supply cheap farmland for homesteaders.
 - The islands could serve as coaling stations that support a fleet and protect trade.
+- The islands could supply cheap farmland for homesteaders.
 - The islands would help the United States avoid foreign trade.
 - The islands would reduce the size of the navy.
 > Choose one. Circle the two goals in the best answer. One is military and one is economic.
 
 = 2 | War with Spain and new territories | 2B, 4A, 4B, 15D, 28A, 28E | https://history.state.gov/milestones/1866-1898/spanish-american-war https://www.loc.gov/rr/hispanic/1898/
 * photo | Why is 1898 a turning point?
-img: maine.jpg | The twisted wreck of a battleship lies in the water of Havana harbor. | Wreck of the USS Maine, Havana harbor, 1898. National Archives. | USS Maine wreck Havana harbor 1898
-Mahan review. B links bases to trade. In February 1898, the USS Maine exploded in Cuba, a Spanish colony. More than 260 Americans died.
+img: maine.jpg | The twisted wreck of a battleship rests in the water of Havana harbor. | Wreck of the USS Maine, Havana harbor, 1898. Library of Congress. | https://www.loc.gov/pictures/item/91482396/ | No known restrictions on publication
+Mahan review. A links bases to trade. In February 1898, the USS Maine exploded in Cuba, a Spanish colony. More than 260 Americans died.
 > Today, explain why war began and judge an argument about ruling other lands.
 * text | What caused the war?
 Cubans were fighting for independence from Spain. Spanish forces held many civilians in camps, where thousands died. Americans had money invested in Cuban sugar.
@@ -50,16 +50,16 @@ The Anti-Imperialist League answered that governing people without their consent
 > Which words show bias toward one group? Which side uses the consent of the governed?
 * choice | Why did 1898 change the nation’s role?
 Which statement best explains why 1898 is considered a turning point for the United States?
-- The United States ended all trade with Europe.
 - The United States became a world power with overseas territories.
+- The United States ended all trade with Europe.
 - The United States joined a military alliance with Spain.
 - The United States gave up its navy.
-> Choose one. Give one piece of evidence from the map of new territories.
+> Choose one. Give one piece of evidence from the list of new territories.
 
 = 3 | Panama Canal and diplomacy | 4A, 12, 15C | https://history.state.gov/milestones/1899-1913/panama-canal https://www.loc.gov/item/today-in-history/
 * photo | Why dig across Panama?
 img: culebra.jpg | Steam shovels and trains work at the bottom of a deep cut between steep hillsides. | Digging the Culebra Cut, Panama, 1900s. Library of Congress. | Panama Canal Culebra Cut construction steam shovel 1907
-Turning point review. B is supported by Guam, Puerto Rico and the Philippines. The U.S. now had interests in two oceans. A ship sailing between coasts had to go around South America.
+Turning point review. A is supported by Guam, Puerto Rico and the Philippines. The U.S. now had interests in two oceans. A ship sailing between coasts had to go around South America.
 > Today, explain how geography made the canal valuable and hard to build.
 * text | Two obstacles stopped earlier builders
 A French company began digging in the 1880s and failed. Yellow fever and malaria killed thousands of workers. No one yet knew how to stop the mosquitoes that carried both diseases.
@@ -78,15 +78,15 @@ President William Howard Taft encouraged American banks and companies to invest 
 * choice | Explain a barrier to building the canal
 A question asks for one challenge that builders faced in Panama. Which answer gives a full explanation?
 - It was hard to build.
-- Panama is in Central America.
 - Mosquitoes spread yellow fever and malaria, which killed workers and slowed construction.
+- Panama is in Central America.
 - Roosevelt wanted a canal.
 > Choose one. Write a second full answer about landslides or mountains.
 
 = 4 | From neutrality to war | 2B, 4C, 4F | https://www.archives.gov/milestone-documents/zimmermann-telegram https://history.state.gov/milestones/1914-1920/wwi
 * photo | Why did the U.S. enter the war?
 img: lusitania.jpg | The ocean liner Lusitania with four tall funnels arrives in port. | RMS Lusitania in New York, 1907. Library of Congress. | RMS Lusitania 1907 New York Library of Congress
-Canal review. C names a cause and its effect. In 1914, war broke out in Europe. The United States stayed out for almost three years.
+Canal review. B names a cause and its effect. In 1914, war broke out in Europe. The United States stayed out for almost three years.
 > Today, separate the causes of war in Europe from the reasons Americans joined in 1917.
 * compare | Two different questions
 ## Why did war begin in 1914?
@@ -112,7 +112,7 @@ Which event in 1917 most directly pushed the United States toward a declaration 
 
 = 5 | Combat and technology | 4D, 4E, 23B | https://www.archives.gov/publications/prologue/ https://www.abmc.gov/
 * photo | How did new weapons change battle?
-img: argonne.jpg | American soldiers move forward through a shattered forest. | American troops in the Argonne, September 1918. National Archives 530748. | https://commons.wikimedia.org/wiki/File:American_troops_going_forward_to_the_battle_line_in_the_Forest_of_Argonne._France%2C_September_26%2C_1918._-_NARA_-_530748.jpg
+img: argonne.jpg | American tanks and soldiers move along a road beside a shattered forest. | American troops in the Argonne, September 1918. National Archives 530748. | https://commons.wikimedia.org/wiki/File:American_troops_going_forward_to_the_battle_line_in_the_Forest_of_Argonne._France%2C_September_26%2C_1918._-_NARA_-_530748.jpg | Public domain in the U.S.
 Entry review. C is the most direct cause. American soldiers reached a war that had been stuck in place for three years.
 > Today, connect five technologies to the way soldiers fought.
 * text | Why did armies dig trenches?
@@ -131,16 +131,16 @@ The attack helped break German defenses and cost more than 26,000 American lives
 > How did fresh American troops change a war of tired armies?
 * choice | Match the weapon to its effect
 An army’s attacks keep failing because machine guns stop its soldiers in front of the wire. Which technology was developed to solve this problem?
-- The tank
-- The submarine
 - The telegraph
+- The submarine
+- The tank
 - The steam engine
 > Choose one. Explain two features of the weapon that answer the problem.
 
 = 6 | The war at home | 13A, 15D, 18B | https://www.archives.gov/exhibits/ https://www.loc.gov/exhibits/world-war-i-american-experiences/
 * photo | Who did the work of war?
 img: ww1-women.jpg | Women in work clothes operate machines in a wartime factory. | Women war workers, 1918. National Archives. | women workers munitions factory 1918 National Archives World War I United States
-Weapons review. A is correct because tanks crossed wire and shielded troops. At home, factories needed workers just as millions of men left for the army.
+Weapons review. C is correct because tanks crossed wire and shielded troops. At home, factories needed workers just as millions of men left for the army.
 > Today, explain how the war changed jobs, migration and the right to speak freely.
 * text | The economy turned to war
 The government told factories what to make and set prices for key goods. Americans bought Liberty Bonds, which lent money to the government. Families skipped meat and wheat on certain days to feed the troops.

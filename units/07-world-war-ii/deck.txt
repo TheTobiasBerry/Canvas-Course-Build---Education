@@ -24,15 +24,15 @@ The Lend-Lease Act (1941) let him send weapons and supplies to Britain, China an
 * choice | Which event is an example of militarism?
 Which event best shows military leaders using force to gain resources and land?
 - Congress passed the Neutrality Acts.
-- Japan invaded China in 1937.
 - Britain received supplies through Lend-Lease.
+- Japan invaded China in 1937.
 - France surrendered to Germany.
 > Choose one. Explain why the wrong answers show a different idea, even though all relate to war.
 
 = 2 | Pearl Harbor and mobilization | 7A, 7F, 7G, 17A | https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan https://www.nps.gov/subjects/worldwarii/
 * photo | What brought the U.S. into the war?
 img: pearl-harbor.jpg | Smoke pours from a sinking battleship as a small boat pulls survivors from the water. | USS West Virginia burning at Pearl Harbor, December 7, 1941. U.S. Navy. | USS West Virginia Pearl Harbor burning small boat rescue 1941
-Militarism review. B shows force used for land and resources. On December 7, 1941, Japan attacked the U.S. fleet in Hawaii. More than 2,400 Americans died.
+Militarism review. C shows force used for land and resources. On December 7, 1941, Japan attacked the U.S. fleet in Hawaii. More than 2,400 Americans died.
 > Today, explain how the attack turned the whole economy and population toward war.
 * text | A nation mobilized
 Congress declared war on Japan the next day. Germany and Italy then declared war on the United States. Young people rushed to enlist, and about 16 million Americans served during the war.
@@ -51,15 +51,15 @@ Labor leader A. Philip Randolph planned a march on Washington against job discri
 * choice | How did war change the workforce?
 Between 1940 and 1945, the number of women working outside the home rose by about six million. Which cause best explains this change?
 - Factories cut production during the war.
-- Men entered the military as defense plants needed more workers.
-- A new law required women to work.
 - Wages for women became higher than wages for men.
+- A new law required women to work.
+- Men entered the military as defense plants needed more workers.
 > Choose one. Predict what might happen to these jobs when millions of soldiers return.
 
 = 3 | Europe and the Holocaust | 7C, 7D, 7E, 23B | https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust https://www.archives.gov/milestone-documents/general-eisenhowers-order-of-the-day
 * photo | How did the Allies free Europe?
-img: omaha.jpg | Soldiers wade from a landing craft through the water toward a smoky beach. | Omaha Beach, June 6, 1944. Robert F. Sargent, U.S. Coast Guard. | https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg
-Workforce review. B links the draft to factory jobs. This photograph looks out from a landing craft. What dangers can you identify?
+img: omaha.jpg | Soldiers wade from a landing craft through the water toward a smoky beach. | Omaha Beach, June 6, 1944. Robert F. Sargent, U.S. Coast Guard. | https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg | Public domain in the U.S.
+Workforce review. D links the draft to factory jobs. This photograph looks out from a landing craft. What dangers can you identify?
 > Today, explain the D-Day invasion and what Allied soldiers found as they moved into Germany.
 * text | D-Day opened a new front
 Soviet armies had fought most of the German army since 1941. The Allies planned to attack from the west, so Germany would face enemies on several fronts.
@@ -78,15 +78,15 @@ Lieutenant Vernon Baker led an attack on German positions in Italy in 1945. The 
 * choice | Why did Eisenhower want witnesses?
 Eisenhower wrote that he visited the camp to be able to give firsthand evidence in case anyone later called the stories propaganda. What was his main purpose?
 - To plan the invasion of Normandy
-- To make sure the crimes would be recorded and believed
 - To persuade Congress to enter the war
+- To make sure the crimes would be recorded and believed
 - To compare the camps with American prisons
 > Choose one. How do photographs, documents and testimony support one another?
 
 = 4 | The Pacific and atomic weapons | 7B, 7C, 7D, 7E | https://www.archives.gov/education/lessons/ https://www.trumanlibrary.gov/library/online-collections/decision-to-drop-atomic-bomb
 * photo | How was the war in the Pacific won?
 img: iwo-jima.jpg | Marines raise a U.S. flag on a rocky hilltop. | Marines raise the flag on Iwo Jima, February 23, 1945. National Archives. | Raising the Flag on Iwo Jima Louis Lowery first flag 1945 Marines
-Evidence review. B matches his stated purpose. In the Pacific, Allied forces crossed thousands of miles of ocean to reach Japan.
+Evidence review. C matches his stated purpose. In the Pacific, Allied forces crossed thousands of miles of ocean to reach Japan.
 > Today, trace the island campaign and evaluate Truman’s decision to use the atomic bomb.
 * text | From Bataan to Midway
 Japan captured the Philippines in 1942. On the Bataan Death March, Japanese soldiers forced about 75,000 American and Filipino prisoners to walk about 65 miles. Thousands died.

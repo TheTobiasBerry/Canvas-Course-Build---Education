@@ -147,7 +147,7 @@ Photograph review. B stays within what the picture shows. Roosevelt promised a â
 
 **Today, sort New Deal programs by purpose and explain why some people opposed them.**
 
-Image: Young men in work clothes use tools at a Civilian Conservation Corps site. Credit: Civilian Conservation Corps workers, 1930s. National Archives.
+Image: Young men dig in rocky ground with picks and shovels. Credit: Civilian Conservation Corps workers, Maryland, 1935. Carl Mydans, Library of Congress.
 
 ## 17. Relief, recovery and reform
 

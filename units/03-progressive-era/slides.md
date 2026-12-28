@@ -6,7 +6,7 @@ Industrial cities had created wealth and misery side by side. Photographs like t
 
 **Today, explain how writers and reformers turned private suffering into a public debate.**
 
-Image: Three small barefoot children huddle together asleep in a corner of a city street. Credit: Children sleeping on Mulberry Street, New York, 1890. Jacob Riis.
+Image: Three small boys huddle together on the ground beside a stairway. Credit: Homeless boys, New York, about 1888. Jacob Riis, Library of Congress.
 
 ## 2. Muckrakers exposed problems
 
@@ -53,7 +53,7 @@ Muckraker review. B describes an investigation. In 1906, Upton Sinclair’s nove
 
 **Today, separate laws that protect consumers from laws that protect competition.**
 
-Image: Workers handle rows of hanging carcasses inside a Chicago meatpacking plant. Credit: Meatpacking plant, Chicago, about 1906. Library of Congress.
+Image: Workers bend over carcasses on the crowded floor of a packing house. Credit: Swift packing house, Chicago, 1906. H. C. White Co., Library of Congress.
 
 ## 7. From The Jungle to federal law
 
@@ -147,7 +147,7 @@ Irrigation review. B is the direct effect. Reformers also believed that party bo
 
 **Today, explain how voters gained new tools and why Congress began to tax incomes.**
 
-Image: Theodore Roosevelt leans over a platform and gestures as he speaks to a crowd. Credit: Theodore Roosevelt campaigns in the 1912 era. Library of Congress.
+Image: A huge crowd fills a city street and surrounds several cars. Credit: A Chicago crowd listens to Theodore Roosevelt, 1912. Library of Congress.
 
 ## 17. Three tools for voters
 
