@@ -2,7 +2,14 @@
 
 ## Start here
 
-Finish **Unit 8, The Cold War and Vietnam**, as the pilot for a downloadable Texas U.S. History since 1877 course in Canvas LMS. The teacher approved the 40-slide presentation. Preserve it. The next recommended deliverable is a **completed, student-facing concept map** connecting the eight lessons. Check for newer work before starting. Finish and validate this module before repeating the design across the other ten units.
+Complete **all 11 units** of the downloadable Texas U.S. History since 1877 Canvas course. Unit 8 is the pilot and first milestone. Preserve its approved 40-slide deck. Check current progress, finish the pilot beginning with its completed concept map, then continue through Units 9–11 and 1–7. This order prioritizes upcoming instruction. Keep the final course in numerical order.
+
+## Course-wide completion criteria
+
+- Apply the five development steps below to every unit. Each needs a full editable presentation with objectives and archival sources, a classroom PDF, a completed concept map, a five-item statewide review page with explanations, a Canvas module and New Quizzes assessment materials. Match lesson counts to the sequence. Keep secure material private.
+- Build the working homepage, all 11 linked modules and eight review sessions. Assemble one downloadable course package with editable sources and import instructions. Check TEKS coverage, navigation, accessibility and assessment compatibility across the whole course.
+- Track each unit and deliverable in `PROJECT_STATUS.md`. Commit verified progress at each milestone. Continue without routine approval pauses. If an integration is unavailable, complete the portable source files, document the remaining verification and move on to other units. Never claim a live import or Canva creation without verifying it.
+- Do implementation work in the current session. If a session ends, leave an exact restart point. Do not stop after an audit, plan, template or pilot. Preserve the privacy and publication limits below.
 
 Read `units/08-cold-war/README.md`, `units/08-cold-war/slides.md` and `staar/README.md` first. Use `course/TEKS.html` for the Unit 8 standards and `staar/statewide/five-per-unit.csv` for the five items. Read only the other files relevant to the task. Avoid loading large embedded images, ZIP archives or workbooks into the conversation when a CSV or text file answers the question.
 
