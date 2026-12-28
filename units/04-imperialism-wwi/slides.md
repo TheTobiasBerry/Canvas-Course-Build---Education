@@ -1,0 +1,327 @@
+# Imperialism and World War I
+
+## 1. Imperialism and World War I
+
+In 1890 the United States had few lands overseas. By 1900 it held islands across two oceans. These battleships later circled the world to show American power.
+
+**Today, explain why naval strategy and trade pushed the United States to expand.**
+
+Image: A line of white battleships steams across open water with smoke rising. Credit: The Great White Fleet, 1907–09. U.S. Navy.
+
+## 2. Why did sea power matter?
+
+Naval officer Alfred Thayer Mahan published an influential book in 1890. He argued that great nations need foreign trade, merchant ships to carry it and a strong navy to protect it.
+
+Steamships burned coal and could carry only so much. A fleet crossing the Pacific needed safe harbors where it could refuel and make repairs. Mahan’s ideas helped justify bases on distant islands.
+
+**Look at a map of the Pacific. Why would a navy value a tiny island with a deep harbor?**
+
+## 3. How did the U.S. gain Hawaii?
+
+American sugar planters grew rich in Hawaii. In 1893, a group of them overthrew Queen Liliuokalani with help from U.S. Marines. Sanford B. Dole led the new government.
+
+President Cleveland opposed taking the islands. During the war with Spain in 1898, Congress annexed Hawaii. Annex means to add territory to a country. Pearl Harbor became a key naval base.
+
+**Planters wanted to sell sugar without paying a tariff. The navy wanted a base. How did annexation serve both?**
+
+## 4. Territory or trade?
+
+**Territorial control**
+
+The United States governed Hawaii, Guam and Puerto Rico directly. It gained harbors and land. The people who lived there had little say in the decision.
+
+**Open Door policy, 1899**
+
+Secretary of State John Hay asked other powers to keep trade with China open to all nations. The United States wanted customers in China and did not claim a colony there.
+
+**In which case did the United States want markets without ruling the land?**
+
+## 5. Which reason best fits Mahan’s argument?
+
+A naval planner in 1895 wants the United States to acquire islands in the Pacific. Which reason follows Mahan’s ideas most closely?
+
+- A. The islands could supply cheap farmland for homesteaders.
+- B. The islands could serve as coaling stations that support a fleet and protect trade.
+- C. The islands would help the United States avoid foreign trade.
+- D. The islands would reduce the size of the navy.
+
+**Choose one. Circle the two goals in the best answer. One is military and one is economic.**
+
+## 6. Why is 1898 a turning point?
+
+Mahan review. B links bases to trade. In February 1898, the USS Maine exploded in Cuba, a Spanish colony. More than 260 Americans died.
+
+**Today, explain why war began and judge an argument about ruling other lands.**
+
+Image: The twisted wreck of a battleship lies in the water of Havana harbor. Credit: Wreck of the USS Maine, Havana harbor, 1898. National Archives.
+
+## 7. What caused the war?
+
+Cubans were fighting for independence from Spain. Spanish forces held many civilians in camps, where thousands died. Americans had money invested in Cuban sugar.
+
+Newspapers owned by Hearst and Pulitzer printed shocking stories to win readers. This style was called yellow journalism. Many papers blamed Spain for the Maine without proof. Later studies suggest the cause may have been a fire inside the ship.
+
+**Which cause was economic? Which was humanitarian? Which shaped how people felt?**
+
+## 8. What did the U.S. gain?
+
+**New territories**
+
+Spain gave up Guam, Puerto Rico and the Philippines. Cuba became independent, but the United States kept the right to step in. The U.S. gained harbors, raw materials and markets.
+
+**New conflict**
+
+Filipinos led by Emilio Aguinaldo had expected independence. They fought U.S. rule from 1899 to 1902. More than 4,000 Americans and far more Filipinos died.
+
+**How did victory over Spain create a second war?**
+
+## 9. Detect bias in an argument
+
+In 1900, Senator Albert Beveridge said of the Philippines that Americans would not give up their part in “the mission of our race.” He also praised the islands’ trade with China.
+
+The Anti-Imperialist League answered that governing people without their consent broke the promise of the Declaration of Independence. Members included Andrew Carnegie and Mark Twain.
+
+**Which words show bias toward one group? Which side uses the consent of the governed?**
+
+## 10. Why did 1898 change the nation’s role?
+
+Which statement best explains why 1898 is considered a turning point for the United States?
+
+- A. The United States ended all trade with Europe.
+- B. The United States became a world power with overseas territories.
+- C. The United States joined a military alliance with Spain.
+- D. The United States gave up its navy.
+
+**Choose one. Give one piece of evidence from the map of new territories.**
+
+## 11. Why dig across Panama?
+
+Turning point review. B is supported by Guam, Puerto Rico and the Philippines. The U.S. now had interests in two oceans. A ship sailing between coasts had to go around South America.
+
+**Today, explain how geography made the canal valuable and hard to build.**
+
+Image: Steam shovels and trains work at the bottom of a deep cut between steep hillsides. Credit: Digging the Culebra Cut, Panama, 1900s. Library of Congress.
+
+## 12. Two obstacles stopped earlier builders
+
+A French company began digging in the 1880s and failed. Yellow fever and malaria killed thousands of workers. No one yet knew how to stop the mosquitoes that carried both diseases.
+
+Mountains and heavy rain made the land itself an enemy. Landslides filled the cut again and again. American crews drained standing water, dug through the hills and built locks that lift ships over the high ground.
+
+**Name one physical barrier and one health barrier. Then name the solution for each.**
+
+## 13. How did the canal help the U.S.?
+
+The canal opened in 1914. It cut about 8,000 miles from a voyage between New York and San Francisco. Goods moved faster and cost less to ship. Warships could move quickly between oceans.
+
+Roosevelt supported Panama’s revolt against Colombia in 1903, and the new nation gave the United States control of a canal zone. Many Latin Americans resented his action.
+
+**One benefit was economic and one was military. State each in a complete sentence. What was the diplomatic cost?**
+
+## 14. Two ways to use power
+
+**Big Stick policy**
+
+Theodore Roosevelt said to “speak softly and carry a big stick.” He used the threat of force. His 1904 Corollary claimed a right to act as a police power in Latin America.
+
+**Dollar Diplomacy**
+
+President William Howard Taft encouraged American banks and companies to invest in Latin America and Asia. He hoped investment would increase U.S. influence.
+
+**A warship sails toward a port. A bank lends money for a railroad. Match each to a policy.**
+
+## 15. Explain a barrier to building the canal
+
+A question asks for one challenge that builders faced in Panama. Which answer gives a full explanation?
+
+- A. It was hard to build.
+- B. Panama is in Central America.
+- C. Mosquitoes spread yellow fever and malaria, which killed workers and slowed construction.
+- D. Roosevelt wanted a canal.
+
+**Choose one. Write a second full answer about landslides or mountains.**
+
+## 16. Why did the U.S. enter the war?
+
+Canal review. C names a cause and its effect. In 1914, war broke out in Europe. The United States stayed out for almost three years.
+
+**Today, separate the causes of war in Europe from the reasons Americans joined in 1917.**
+
+Image: The ocean liner Lusitania with four tall funnels arrives in port. Credit: RMS Lusitania in New York, 1907. Library of Congress.
+
+## 17. Two different questions
+
+**Why did war begin in 1914?**
+
+European powers had built up armies, formed alliances and competed for empires. Strong nationalism raised tensions. The murder of Austria’s Archduke Franz Ferdinand set off a chain of war declarations.
+
+**Why did the U.S. enter in 1917?**
+
+German submarines sank ships carrying Americans. Germany also tried to persuade Mexico to join its side. Americans had loaned more money to the Allies than to Germany.
+
+**A student says the U.S. entered because of the archduke’s murder. Which question did that student answer?**
+
+## 18. Submarines tested neutrality
+
+President Wilson asked Americans to stay neutral, which means not taking sides. In May 1915, a German submarine sank the British liner Lusitania. Nearly 1,200 people died, including 128 Americans.
+
+Germany later promised to limit its attacks. In February 1917, it began attacking all ships near Britain without warning. This policy was called unrestricted submarine warfare.
+
+**The Lusitania sank in 1915. The U.S. declared war in 1917. Was the sinking the final cause? Explain.**
+
+## 19. The Zimmermann Telegram
+
+In January 1917, Germany’s foreign minister sent a secret message to Mexico. If the United States entered the war, Germany offered to help Mexico regain Texas, New Mexico and Arizona.
+
+British agents decoded the message, and newspapers printed it in March. Wilson asked Congress to declare war in April. He said the world must be made “safe for democracy.”
+
+**Why would this message matter most to Texans? Which reason for war came from Wilson’s ideals?**
+
+## 20. Which event led most directly to U.S. entry?
+
+Which event in 1917 most directly pushed the United States toward a declaration of war?
+
+- A. The assassination of Archduke Franz Ferdinand
+- B. The opening of the Panama Canal
+- C. Germany’s return to unrestricted submarine warfare
+- D. The signing of the Treaty of Versailles
+
+**Choose one. Place all four events in order.**
+
+## 21. How did new weapons change battle?
+
+Entry review. C is the most direct cause. American soldiers reached a war that had been stuck in place for three years.
+
+**Today, connect five technologies to the way soldiers fought.**
+
+Image: American soldiers move forward through a shattered forest. Credit: American troops in the Argonne, September 1918. National Archives 530748.
+
+## 22. Why did armies dig trenches?
+
+Machine guns could fire hundreds of bullets a minute. Soldiers who charged across open ground were cut down. Armies dug long trenches for protection, and barbed wire guarded the space between them.
+
+Neither side could advance far. This is called a stalemate. A single battle could cost hundreds of thousands of casualties for a few miles of ground.
+
+**Complete the chain. Machine guns made attacks deadly, so soldiers dug trenches, so the war became…**
+
+## 23. Searching for a way through
+
+**Poison gas and aircraft**
+
+Gas could reach men inside trenches, so armies issued gas masks. Airplanes first watched enemy lines. Later they fought each other and dropped bombs.
+
+**Tanks**
+
+Tanks could cross trenches, crush wire and shield soldiers from machine guns. Early models broke down often. By 1918 they helped armies move again.
+
+**Match each problem to a technology. Enemies hidden from view, barbed wire, soldiers sheltered in trenches.**
+
+## 24. Americans at the Argonne
+
+General John J. Pershing commanded the American Expeditionary Forces. He insisted that Americans fight as their own army. More than one million of them took part in the Meuse-Argonne offensive in the fall of 1918.
+
+The attack helped break German defenses and cost more than 26,000 American lives. Corporal Alvin York captured 132 Germans there and earned the Medal of Honor. Fighting ended on November 11.
+
+**How did fresh American troops change a war of tired armies?**
+
+## 25. Match the weapon to its effect
+
+An army’s attacks keep failing because machine guns stop its soldiers in front of the wire. Which technology was developed to solve this problem?
+
+- A. The tank
+- B. The submarine
+- C. The telegraph
+- D. The steam engine
+
+**Choose one. Explain two features of the weapon that answer the problem.**
+
+## 26. Who did the work of war?
+
+Weapons review. A is correct because tanks crossed wire and shielded troops. At home, factories needed workers just as millions of men left for the army.
+
+**Today, explain how the war changed jobs, migration and the right to speak freely.**
+
+Image: Women in work clothes operate machines in a wartime factory. Credit: Women war workers, 1918. National Archives.
+
+## 27. The economy turned to war
+
+The government told factories what to make and set prices for key goods. Americans bought Liberty Bonds, which lent money to the government. Families skipped meat and wheat on certain days to feed the troops.
+
+Production and wages rose. The draft took men from their jobs, and the war cut immigration from Europe. Employers needed new workers.
+
+**Two events created the labor shortage. Name both.**
+
+## 28. The Great Migration
+
+**What pushed people out**
+
+Black southerners faced lynching, segregation and debt. Insects called boll weevils destroyed cotton crops. Voting was blocked in most places.
+
+**What pulled people north**
+
+Factories in Chicago, Detroit and New York offered higher wages. Black newspapers and letters from family spread the news. About half a million people moved between 1915 and 1920.
+
+**Which pull factor came directly from the war? What new problems might migrants meet in crowded cities?**
+
+## 29. Did wartime laws go too far?
+
+The Espionage Act (1917) and Sedition Act (1918) punished people who interfered with the draft or criticized the war. Eugene V. Debs was sentenced to ten years in prison for a speech.
+
+In Schenck v. United States (1919), the Supreme Court said speech could be limited when it created a “clear and present danger.” Critics said the laws violated the First Amendment.
+
+**A speaker in 1918 calls the draft unfair. What would the government say? What would a First Amendment defender say?**
+
+## 30. Which two effects came from the war at home?
+
+World War I changed the American workforce. Choose the two statements that describe direct effects.
+
+- A. More Black southerners moved north for factory jobs.
+- B. Immigration from Europe increased sharply.
+- C. Women filled jobs that men had left.
+- D. Factories closed because demand fell.
+
+**Choose two. Explain how one labor shortage led to both changes.**
+
+## 31. How do you build a lasting peace?
+
+Home front review. A and C both came from the need for workers. The guns were silent, but leaders now disagreed over the peace.
+
+**Today, compare Wilson’s plan with the treaty and defend a position on the League of Nations.**
+
+Image: Four leaders in dark suits, including Woodrow Wilson, stand together in Paris. Credit: Lloyd George, Orlando, Clemenceau and Wilson in Paris, May 1919. U.S. Army.
+
+## 32. The plan and the treaty
+
+**Wilson’s Fourteen Points**
+
+Wilson called for open agreements, free trade, fewer weapons and self-rule for national groups. His last point proposed a League of Nations to settle disputes.
+
+**Treaty of Versailles, 1919**
+
+The treaty created the League. It also blamed Germany for the war, limited its army and demanded large payments called reparations. Many Germans felt humiliated.
+
+**Which part of Wilson’s plan survived? Which parts of the treaty would he have found too harsh?**
+
+## 33. The Senate said no
+
+The Constitution requires two-thirds of the Senate to approve a treaty. Senator Henry Cabot Lodge led opponents who feared the League could pull the nation into wars without a vote of Congress.
+
+Wilson toured the country to win support but suffered a stroke. He refused to accept Lodge’s changes. The Senate rejected the treaty, and the United States never joined the League.
+
+**How did the vote show checks and balances at work?**
+
+## 34. Defend your position to the Senate
+
+Partner A supports joining the League. Nations that work together can stop aggression early. Partner B opposes joining. Congress alone should decide when Americans fight.
+
+Take one minute each. Before you reply, restate your partner’s best point fairly. Then answer it with one fact.
+
+**Begin with this frame. “My colleague argues that… I respectfully disagree because…”**
+
+## 35. How did the war change America’s role?
+
+In 1898 the country gained territories. In 1917 it sent an army to Europe. In 1919 it helped shape a peace treaty and then stepped back from the world organization its own president had designed.
+
+The war years also changed home. Workers moved, women gained support for the vote and arguments over free speech grew sharper.
+
+**Was the United States more involved in the world in 1920 than in 1890? Use two pieces of evidence.**
