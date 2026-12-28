@@ -1,0 +1,42 @@
+unit: 4
+title: Imperialism and World War I completed concept map
+question: Why did the United States take a larger role in the world, and what did it cost?
+alt: A concept map with four columns for expansion, the canal, entry into World War I and the home front. A lower band covers combat, peace and limits on speech. A full text version follows the image.
+band 0 | Reaching outward
+node mahan 0,0 | Mahan and sea power | Trade needs a navy. A navy needs bases and coaling stations.
+node canal 1,0 | A shorter route between oceans | Ships sailed around South America to change coasts.
+node neutral 2,0 | Neutrality, 1914 | Alliances and an assassination began the war in Europe. The U.S. stayed out.
+node homefront 3,0 | War economy, 1917–18 | Factories needed workers as men joined the army and immigration fell.
+node hawaii 0,1 | Hawaii annexed, 1898 | Planters wanted tariff-free sugar. The navy wanted Pearl Harbor.
+node barriers 1,1 | Barriers in Panama | Yellow fever, malaria, mountains and landslides stopped earlier builders.
+node subs 2,1 | Submarines and a telegram | Unrestricted submarine warfare and the Zimmermann Telegram pushed the U.S. to act.
+node migrate 3,1 | Great Migration | Black southerners fled Jim Crow and took factory jobs in northern cities.
+node spain 0,2 | Spanish-American War, 1898 | The U.S. gained Guam, Puerto Rico and the Philippines.
+node open 1,2 | Panama Canal, 1914 | It lowered shipping time and cost and let warships move quickly.
+node enter 2,2 | U.S. enters, April 1917 | Wilson said the world must be made safe for democracy.
+node women 3,2 | New jobs for women | Women filled positions that men had left.
+band 3 | Consequences
+home debate 0,3 | Debate over empire | Filipinos fought U.S. rule. Critics said empire denied consent of the governed.
+home stick 1,3 | Power in Latin America | Big Stick used the threat of force. Dollar Diplomacy used investment.
+home argonne 2,3 | New weapons, new tactics | Machine guns caused trench stalemate. Tanks and fresh U.S. troops helped end it.
+home speech 3,3 | Limits on speech | The Espionage and Sedition Acts punished critics of the war.
+home league 2,4 | Versailles and the League | The treaty punished Germany. The Senate refused to join the League.
+link question > mahan | begins with the ideas of
+link question > canal | includes the search for
+link question > neutral | grows after a period of
+link question > homefront | changes daily life through a
+link mahan > hawaii | helped justify
+link canal > barriers | ran into
+link neutral > subs | was tested by
+link homefront > migrate | pulled workers in the
+link hawaii > spain | happened during the
+link barriers > open | were overcome to finish the
+link subs > enter | led Congress to declare war
+link migrate > women | the same shortage created
+link argonne > league | victory led to the fight over
+link debate > stick | the U.S. also used
+link spain > debate | started a
+link open > stick | grew out of a new use of
+link enter > argonne | sent soldiers to face
+link women > speech | the government also managed opinion with
+synthesis: Trade and naval strategy drew the United States toward islands, bases and a canal. Submarine attacks and the Zimmermann Telegram ended its neutrality. The war moved workers, opened jobs and limited speech. After victory, the Senate rejected the League of Nations because many senators feared losing control over decisions about war.

@@ -1,0 +1,41 @@
+unit: 11
+title: The 1990s to the Present completed concept map
+question: How did global connections change American security, work and politics?
+alt: A concept map with four columns for security, trade and technology, elections, and the economy. The lower band shows continuing debates. A full text version follows the image.
+band 0 | A connected world
+node gulf 0,0 | Gulf War, 1991 | A coalition forced Iraq out of Kuwait.
+node trade 1,0 | NAFTA, 1994 | Most tariffs ended among the U.S., Canada and Mexico.
+node perot 2,0 | Perot, 1992 | He ran against debt and NAFTA and won 19 percent of the vote.
+node loans 3,0 | Risky home loans | Banks sold bundled loans to investors around the world.
+node sept 0,1 | September 11, 2001 | Al-Qaeda attacked New York and the Pentagon. Nearly 3,000 people died.
+node debate 1,1 | Winners and losers | Consumers gained lower prices. Some factory workers lost jobs.
+node nader 2,1 | Election of 2000 | Nader ran, Florida was close and Bush v. Gore ended the recount.
+node recess 3,1 | Great Recession, 2007–09 | Housing prices fell, large firms failed and unemployment reached 10 percent.
+node wars 0,2 | Afghanistan and Iraq | The first war answered September 11. The second rested on claims about weapons.
+node tech 1,2 | Robots, GPS and the internet | Technology raised productivity and changed the skills workers need.
+node obama 2,2 | Obama elected, 2008 | He was the first African American president.
+node recover 3,2 | Recovery Act, 2009 | Congress paid for tax cuts, public works and aid to states.
+band 3 | Continuing debates
+home patriot 0,3 | USA PATRIOT Act | Supporters stressed safety. Critics feared unreasonable searches.
+home katrina 1,3 | Hurricane Katrina, 2005 | Failed levees flooded New Orleans and forced many people to move.
+home climate 2,3 | Climate and energy | Some want limits on emissions. Others stress jobs and energy costs.
+home health 3,3 | Health care and immigration | Americans disagree over the role and cost of federal action.
+link question > gulf | brought the U.S. into the
+link question > trade | grew through
+link question > perot | shaped the campaign of
+link question > loans | spread the danger of
+link gulf > sept | a decade later came
+link trade > debate | created
+link perot > nader | another third party mattered in the
+link loans > recess | led to the
+link sept > wars | led to war in
+link debate > tech | were also shaped by
+link nader > obama | was followed eight years later by
+link recess > recover | led Congress to pass the
+link recover > obama | was signed by
+link patriot > katrina | government was also tested by
+link climate > health | parties also divide over
+link wars > patriot | security laws at home included the
+link obama > climate | led during debates over
+link recover > health | federal spending also divided views on
+synthesis: After the Cold War, trade, technology and finance tied the United States more closely to the world. Those links brought lower prices and new products, along with job losses and a financial crisis that spread quickly. September 11 changed security and raised new questions about liberty. Americans still debate how active government should be.

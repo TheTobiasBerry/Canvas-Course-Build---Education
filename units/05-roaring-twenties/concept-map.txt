@@ -1,0 +1,40 @@
+unit: 5
+title: Roaring Twenties completed concept map
+question: Why did the 1920s feel modern to some Americans and threatening to others?
+alt: A concept map with four columns for the economy, new voices, immigration and Prohibition. The lower band shows weaknesses and lasting effects. A full text version follows the image.
+band 0 | Change and reaction
+node mass 0,0 | Mass production | Ford’s moving assembly line cut the time and cost of building a car.
+node move 1,0 | Great Migration | Black southerners built new communities in northern cities.
+node fear 2,0 | First Red Scare | Strikes, bombs and the Russian Revolution raised fears of radicals.
+node temp 3,0 | Temperance movement | Reformers blamed alcohol for poverty and violence.
+node credit 0,1 | Credit and advertising | Installment plans let families buy now and pay later.
+node harlem 1,1 | Harlem Renaissance | Hughes, Garvey and others expressed Black identity and pride.
+node native 2,1 | Nativism | Many native-born Americans wanted fewer newcomers. The Klan grew.
+node ban 3,1 | Prohibition, 1920–33 | The 18th Amendment banned making and selling alcohol.
+node policy 0,2 | Mellon’s tax cuts | Lower taxes were meant to raise investment, production and jobs.
+node jazz 1,2 | Jazz | It began in New Orleans, moved north and reached audiences overseas.
+node quota 2,2 | National Origins Act, 1924 | Quotas favored northern and western Europe and barred most Asians.
+node crime 3,2 | Organized crime | Illegal sales made gangsters rich. Many citizens broke the law.
+band 3 | Under the surface
+home debt 0,3 | Weak spots in the boom | Household debt grew. Farmers and many workers did not share the gains.
+home women 1,3 | Changing roles for women | Women voted and took jobs. Low pay and unequal laws remained.
+home citizen 2,3 | Indian Citizenship Act, 1924 | Native Americans became citizens, but some states still blocked their vote.
+home scopes 3,3 | Scopes Trial, 1925 | Modern science and traditional religion clashed over teaching evolution.
+link question > mass | is clear in
+link question > move | is heard in cities after the
+link question > fear | is linked to the
+link question > temp | is linked to the
+link mass > credit | needed buyers, so stores offered
+link move > harlem | created the community behind the
+link fear > native | strengthened
+link temp > ban | won
+link credit > policy | grew alongside
+link harlem > jazz | spread
+link native > quota | led Congress to pass the
+link ban > crime | led to the growth of
+link debt > women | uneven gains also marked
+link policy > debt | helped hide
+link jazz > women | new culture went along with
+link quota > citizen | the same year brought the
+link crime > scopes | the culture clash continued in the
+synthesis: Factories, credit, radio and jazz changed daily life quickly. Those changes excited many people and worried others. Quotas, the Klan and Prohibition were attempts to control who Americans were and how they behaved. The boom also rested on debt, which made the economy easier to break in 1929.

@@ -127,7 +127,7 @@ Tanks could cross trenches, crush wire and shield soldiers from machine guns. Ea
 > Match each problem to a technology. Enemies hidden from view, barbed wire, soldiers sheltered in trenches.
 * text | Americans at the Argonne
 General John J. Pershing commanded the American Expeditionary Forces. He insisted that Americans fight as their own army. More than one million of them took part in the Meuse-Argonne offensive in the fall of 1918.
-The attack helped break German defenses and cost more than 26,000 American lives. Corporal Alvin York captured 132 Germans there and earned the Medal of Honor. Fighting ended on November 11.
+The attack helped break German defenses and cost more than 26,000 American lives. Corporal Alvin York led a small group that captured 132 Germans. He earned the Medal of Honor. Fighting ended on November 11.
 > How did fresh American troops change a war of tired armies?
 * choice | Match the weapon to its effect
 An army’s attacks keep failing because machine guns stop its soldiers in front of the wire. Which technology was developed to solve this problem?

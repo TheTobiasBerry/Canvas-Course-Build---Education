@@ -1,0 +1,40 @@
+unit: 10
+title: The 1970s and New Conservatism completed concept map
+question: Why did many Americans lose trust in government and turn toward conservatism?
+alt: A concept map with four columns for Watergate, the Middle East, economic change and the conservative movement. The lower band shows Reagan’s years and the end of the Cold War. A full text version follows the image.
+band 0 | Doubt and change in the 1970s
+node water 0,0 | Watergate, 1972–74 | Nixon hid his campaign’s link to a burglary.
+node israel 1,0 | U.S. support for Israel | Washington sent weapons to Israel during the 1973 war.
+node rust 2,0 | Rust Belt decline | Foreign competition closed factories in the Midwest and Northeast.
+node groups 3,0 | Conservative groups | The Moral Majority organized religious voters. Heritage wrote policy.
+node tapes 0,1 | United States v. Nixon | The Court ordered the president to release his tapes.
+node oil 1,1 | Oil embargo, 1973–74 | Arab producers stopped selling oil to the U.S. Prices rose about four times.
+node sun 2,1 | Sun Belt growth | Jobs, lower costs and warm weather drew people south and west.
+node goals 3,1 | Conservative goals | Lower taxes, less regulation, a strong military and traditional values.
+node resign 0,2 | Nixon resigns, 1974 | No one is above the law. Trust in government fell.
+node infl 1,2 | Inflation and shortages | Fuel costs raised prices as many workers lost jobs.
+node power 2,2 | Shifting political power | Southern and western states gained people and votes.
+node reagan 3,2 | Reagan elected, 1980 | The Iran hostage crisis also hurt Carter.
+band 3 | The Reagan years and after
+home camp 0,3 | Camp David and Iran | Carter mediated peace in 1978. Iran held 52 Americans for 444 days.
+home contra 1,3 | Iran-Contra | Officials sold arms to Iran and sent the money to rebels in Nicaragua.
+home economy 2,3 | Reaganomics | Tax cuts and less regulation came with growth and a much larger debt.
+home cold 3,3 | Cold War ends, 1991 | Arms buildup and talks came before the Soviet collapse. Defense jobs then fell.
+link question > water | began to doubt leaders after
+link question > israel | felt the effects of
+link question > rust | lived through
+link question > groups | were organized by
+link water > tapes | led to the case
+link israel > oil | led to the
+link rust > sun | pushed workers toward
+link groups > goals | promoted
+link tapes > resign | was followed when
+link oil > infl | caused
+link sun > power | meant
+link goals > reagan | helped get
+link economy > cold | defense spending rose before the
+link resign > camp | Carter won in 1976 and then faced
+link infl > contra | conflict in the region later led to
+link power > economy | helped elect a president who tried
+link reagan > cold | raised military spending before the
+synthesis: Watergate, shortages, inflation and the hostage crisis made many Americans doubt their leaders. Migration gave more political weight to the South and West. Conservative groups turned frustration into votes and policy ideas, which helped elect Reagan. The embargo, the hostage crisis and Iran-Contra are three separate events with different causes.

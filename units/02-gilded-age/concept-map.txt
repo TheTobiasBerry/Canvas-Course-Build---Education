@@ -1,0 +1,43 @@
+unit: 2
+title: Westward Expansion and the Gilded Age completed concept map
+question: Who gained and who paid as the nation expanded and industrialized?
+alt: A concept map with four columns for western land, industry, cities and farms. The lower band shows how each group answered its problems. A full text version follows the image.
+band 0 | Growth and its costs
+node land 0,0 | Western settlement | The Homestead Act and railroad land grants pulled settlers west after 1862.
+node steel 1,0 | Steel and railroads | The Bessemer process made strong steel cheap. Rails created a national market.
+node city 2,0 | Growing cities | Immigrants and farm families came for factory jobs.
+node farm 3,0 | Commercial farming | New machines and rail lines raised output and opened distant markets.
+node native 0,1 | Native nations lost land | The buffalo were destroyed. The Dawes Act of 1887 split shared land into plots.
+node trusts 1,1 | Powerful corporations | Carnegie and others cut costs and crushed competitors. Laissez-faire let them grow.
+node crowd 2,1 | Crowding and waste | Housing and sanitation could not keep up with population.
+node debt 3,1 | Falling prices, fixed debt | Crop prices dropped while loans and railroad rates stayed high.
+node school 0,2 | Forced assimilation | Boarding schools tried to erase languages and cultures.
+node labor 1,2 | Unions and strikes | Workers faced long hours and danger. Homestead and Pullman ended with troops.
+node machine 2,2 | Political machines | Bosses traded jobs and help for votes and stole public money.
+node pop 3,2 | Populist Party | Farmers demanded silver coins, an income tax and direct election of senators.
+band 3 | How government and voters responded
+home closed 0,3 | Frontier called closed, 1890 | Turner argued that free land had shaped American democracy.
+home reg 1,3 | First business rules | The Interstate Commerce Act covered rail rates. The Sherman Act targeted trusts.
+home civil 2,3 | Pendleton Act, 1883 | Exams began to replace patronage after Garfield’s assassination.
+home later 3,3 | Ideas that lasted | Bryan lost in 1896. The 16th and 17th Amendments came in 1913.
+home exclude 2,4 | Chinese Exclusion Act, 1882 | Fear of job competition led to the first ban based on nationality.
+link question > land | starts with
+link question > steel | speeds up with
+link question > city | becomes visible in
+link question > farm | divides
+link land > native | meant that
+link steel > trusts | gave rise to
+link city > crowd | led to
+link farm > debt | brought
+link native > school | came with
+link trusts > labor | pushed workers toward
+link crowd > machine | opened the door for
+link debt > pop | led farmers to form the
+link steel > city | factory jobs drew workers
+link reg > civil | rules also reached
+link civil > exclude | President Arthur also signed the
+link school > closed | as settlers filled the land, the
+link labor > reg | public anger at big business led to the
+link machine > civil | anger over patronage led to the
+link pop > later | lost elections but supplied
+synthesis: Land grants, railroads and cheap steel made the nation richer and more connected. Settlers, consumers and business owners often gained. Native nations lost land and were pressured to give up their cultures. Workers, city families and farmers paid other costs. Unions, machines, Populists and the first federal rules were different answers to the same uneven growth.

@@ -51,6 +51,10 @@ links:
   - {from: ndea, to: detente, label: competition later gave way to}
   - {from: tet, to: dissent, label: widened the credibility gap and fed}
   - {from: dissent, to: warpowers, label: "helped push Congress to pass the"}
+  - {from: berlinout, to: fear, label: the wider rivalry fed}
+  - {from: koreaout, to: spending, label: the war raised}
+  - {from: cubaout, to: sputnik, label: missile rivalry had grown since}
+  - {from: vietout, to: tet, label: war support had weakened after the}
 synthesis: >-
   Containment had one goal, which was to stop communism from spreading to more countries. Leaders used different
   tools to reach it. An airlift worked in Berlin and troops preserved South Korea. A quarantine and a private bargain ended

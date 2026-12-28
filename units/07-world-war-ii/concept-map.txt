@@ -1,0 +1,39 @@
+unit: 7
+title: World War II completed concept map
+question: How did World War II change American power and test American ideals?
+alt: A concept map with four columns for the road to war, Europe, the Pacific and the home front. The lower band shows rights and results. A full text version follows the image.
+band 0 | Fighting the war
+node dict 0,0 | Dictators and militarism | Germany, Italy and Japan used force to gain land and resources.
+node europe 1,0 | War in Europe | Germany controlled most of Europe after 1940.
+node pacific 2,0 | War in the Pacific | Japan took the Philippines and forced prisoners on the Bataan Death March.
+node home 3,0 | Mobilization | War factories hired millions and ended Depression unemployment.
+node aid 0,1 | Lend-Lease, 1941 | Roosevelt sent weapons to the Allies before the U.S. entered the war.
+node dday 1,1 | D-Day, June 6, 1944 | Eisenhower’s invasion of Normandy opened a new front.
+node midway 2,1 | Midway, June 1942 | Nimitz’s fleet sank four carriers and stopped Japan’s advance.
+node ration 3,1 | Everyone contributes | Families rationed goods, bought bonds and planted victory gardens.
+node pearl 0,2 | Pearl Harbor, 1941 | Japan’s attack on December 7 brought the U.S. into the war.
+node camps 1,2 | Camps liberated, 1945 | Allied troops found evidence of the Holocaust, the murder of six million Jews.
+node atom 2,2 | Atomic bombs, August 1945 | Truman ordered attacks on Hiroshima and Nagasaki. Japan surrendered.
+node work 3,2 | New workers | Women and Black Americans filled defense jobs and still faced unequal treatment.
+band 3 | Rights and results
+home eo 0,3 | Executive Order 9066 | About 120,000 Japanese Americans were sent to camps. Most were citizens.
+home court 1,3 | Korematsu, 1944 | The Supreme Court upheld removal. Congress apologized in 1988.
+home serve 2,3 | Service despite prejudice | Tuskegee Airmen, Navajo Code Talkers and Vernon Baker served with honor.
+home world 3,3 | A new world order | The U.S. joined the United Nations and became a superpower.
+link question > dict | begins with
+link question > europe | is shaped by
+link question > pacific | is shaped by
+link question > home | reaches daily life through
+link dict > aid | led Roosevelt to support
+link europe > dday | was turned by
+link pacific > midway | was turned at
+link home > ration | asked that
+link aid > pearl | tension with Japan ended in
+link dday > camps | opened the way until
+link midway > atom | was followed by island battles and
+link ration > work | labor shortages also brought in
+link eo > court | was tested in
+link court > serve | others proved loyalty through
+link serve > world | victory helped create
+link pearl > eo | led to fear, prejudice and
+synthesis: Aggression by dictators and military leaders led to war. American factories, fighters and families helped the Allies win and made the nation a superpower. The war also tested American ideals. The country fought tyranny abroad while it imprisoned Japanese Americans and segregated its own army. Veterans used that contradiction to demand change.

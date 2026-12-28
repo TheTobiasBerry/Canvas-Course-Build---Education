@@ -1,0 +1,40 @@
+unit: 3
+title: Progressive Era completed concept map
+question: How did reformers turn public problems into new laws?
+alt: A concept map with four columns for unsafe products, damaged land, weak voter power and unequal rights. Each moves from a problem to a method and a result. A full text version follows the image.
+band 0 | Problem, method and result
+node food 0,0 | Unsafe food and false labels | Meatpacking plants were filthy. Medicine makers lied.
+node land 1,0 | Overused land and dry farms | Forests were cut quickly. Western farms lacked water.
+node boss 2,0 | Bosses and big business | Party leaders and companies controlled many lawmakers.
+node vote 3,0 | Women without the vote | Most states kept women from voting in national elections.
+node muck 0,1 | Muckrakers investigated | Sinclair wrote The Jungle. Tarbell exposed Standard Oil.
+node conserve 1,1 | Conservation and preservation | Pinchot managed forests for use. Muir defended wild places.
+node tools 2,1 | Initiative, referendum, recall | Voters could propose laws, decide on them and remove officials.
+node suffrage 3,1 | Suffrage campaigns | Anthony tested the law. Catt lobbied. Paul picketed.
+node pure 0,2 | Consumer laws, 1906 | The Pure Food and Drug Act and Meat Inspection Act set safety rules.
+node dams 1,2 | Newlands Act, 1902 | Public land sales paid for dams and irrigation in the West.
+node amend 2,2 | 16th and 17th Amendments, 1913 | Congress could tax incomes. Voters elected senators.
+node nine 3,2 | 19th Amendment, 1920 | States could not deny the vote because of sex.
+band 3 | Reach and limits
+home trust 0,3 | Antitrust enforcement | The Sherman and Clayton Acts protected competition, not product safety.
+home third 1,3 | Progressive Party, 1912 | Roosevelt lost, but major parties adopted many of his ideas.
+home temp 2,3 | 18th Amendment, 1919 | Temperance reformers banned making and selling alcohol.
+home limits 3,3 | Who was left out? | Jim Crow blocked Black voters. Many Native Americans were not citizens until 1924.
+link question > food | worked on
+link question > land | worked on
+link question > boss | worked on
+link question > vote | worked on
+link food > muck | became public when
+link land > conserve | led to two ideas
+link boss > tools | led states to adopt
+link vote > suffrage | led to
+link muck > pure | built pressure for
+link conserve > dams | supported federal projects such as the
+link tools > amend | shared a goal with the
+link suffrage > nine | won the
+link temp > limits | reform also had gaps
+link third > temp | reform energy also fed the
+link pure > trust | dealt with a different problem from
+link dams > third | Roosevelt’s reforms shaped the
+link nine > limits | still left the question
+synthesis: Progressive reform followed a pattern. Someone investigated a problem, the public learned about it and voters pushed lawmakers to act. The results included safer food, protected land, an income tax and votes for women. Consumer laws protect buyers from unsafe products, while antitrust laws protect competition. Many reforms still left out Black and Native Americans.

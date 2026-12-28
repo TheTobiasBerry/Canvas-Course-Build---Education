@@ -1,0 +1,40 @@
+unit: 6
+title: Great Depression and New Deal completed concept map
+question: What caused the Great Depression, and how did it change the role of government?
+alt: A concept map with four columns for financial causes, human effects, the Dust Bowl and the New Deal. The lower band shows opposition and limits. A full text version follows the image.
+band 0 | From crisis to response
+node spec 0,0 | Speculation | People borrowed to buy stocks and hoped prices would keep rising.
+node jobs 1,0 | Unemployment | About one worker in four had no job by 1933.
+node drought 2,0 | Drought and plowed land | Farmers had removed the grass that held the soil in place.
+node fdr 3,0 | Roosevelt elected, 1932 | He promised a new deal and direct federal action.
+node crash 0,1 | Stock market crash, 1929 | Prices fell and borrowers could not repay loans.
+node hoover 1,1 | Hoover’s approach | He relied on charity, local government and business.
+node dust 2,1 | Dust Bowl | Storms ruined farms in Texas, Oklahoma and nearby states.
+node relief 3,1 | Relief and recovery | The CCC and WPA paid people to build and plant.
+node banks 0,2 | Bank failures | Bank runs wiped out savings. There was no deposit insurance.
+node repat 1,2 | Mexican repatriation | Officials pressured families to leave. Many were U.S. citizens.
+node west 2,2 | Migration west | Families left for California and low-paid farm work.
+node reform 3,2 | Lasting reform | FDIC protects deposits. SEC regulates markets. Social Security pays pensions.
+band 3 | Policy mistakes and limits on power
+home worse 0,3 | Policies that made it worse | The Federal Reserve let money shrink. Smoot-Hawley cut world trade.
+home critics 1,3 | New Deal critics | Conservatives said it did too much. Huey Long said it did too little.
+home soil 2,3 | New farming methods | Contour plowing, crop rotation and tree rows held the soil.
+home court 3,3 | Court expansion plan, 1937 | Roosevelt tried to add justices. Congress refused, to protect checks and balances.
+link question > spec | starts with
+link question > jobs | is felt through
+link question > drought | is made worse by
+link question > fdr | changes direction when
+link spec > crash | ended in the
+link jobs > hoover | tested
+link drought > dust | together caused the
+link fdr > relief | began programs for
+link crash > banks | helped cause
+link hoover > repat | was followed in some cities by
+link dust > west | forced
+link relief > reform | was joined by
+link worse > critics | a deep crisis fed debate among
+link banks > worse | were deepened by
+link repat > critics | later federal programs met
+link west > soil | pushed the government to teach
+link reform > court | was threatened in court, which led to the
+synthesis: The crash revealed deeper problems, including speculation, weak banks and poor policy choices. Unemployment and dust drove families from their homes. The New Deal made the federal government responsible for jobs, bank safety and pensions. The Supreme Court and Congress still limited Roosevelt, which showed that checks and balances worked even in a crisis.

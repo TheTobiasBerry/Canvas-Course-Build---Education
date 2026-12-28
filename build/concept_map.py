@@ -57,7 +57,7 @@ def build(unit):
     rowh = {r: max(box_height(n) for n in nodes.values() if n["row"] == r) for r in range(rows)}
     for r in range(rows):
         if r in bands and r > 0:
-            y += 40
+            y += 84
         ytop[r] = y
         y += rowh[r] + 66
     H = y - 66 + 74
@@ -81,11 +81,6 @@ def build(unit):
 
     line = lambda x1, y1, x2, y2, mk=True: (f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{TEAL}" '
                                             f'stroke-width="2.5"{" marker-end=" + chr(34) + "url(#a)" + chr(34) if mk else ""}/>')
-    for r, t in bands.items():
-        yb = ytop[r] - (52 if r else 0)
-        if r:
-            s.append(f'<rect x="{X0}" y="{yb-17}" width="{W-2*X0}" height="28" fill="{GOLD}"/>')
-            s.append(text(X0 + 12, yb + 3, [t], 15, NAVY, 700))
     for l in m["links"]:
         b = nodes[l["to"]]
         if l["from"] == "question":
@@ -94,9 +89,10 @@ def build(unit):
             continue
         a = nodes[l["from"]]
         if a["col"] == b["col"]:
-            assert b["row"] == a["row"] + 1 and b["row"] not in bands, f"non-adjacent link {l}"
+            assert b["row"] == a["row"] + 1, f"non-adjacent link {l}"
             y1, y2 = ytop[a["row"]] + rowh[a["row"]], ytop[b["row"]]
-            s.append(line(cx(a), y1, cx(b), y2 - 2)); s.append(label(cx(a), (y1 + y2) / 2 - 3, l["label"], CW - 20))
+            cross = b["row"] in bands and b["row"] > 0
+            s.append(line(cx(a), y1, cx(b), y2 - 2)); s.append(label(cx(a), y1 + 42 if cross else (y1 + y2) / 2 - 3, l["label"], CW - 20))
         else:
             assert a["row"] == b["row"] and abs(a["col"] - b["col"]) == 1, f"non-adjacent link {l}"
             fwd = b["col"] > a["col"]
@@ -105,6 +101,11 @@ def build(unit):
             ls = wrap(l["label"], GX - 8, 13, True)
             s.append(line(x1, ym, x2 + (-2 if fwd else 2), ym))
             s.append(text((x1 + x2) / 2, ym - 12 - 16 * (len(ls) - 1), ls, 13, TEAL, 700, "middle", 16))
+    for r, t in bands.items():
+        yb = ytop[r] - (50 if r else 0)
+        if r:
+            s.append(f'<rect x="{X0}" y="{yb-17}" width="{W-2*X0}" height="28" fill="{GOLD}"/>')
+            s.append(text(X0 + 12, yb + 3, [t], 15, NAVY, 700))
     for n in nodes.values():
         x, y, h = left(n), ytop[n["row"]], rowh[n["row"]]
         fill = SAND if n.get("kind") == "home" else PALE
@@ -113,6 +114,8 @@ def build(unit):
         s.append(text(x + PAD, y + PAD + 16 + LH * len(n["_t"]) + 2, n["_d"], 15, NAVY))
     s.append(text(X0, H - 28, [f'America in Motion  /  Unit {m["unit"]}  /  Completed concept map'], 14, NAVY, 700))
     s.append("</svg>")
+    linked = {i for l in m["links"] for i in (l["from"], l["to"])}
+    if set(nodes) - linked: print("  unlinked:", set(nodes) - linked)
     svg = "".join(s)
     (unit / "concept-map.svg").write_text(svg)
     out = ["<h2>Text version of the map</h2>", f"<p><strong>Organizing question.</strong> {html.escape(m['question'])}</p>",

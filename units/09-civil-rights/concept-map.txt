@@ -1,0 +1,39 @@
+unit: 9
+title: Civil Rights and the Great Society completed concept map
+question: How did courts, protest and federal power expand civil rights?
+alt: A concept map with four columns for courts, protest, voting and the Great Society. The lower band shows resistance, a wider movement and lasting change. A full text version follows the image.
+band 0 | Barriers, strategies and results
+node plessy 0,0 | Plessy v. Ferguson, 1896 | “Separate but equal” gave states a legal defense for segregation.
+node bus 1,0 | Segregated public places | Jim Crow controlled buses, lunch counters and hotels.
+node vote 2,0 | Blocked from voting | Poll taxes, literacy tests and violence kept Black citizens from the polls.
+node poor 3,0 | Poverty amid plenty | About one American in five was poor in 1964.
+node sweatt 0,1 | Sweatt v. Painter, 1950 | Texas’s separate law school was not equal. Marshall argued the case.
+node boycott 1,1 | Montgomery Bus Boycott | Organizers kept it going for 381 days and won in court.
+node selma 2,1 | Selma, 1965 | Television showed troopers attacking peaceful marchers.
+node great 3,1 | Great Society | Johnson used federal programs to fight poverty and improve health and schools.
+node brown 0,2 | Brown v. Board, 1954 | The Court ruled that separate schools are inherently unequal.
+node cra 1,2 | Civil Rights Act of 1964 | It banned segregation in public places and discrimination in hiring.
+node vra 2,2 | Voting Rights Act of 1965 | It suspended literacy tests and sent federal examiners.
+node med 3,2 | Medicare, Medicaid, Head Start | Older and low-income Americans gained health care and early education.
+band 3 | Resistance and lasting change
+home resist 0,3 | Governors resisted | Faubus blocked Little Rock students. Wallace stood in a doorway in Alabama.
+home exec 1,3 | Presidents used power | Truman integrated the military. Eisenhower sent troops to Little Rock.
+home wide 2,3 | A wider movement | Farmworkers, women, Native Americans and Chicano activists organized.
+home last 3,3 | Lasting change | More minority citizens voted and won office. Sotomayor joined the Court in 2009.
+link question > plessy | had to overcome
+link question > bus | challenged
+link question > vote | challenged rules that left citizens
+link question > poor | grew to include
+link plessy > sweatt | was weakened by
+link bus > boycott | was challenged by the
+link vote > selma | led to marches in
+link poor > great | led Johnson to launch the
+link sweatt > brown | prepared the way for
+link boycott > cra | and later protests built support for the
+link selma > vra | pushed Congress to pass the
+link great > med | created
+link resist > exec | forced action as
+link exec > wide | success inspired
+link wide > last | all helped produce
+link brown > resist | met resistance when
+synthesis: Courts ended the legal defense of segregation. Boycotts and marches made injustice visible and costly. Presidents and Congress used federal power to enforce equal treatment when governors resisted. The Civil Rights Act covered public places and jobs, while the Voting Rights Act protected the ballot. Great Society programs addressed poverty, health and education.
