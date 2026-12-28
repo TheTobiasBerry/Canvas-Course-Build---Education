@@ -22,13 +22,15 @@ Teachers edit `deck.txt`, `concept-map.txt`, `practice.txt`, `staar.txt` and `re
 ## Tests run
 Local only, with `build/validate.py`. XML parses. Every link and file resolves. Images have alt text. Headings are in order. Every TEKS audit placement appears in a deck. Every slide photograph has a file, a source record and reuse terms. No secure item or private text is in the package. Every slide was viewed as an image. All 54 Canvas pages fit a 390-pixel phone screen without sideways scrolling.
 
-**Not tested.** Canvas import, Student View, New Quizzes migration, Canva upload of the ten new decks and the official TEKS text.
+**Not tested.** Canvas import, Student View, New Quizzes migration and the official TEKS text.
+
+**Canva.** On December 28, 2026, the ten new decks were imported into the teacher's Canva account as editable presentations. All ten slide counts match the PowerPoint files (265 slides). A visual check of 25 slides, at least two per deck, found the layout, fonts and photographs intact. The other 240 were not viewed in Canva. The existing Unit 8 Canva deck was not changed.
 
 ## Notes for the teacher
 - Four short constructed response items have no public rationale. Their pages say that the sample answer is ours.
 - Reasoning notes were written from the TEA rationales, not from the full released questions.
 - New Quizzes has no exact match for some STAAR formats. The teacher guide lists what to set up by hand.
-- Canva's connected upload tool does not accept PowerPoint files. Upload each deck in Canva by hand.
+- The Canva decks are copies. Later edits in Canva do not change the PowerPoint files or PDFs here, and rebuilt files do not update Canva. Keep Canva links out of this repository.
 
 ## Secure tests
 Source and QTI files live in `private/`, which Git ignores. They are delivered to the teacher directly and cannot be recovered from this repository.
