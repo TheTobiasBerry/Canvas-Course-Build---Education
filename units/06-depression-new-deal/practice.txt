@@ -5,7 +5,7 @@ Paying for a radio in monthly amounts for one year :: This is installment credit
 Putting savings in a bank account that pays interest :: Savers expected safety. They learned later that banks could also fail.
 ! Speculators cared about a fast rise in price more than the real value of a company.
 @mc 16.C | A family of Mexican descent lives in Los Angeles in 1931. The children were born in California. Which problem would the family most likely face?
-*Officials might pressure them to leave the country even though the children are citizens.
+*Officials might pressure them to leave, citizen children included.
 Officials might draft the parents to work in the Civilian Conservation Corps. :: The CCC began in 1933 for young men who volunteered.
 Officials might return them to Mexico under the National Origins Act. :: That law limited new immigrants from Europe and Asia. It did not set a quota for Mexico.
 Officials might offer them federal relief if they agreed to become citizens. :: The children already were citizens, and local leaders often tried to avoid paying relief.

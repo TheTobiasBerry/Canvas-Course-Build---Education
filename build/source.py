@@ -69,14 +69,14 @@ def deck(path):
 
 def plans(path):
     """Lesson plans. '= N' starts a meeting. 'a:' lines give a sample answer for each slide in order. 'mixup:' names a
-    likely confusion. Unit 8 also has 'src:' (excerpt || credit) and 'ask:' lines because its deck stays at 40 slides."""
+    likely confusion. Unit 8 also has 'do:' lines with an activity for each slide, plus 'src:' (excerpt || credit) and 'ask:' lines because its deck stays at 40 slides."""
     out = []
     for l in pathlib.Path(path).read_text().splitlines():
         l = l.strip()
-        if l.startswith("="): out.append({"n": int(l[1:]), "a": [], "ask": []})
+        if l.startswith("="): out.append({"n": int(l[1:]), "a": [], "do": [], "ask": []})
         elif l:
             k, v = l.split(":", 1); v = v.strip()
-            if k in ("a", "ask"): out[-1][k].append(v)
+            if k in ("a", "do", "ask"): out[-1][k].append(v)
             else: out[-1][k] = [x.strip() for x in v.split("||")] if k == "src" else v
     return out
 

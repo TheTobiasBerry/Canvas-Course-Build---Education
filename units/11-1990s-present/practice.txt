@@ -28,7 +28,7 @@ Perot’s electoral votes kept Bush from winning. :: Perot received none.
 Electoral votes were divided in proportion to the popular vote. :: Clinton won 43 percent of the vote and about 69 percent of the electoral votes.
 ! Most states give all their electoral votes to the winner. Perot’s support was spread across the country, so he did not finish first in any state.
 @mc 26.C | A car factory replaces some welders with robots. Which effect is the company most likely to report?
-*It makes more cars per hour and needs workers who can program and repair machines.
+*It makes more cars per hour and needs workers who repair robots.
 It makes fewer cars per hour and needs workers with less training. :: Companies buy robots to raise output, and the machines take skill to maintain.
 It makes more cars per hour and hires more people to weld by hand. :: The robots took over the welding.
 It pays more for each car it makes and raises prices to match. :: Higher productivity usually lowers the cost of each car.

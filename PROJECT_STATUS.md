@@ -1,6 +1,13 @@
 # Project status
 
-**Milestone.** All 11 units and the review module are built, illustrated, packaged and checked locally. The next step belongs in a Canvas sandbox.
+**Milestone.** All 11 units and the review module are built, packaged and imported into a working copy of Canvas. The next step is an import into the school's Canvas, mainly to check New Quizzes.
+
+## Revision, December 28, 2026
+An outside review asked for harder questions, more sources, fuller lessons and a real Canvas test.
+
+- **Questions.** All 120 practice and review questions and all 110 secure questions were rewritten. Each wrong choice in a multiple choice or multiselect question names a possible mix-up. Of the unit practice questions, 49 of 88 use an excerpt, cartoon, chart or table. Of the secure questions, 62 of 110 do. Some practice questions stay simple on purpose, because recall helps students learn.
+- **Lessons.** Each meeting in ten units has a new source slide, 53 in all. Unit 8 keeps its approved 40 slides, so its eight source readings are on its lesson plan page. All 61 meetings have a 45-minute plan with activities and sample answers. The minutes are planned and have not been tried with a class.
+- **Canvas.** See Tests run.
 
 | Unit | Deck and PDF | Photographs | Concept map | Five STAAR items with reasoning | Practice quiz | Secure test (private) | Canvas module |
 |---|---|---|---|---|---|---|---|
@@ -12,19 +19,32 @@
 ## Rebuild
 Run from the repository root. Python needs python-pptx, lxml, beautifulsoup4, PyYAML and Pillow. LibreOffice and Playwright are also used.
 
-1. `python3 build/deck.py units/01-*` and so on, for every unit except 08
-2. `python3 build/concept_map.py units/*/`
-3. `python3 build/package.py`
-4. `python3 build/validate.py`
+1. `python3 build/charts.py` draws the charts in `charts.yaml` files
+2. `python3 build/deck.py units/01-*` and so on, for every unit except 08
+3. `python3 build/concept_map.py units/*/`
+4. `python3 build/package.py`
+5. `python3 build/validate.py`
+6. `python3 build/question_audit.py units/*/practice.txt` flags choices that give themselves away
 
-Teachers edit `deck.txt`, `concept-map.txt`, `practice.txt`, `staar.txt` and `review/sessions.txt`. The format is explained at the top of `build/source.py` and `build/quiz.py`. If Verdana is not installed, map it to DejaVu Sans before building so the PDF keeps the same line breaks.
+Teachers edit `deck.txt`, `lesson-plans.txt`, `concept-map.txt`, `practice.txt`, `staar.txt` and `review/sessions.txt`. The format is explained at the top of `build/source.py` and `build/quiz.py`. If Verdana is not installed, map it to DejaVu Sans before building so the PDF keeps the same line breaks.
 
 ## Tests run
-Local only, with `build/validate.py`. XML parses. Every link and file resolves. Images have alt text. Headings are in order. Every TEKS audit placement appears in a deck. Every slide photograph has a file, a source record and reuse terms. No secure item or private text is in the package. Every slide was viewed as an image. All 54 Canvas pages fit a 390-pixel phone screen without sideways scrolling.
+**Canvas import, December 28, 2026.** The package was imported into the open-source version of Canvas on a private test machine. This is not the school's Canvas.
 
-**Not tested.** Canvas import, Student View, and New Quizzes migration.
+- The import finished with no errors or warnings. It created 13 modules in the right order, 65 pages, 70 files and 19 practice quizzes. Only the homepage was published.
+- Every page link, file link, module link and quiz image resolved.
+- All 120 practice questions kept their answers, points and explanations.
+- All 11 secure tests imported with 10 questions and 13 points each, one attempt, and unpublished.
+- A test student opened the homepage, Modules, and three Unit 8 pages on a computer and at iPhone size. No page scrolled sideways. PDFs downloaded.
+- The student took and submitted the Unit 2 practice quiz and the Unit 2 secure test. Canvas scored both. The practice quiz showed explanations. The secure test hid the correct answers.
+- The student could not open the teacher pages.
+- Canvas needs Instructure's QTI Migration Tool to import quizzes. The test machine first lacked it, and no quizzes appeared until it was added. If quizzes are missing after an import, ask the Canvas administrator about this tool.
 
-**Canva.** On December 28, 2026, the ten new decks were imported into the teacher's Canva account as editable presentations. All ten slide counts match the PowerPoint files (265 slides). A visual check of 25 slides, at least two per deck, found the layout, fonts and photographs intact. The other 240 were not viewed in Canva. The existing Unit 8 Canva deck was not changed.
+**Local checks.** `build/validate.py` passes. XML parses. Every link and file resolves. Images have alt text. Headings are in order. Every TEKS audit placement appears in a deck. No secure item or private text is in the package. All new source slides and charts were viewed as images.
+
+**Not tested.** The school's own Canvas, the Canvas phone app, a screen reader, and New Quizzes. New Quizzes is not part of open-source Canvas. These tests used Classic Quizzes.
+
+**Canva.** On December 28, 2026, the ten new decks were imported into the teacher's Canva account as editable presentations. All ten slide counts match the PowerPoint files (265 slides). A visual check of 25 slides, at least two per deck, found the layout, fonts and photographs intact. The other 240 were not viewed in Canva. The existing Unit 8 Canva deck was not changed. The Canva copies are older than the current files. They do not have the 53 source slides.
 
 **Item bank test.** `build/item_bank.py` writes two files to `dist/item-bank-test/`. Both hold the same five Unit 9 practice questions. Test A (QTI 2.1) carries a TEKS tag on each question and has no explanations. Test B (QTI 1.2) keeps explanations and shows TEKS codes in titles only. Instructure's public QTI reader (`qti` gem 2.33.0) read both files, the 120 course questions and the 110 secure questions without errors. That is not a Canvas import. It is unknown whether Canvas turns the TEKS data into item bank tags. Next step for this work: import both files, check the Tags and Metadata field, then build the full banks in the format that works.
 
@@ -38,7 +58,7 @@ A check of the slide PDFs against the names in the official TEKS found these mis
 - 14.B National Park System (example), 26.A computers (example), 31.A caucuses (example)
 - 3.B entrepreneurship (example)
 
-Adding these means editing the decks and importing the changed decks into Canva again.
+The teacher decided not to add these.
 
 ## Notes for the teacher
 - Four short constructed response items have no public rationale. Their pages say that the sample answer is ours.
@@ -50,4 +70,4 @@ Adding these means editing the decks and importing the changed decks into Canva 
 Source and QTI files live in `private/`, which Git ignores. They are delivered to the teacher directly and cannot be recovered from this repository.
 
 ## Next action
-Import `dist/America_in_Motion_Canvas_Course.imscc` into an empty Canvas sandbox course. Record what changes, starting with the practice quizzes in New Quizzes. Update this file with the results.
+Import `dist/America_in_Motion_Canvas_Course.imscc` into an empty sandbox course in the school’s Canvas. Migrate one practice quiz to New Quizzes and compare it with the original. Record the results here.

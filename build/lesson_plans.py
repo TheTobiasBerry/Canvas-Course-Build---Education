@@ -13,9 +13,9 @@ PLAN = {  # kind: (minutes, what students do)
     "choice": (5, "Choose an answer on paper. Defend it to a partner. Vote again before the answer is shown."),
     "close": (5, "Write an answer in two sentences. Trade with a partner, who checks for one accurate fact."),
 }
-U8 = (7, "Read the slide and explain it to a partner in one sentence. Work through the slide’s question together.")
+U8 = 7  # minutes for each of the five slides, plus ten for the source reading
 TH = 'scope="col" style="text-align:left;padding:8px;background-color:#0D1B2A;color:#ffffff;"'
-TD = 'style="padding:8px;border-bottom:1px solid #b8c4d0;vertical-align:top;"'
+TD = 'style="text-align:left;padding:8px;border-bottom:1px solid #b8c4d0;vertical-align:top;"'
 
 
 def unit(d, lessons):
@@ -30,7 +30,7 @@ def unit(d, lessons):
     else:  # Unit 8 keeps its approved 40 slides
         t = re.findall(r"^## (\d+)\. (.+)$", (d / "slides.md").read_text(), re.M)
         assert len(t) == 40
-        meets = [(l, "", [(int(a), b, *U8) for a, b in t[i * 5:i * 5 + 5]]) for i, l in enumerate(lessons)]
+        meets = [(l, "", [(int(a), b, U8, w) for (a, b), w in zip(t[i * 5:i * 5 + 5], ps[i]["do"])]) for i, l in enumerate(lessons)]
     assert len(meets) == len(ps)
     for i, ((name, teks, rows), p) in enumerate(zip(meets, ps), 1):
         assert len(rows) == len(p["a"]), f"{d.name} meeting {i}"

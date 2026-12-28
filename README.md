@@ -12,7 +12,7 @@ Texas U.S. History since 1877 · 2026–27 · Canvas course build
 4. Set the home page to Pages Front Page if Canvas has not done so.
 5. Follow the [teacher guide](course/teacher-guide.html) to check the course and publish one unit at a time.
 
-The package holds 11 unit modules, a review module with eight sessions and practice quizzes. It passed the local checks in `build/validate.py`. It has not yet been imported into a live Canvas site, so try a sandbox first.
+The package holds 11 unit modules, a review module with eight sessions and practice quizzes. It passed the local checks in `build/validate.py` and a full import into the open-source version of Canvas. It has not been imported into a school's Canvas or tested in New Quizzes, so try a sandbox first. Teacher pages include a 45-minute plan for every meeting.
 
 ## Unit materials
 

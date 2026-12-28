@@ -101,7 +101,7 @@ def staar_items(n):
 def staar_page(n, title):
     rows, notes = staar_items(n)
     th = f'style="text-align:left;padding:10px;background-color:{NAVY};color:#ffffff;" scope="col"'
-    td = 'style="padding:10px;border-bottom:1px solid #b8c4d0;"'
+    td = 'style="text-align:left;padding:10px;border-bottom:1px solid #b8c4d0;"'
     b = [f'<p>These five released STAAR questions had the lowest full-credit rates in this unit from 2023 to 2026. A low rate means the question was hard for students across Texas.</p>'
          f'<div style="overflow-x:auto;"><table style="border-collapse:collapse;width:100%;"><caption style="text-align:left;font-weight:bold;padding:8px 0;">Statewide results, spring STAAR</caption><thead><tr>'
          + "".join(f"<th {th}>{h}</th>" for h in ("Question", "Topic", "TEKS", "Format", "Full credit", "Partial credit", "No credit")) + "</tr></thead><tbody>"]

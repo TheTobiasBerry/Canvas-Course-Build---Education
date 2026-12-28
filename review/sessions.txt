@@ -171,13 +171,13 @@ pair: Medicaid | Health coverage for many people with low incomes.
 pair: Executive Order 9981 | Integration of the armed forces.
 @mc 17.D | Which conclusion does the chart best support?
 img: poverty-1959-1973.png | Bar chart. The share of Americans in poverty was 22.4 percent in 1959, 19.0 percent in 1964, 12.1 percent in 1969 and 11.1 percent in 1973. | Share of Americans living below the poverty line
-*The largest drop came in the years when Great Society programs began.
+*Poverty fell fastest as Great Society programs began.
 The Great Society ended poverty by the early 1970s. :: More than one person in ten was still poor in 1973.
 Poverty began to fall when Johnson became president. :: The rate had already dropped between 1959 and 1964.
 Poverty fell because Medicare paid wages to older workers. :: Medicare pays medical bills. The chart does not show the effect of one program.
 ! The rate fell 6.9 points between 1964 and 1969. A strong economy also helped.
 @mc 9.H | George Wallace stood in a doorway at the University of Alabama in 1963. How was his action similar to the action of Orval Faubus in Little Rock in 1957?
-*Both used the office of governor to resist federal orders to integrate schools.
+*Both used state office to resist federal orders to integrate.
 Both used the state legislature to repeal the 14th Amendment. :: A state cannot repeal a constitutional amendment.
 Both asked the president to send troops to protect Black students. :: Presidents Eisenhower and Kennedy acted against the governors’ wishes.
 Both closed their states’ public universities to all students. :: Both schools stayed open that fall. The governors tried to keep Black students out.
@@ -213,7 +213,7 @@ Event 2, because officials traded land for hostages :: Event 2 is the Iran hosta
 Event 2 and Event 3 together, because they took place in the same year :: The hostage crisis ended in 1981. The secret weapons sales came in 1985–86.
 ! Find the action first. Then ask who did it and when.
 @mc 17.E | Which statement best explains why the same trade agreement could help one American and hurt another?
-*NAFTA opened markets for exporters while increasing competition for some factory workers.
+*NAFTA helped exporters while adding competition for factories.
 NAFTA raised tariffs on farm goods while lowering tariffs on cars. :: The agreement lowered most tariffs on both kinds of goods.
 NAFTA helped workers in Mexico only by closing farms in Canada. :: Farms in all three nations continued to operate and trade.
 NAFTA protected older industries while limiting new technology companies. :: The agreement did not limit technology companies.

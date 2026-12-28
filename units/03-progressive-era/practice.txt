@@ -7,7 +7,7 @@ It convinced the Supreme Court to break up the meat companies. :: That describes
 ! Congress passed the Meat Inspection Act and the Pure Food and Drug Act in 1906, the year the book came out.
 @mc 15.B | Which situation would the Pure Food and Drug Act address?
 src: “It shall be unlawful for any person to manufacture within any Territory or the District of Columbia any article of food or drug which is adulterated or misbranded.” || Pure Food and Drug Act, 1906
-*A company sells medicine with a label that hides a dangerous drug inside.
+*A company hides a dangerous drug in medicine it sells.
 A company buys its rivals and raises the price of medicine. :: The Sherman and Clayton Antitrust Acts dealt with competition.
 A company hires children to pack medicine at night. :: Child labor laws addressed this problem.
 A company pays railroads for a secret discount on shipping. :: The Interstate Commerce Act and later railroad laws covered rates.
@@ -20,7 +20,7 @@ The state sold more forests, but factories moved to the desert. :: The law paid 
 ! The government changed the environment to help people settle in dry places. Dams helped farms and harmed some rivers and fish.
 @mc 5.A | Which idea does this cartoon express?
 img: the-awakening.jpg | Cartoon from 1915. A woman in a gold robe marked “Votes for Women” carries a torch and strides east across a map of the United States. Western states are white. Women in the darker eastern states reach toward her. | “The Awakening,” by Henry Mayer, Puck, February 1915. Library of Congress
-*Women in the East hoped to gain the voting rights that many western states already had.
+*Women in the East hoped to gain rights that western women had.
 Women in the West hoped to move east to find factory jobs. :: The robe says “Votes for Women.” The woman is carrying an idea across the map.
 Congress had already given women in each state the right to vote. :: The cartoon is from 1915. The 19th Amendment came in 1920.
 Eastern states had given women the vote before western states did. :: The bright states are in the West, where women gained the vote first.

@@ -1,8 +1,8 @@
 @mc 10.C | Which event best explains the change shown between 1973 and 1974?
 img: inflation.png | Line chart of yearly inflation. It rose from 3.2 percent in 1972 to 11.0 percent in 1974, fell to 5.8 percent in 1976, rose to 13.5 percent in 1980 and dropped to 3.2 percent in 1983. | Yearly increase in U.S. consumer prices
 *Arab oil producers cut off sales to the United States.
-Militants in Iran seized the U.S. Embassy. :: The embassy was seized in November 1979, near the second rise in the chart.
-Egypt and Israel signed a peace treaty. :: The treaty came in 1979 and did not raise fuel prices in 1974.
+Militants in Iran held Americans in the U.S. Embassy. :: The embassy was seized in November 1979, near the second rise in the chart.
+Egypt and Israel signed a peace treaty at the White House. :: The treaty came in 1979 and did not raise fuel prices in 1974.
 Iraqi troops invaded Kuwait. :: That invasion took place in 1990 and led to the Gulf War.
 ! The embargo began in October 1973. Higher oil prices raised the cost of travel, heating and factory goods.
 @mc 10.D | How did the main work of the Moral Majority differ from the work of the Heritage Foundation?
@@ -20,7 +20,7 @@ Did workers in Texas earn more than workers in Ohio? :: The chart has no informa
 ! Texas gained almost six million people while Ohio stayed nearly the same. You would need other sources to explain why.
 @mc 18.C | How did this Supreme Court decision affect President Nixon?
 src: “The generalized assertion of privilege must yield to the demonstrated, specific need for evidence in a pending criminal trial.” || Opinion of the Court, United States v. Nixon, July 1974
-*He had to give prosecutors recordings of his White House conversations.
+*He had to give recordings to federal prosecutors.
 He was found guilty of ordering the Watergate burglary. :: The case was about evidence. Nixon was never tried.
 He was removed from office by the Supreme Court. :: The Constitution gives removal power to the Senate. Nixon resigned.
 He was allowed to keep White House records secret. :: The Court accepted that some privacy is needed, but it ruled against him in this case.

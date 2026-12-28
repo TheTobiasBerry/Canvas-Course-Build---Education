@@ -6,7 +6,7 @@ It sold large areas to cattle ranchers at the highest price. :: The law offered 
 ! The government traded land for settlement. By 1890, the census reported that a clear frontier line no longer existed.
 @mc 3.A | The Dawes Act made some Native Americans citizens. What did they have to do to qualify?
 src: “. . . has voluntarily taken up . . . his residence separate and apart from any tribe of Indians therein, and has adopted the habits of civilized life, is hereby declared to be a citizen of the United States.” || Dawes Act, 1887
-*Live apart from the tribe and follow the ways of white settlers
+*Live apart from the tribe and adopt settlers’ ways
 Move to a reservation and keep land shared by the tribe :: The law tried to break up shared land.
 Serve in the army and help protect western forts :: The excerpt does not mention military service.
 Pass a reading test in English at a boarding school :: Schools were part of assimilation, but this section does not require a test.
