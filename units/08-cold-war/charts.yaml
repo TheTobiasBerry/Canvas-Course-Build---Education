@@ -1,0 +1,8 @@
+- file: homeownership.png
+  title: "U.S. homes occupied by their owners"
+  kind: bar
+  x: [1940, 1950, 1960]
+  series: {Owner-occupied: [43.6, 55.0, 61.9]}
+  y: Percent of occupied homes
+  pct: true
+  source: U.S. Census Bureau, Census of Housing

@@ -8,6 +8,7 @@ deck.txt
   * close | Slide title        two paragraphs on a navy slide
   * compare | Slide title      two "## Heading" blocks
   * choice | Slide title       a stem and "- option" lines
+  * source | Slide title       src: excerpt || credit  (or an img: line), then two or three "- question" lines
   > prompt                     the bold question or takeaway on every slide
 """
 import pathlib
@@ -32,6 +33,8 @@ def deck(path):
         elif l.startswith("img:"):
             f = [x.strip() for x in l[4:].split("|")] + ["", ""]
             s["img"] = dict(zip(("file", "alt", "caption", "url", "license"), f))
+        elif l.startswith("src:"):
+            s["src"] = [x.strip() for x in l[4:].split("||")]
         elif l.startswith("> "):
             s["prompt"] = l[2:]
         elif l.startswith("## "):
@@ -57,9 +60,25 @@ def deck(path):
             elif s["kind"] == "choice":
                 assert len(s["options"]) in (2, 3, 4), "options: " + where
                 s["stem"] = " ".join(p)
+            elif s["kind"] == "source":
+                assert len(s["options"]) in (2, 3) and bool(s.get("img")) != bool(s.get("src")), "source: " + where
             elif s["kind"] == "compare":
                 assert len(s["cols"]) == 2, "columns: " + where
     return d
+
+
+def plans(path):
+    """Lesson plans. '= N' starts a meeting. 'a:' lines give a sample answer for each slide in order. 'mixup:' names a
+    likely confusion. Unit 8 also has 'src:' (excerpt || credit) and 'ask:' lines because its deck stays at 40 slides."""
+    out = []
+    for l in pathlib.Path(path).read_text().splitlines():
+        l = l.strip()
+        if l.startswith("="): out.append({"n": int(l[1:]), "a": [], "ask": []})
+        elif l:
+            k, v = l.split(":", 1); v = v.strip()
+            if k in ("a", "ask"): out[-1][k].append(v)
+            else: out[-1][k] = [x.strip() for x in v.split("||")] if k == "src" else v
+    return out
 
 
 def cmap(path):

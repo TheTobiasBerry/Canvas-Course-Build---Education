@@ -21,6 +21,12 @@ Stores let shoppers pay in monthly installments. Advertising urged people to buy
 Farmers had borrowed to grow more food during the war. When Europe’s farms recovered, crop prices fell and many farmers lost their land. Most Black workers still earned low wages.
 Scandal also hurt trust. Interior Secretary Albert Fall took bribes to lease government oil reserves at Teapot Dome, Wyoming. He became the first cabinet member sent to prison.
 > A headline says “Everyone is rich.” Which two groups prove it wrong?
+* source | Read the source. Ford chooses one model
+src: “Any customer can have a car painted any colour that he wants so long as it is black.” || Henry Ford, My Life and Work, 1922
+- Is this really a choice?
+- How would one model and one color save time?
+- What did buyers gain? What did they give up?
+> Later, General Motors sold cars in many colors. What does that tell you about consumers by the late 1920s?
 * choice | What was the purpose of Mellon’s tax policy?
 Andrew Mellon believed high tax rates discouraged investment. Which result did he expect from tax cuts?
 - Government would spend more on social programs.
@@ -48,6 +54,12 @@ The Ku Klux Klan grew to millions of members. It attacked Black Americans, Catho
 The Indian Citizenship Act of 1924 made all Native Americans born in the United States citizens. Many had already served in World War I.
 Several states still kept Native Americans from voting. Arizona and New Mexico did so until 1948. Being a citizen and being able to vote were not always the same thing.
 > Compare this with the 15th Amendment. What pattern do you see?
+* source | Read the source. Coolidge on immigration
+src: “New arrivals should be limited to our capacity to absorb them into the ranks of good citizenship. America must be kept American.” || President Calvin Coolidge, message to Congress, December 1923
+- What limit does Coolidge want?
+- How might he define “American”?
+- Who could be left out of that definition?
+> Congress passed the National Origins Act five months later. How did its formula answer his question of who belongs?
 * choice | What was the goal of the 1924 quotas?
 The law based each country’s limit on the U.S. population in 1890, before most southern and eastern Europeans arrived. Why did lawmakers choose that year?
 - To increase immigration from Asia
@@ -75,6 +87,12 @@ Musicians carried jazz north during the Great Migration. Radio and records sprea
 Women could vote in national elections after 1920. More of them worked in offices and shops. Flappers cut their hair, wore shorter dresses and challenged rules about how women should act.
 Change had limits. Employers paid women less and often fired them when they married. In 1923, Alice Paul’s party proposed an Equal Rights Amendment. Congress did not pass it for decades.
 > Winning the vote was one goal. What does the 1923 proposal tell you about what remained?
+* source | Read the source. Hughes hears the blues
+src: “Droning a drowsy syncopated tune, / Rocking back and forth to a mellow croon, / I heard a Negro play.” || Langston Hughes, “The Weary Blues,” 1925
+- Read it aloud. Where do you hear rhythm?
+- Why put music inside a poem?
+- Hughes uses the respectful term of his time. What does the poem honor?
+> How does this poem show Black culture as something to value?
 * choice | What did the Harlem Renaissance accomplish?
 Langston Hughes wrote, “I, too, sing America.” Which effect of the Harlem Renaissance does this line show?
 - It ended segregation in northern cities.
@@ -102,6 +120,12 @@ William Jennings Bryan helped the prosecution. Supporters believed the lesson at
 In 1927, Charles Lindbergh flew alone from New York to Paris without stopping. Radio and newspapers made him a hero of modern technology and individual courage.
 Supporters of eugenics claimed that some groups were born superior. They misused science and Social Darwinism to defend immigration quotas and forced sterilization laws. Scientists have since rejected their claims.
 > Both stories involve faith in science. How is testing an airplane different from ranking human beings?
+* source | Read the source. The Court backs eugenics
+src: “It is better for all the world, if . . . society can prevent those who are manifestly unfit from continuing their kind.” || Majority opinion, Buck v. Bell, 1927
+- Who decides who is “unfit”?
+- Which rights are at risk?
+- Why did it matter that a court said this?
+> Science can be used to cover prejudice. What questions would you ask before you trusted this claim?
 * close | Was the decade modern or traditional?
 Cars, radio and jazz pulled the nation toward new ways of living. Prohibition, quotas and the Klan showed how strongly some people resisted change. Both forces shaped the same years.
 Sort these examples as modern or traditional. Flappers, the Scopes law, installment credit, the National Origins Act, jazz radio.

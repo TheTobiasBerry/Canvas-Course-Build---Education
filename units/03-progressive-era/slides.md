@@ -36,7 +36,19 @@ In 1892, a mob destroyed her Memphis newspaper office. She continued her work fr
 
 **Why was it powerful to use reports from newspapers that disagreed with her?**
 
-## 5. Which action fits a muckraker?
+## 5. Read the source. Riis writes about children
+
+“For, be it remembered, these children with the training they receive—or do not receive—with the instincts they inherit and absorb in their growing up, are to be our future rulers.”
+
+Jacob Riis, How the Other Half Lives, 1890
+
+- 1. Who are the children?
+- 2. What does Riis mean by “future rulers”?
+- 3. Is he appealing to kindness, to self-interest or to both?
+
+**Why might this argument persuade a reader who did not care about the poor?**
+
+## 6. Which action fits a muckraker?
 
 A reformer wants people to know that a company sells spoiled milk. Which action would a muckraker most likely take?
 
@@ -47,7 +59,7 @@ A reformer wants people to know that a company sells spoiled milk. Which action 
 
 **Choose one. What evidence should the article include so readers can trust it?**
 
-## 6. What was in the food?
+## 7. What was in the food?
 
 Muckraker review. A describes an investigation. In 1906, Upton Sinclair’s novel The Jungle described filthy meatpacking plants. Readers were horrified.
 
@@ -55,7 +67,7 @@ Muckraker review. A describes an investigation. In 1906, Upton Sinclair’s nove
 
 Image: Workers bend over carcasses on the crowded floor of a packing house. Credit: Swift packing house, Chicago, 1906. H. C. White Co., Library of Congress.
 
-## 7. From The Jungle to federal law
+## 8. From The Jungle to federal law
 
 Sinclair hoped readers would care about workers. Most worried about their dinner instead. President Theodore Roosevelt sent investigators, who confirmed many of the problems.
 
@@ -63,7 +75,7 @@ In 1906, Congress passed the Meat Inspection Act and the Pure Food and Drug Act.
 
 **“I aimed at the public’s heart,” Sinclair said, “and by accident I hit it in the stomach.” What did he mean?**
 
-## 8. Two kinds of protection
+## 9. Two kinds of protection
 
 **Consumer protection**
 
@@ -75,7 +87,7 @@ The government stops companies from destroying competition. Roosevelt used the S
 
 **A drug company lies on its label. One oil company buys all of its rivals. Match each problem to a type of law.**
 
-## 9. What did regulation cost?
+## 10. What did regulation cost?
 
 Factories paid for cleaner equipment, and taxpayers paid for inspectors. Some owners said the rules interfered with free enterprise. Large companies could pay these costs more easily than small ones.
 
@@ -83,7 +95,17 @@ Supporters replied that unsafe food also had a cost. Families paid with sickness
 
 **Who paid before the law? Who paid after it?**
 
-## 10. Which goal did these laws share?
+## 11. Read the cartoon. What is the octopus reaching for?
+
+Image: A huge octopus made from a Standard Oil tank wraps its arms around workers, businesses, a state house and the U.S. Capitol. One arm reaches toward the White House. Credit: “Next!” by Udo Keppler, Puck, 1904. Library of Congress.
+
+- 1. What has the octopus already grabbed?
+- 2. What is it reaching for?
+- 3. What does the title warn?
+
+**Would a food safety law or an antitrust law answer this cartoon? Explain.**
+
+## 12. Which goal did these laws share?
 
 The Pure Food and Drug Act and the Meat Inspection Act were both passed in 1906. What was their main purpose?
 
@@ -94,7 +116,7 @@ The Pure Food and Drug Act and the Meat Inspection Act were both passed in 1906.
 
 **Choose one. Which wrong answer describes antitrust work instead?**
 
-## 11. Who should protect the land?
+## 13. Who should protect the land?
 
 Food safety review. A protects the public. Roosevelt also wanted to protect land and water. He protected about 230 million acres of public land.
 
@@ -102,7 +124,7 @@ Food safety review. A protects the public. Roosevelt also wanted to protect land
 
 Image: Theodore Roosevelt and John Muir stand on a rock high above Yosemite Valley. Credit: Theodore Roosevelt and John Muir at Yosemite, 1903. Library of Congress.
 
-## 12. Preserve it or manage it?
+## 14. Preserve it or manage it?
 
 **Preservation**
 
@@ -114,7 +136,7 @@ Gifford Pinchot led the U.S. Forest Service. He believed experts should manage f
 
 **A city wants to dam a valley for drinking water. What would each man say?**
 
-## 13. Water changed the dry West
+## 15. Water changed the dry West
 
 Much of the West gets too little rain for most crops. The Newlands Reclamation Act (1902) used money from public land sales to build dams and canals. Water from rivers turned dry land into farms.
 
@@ -122,7 +144,7 @@ Cities and farms grew in places such as Arizona and California. Dams also floode
 
 **What problem did irrigation solve? What new problem did it create?**
 
-## 14. Solve the problem like an engineer
+## 16. Solve the problem like an engineer
 
 A town of 100 farms has one river. Upstream farms take so much water that farms downstream go dry. Your options are a dam, limits on water use or a new crop that needs less water.
 
@@ -130,7 +152,19 @@ Use five steps. Name the problem. Gather information. Compare options. Choose on
 
 **Partner task, 3 minutes. Pick an option. Name who gains, who loses and how you would test it.**
 
-## 15. Why did federal irrigation projects matter?
+## 17. Read the source. Roosevelt on natural resources
+
+“I recognize the right and duty of this generation to develop and use the natural resources of our land; but I do not recognize the right to waste them, or to rob, by wasteful use, the generations that come after us.”
+
+Theodore Roosevelt, “New Nationalism” speech, August 1910
+
+- 1. What does Roosevelt allow?
+- 2. What does he forbid?
+- 3. Whom does he compare to a robber?
+
+**Does this statement sound more like Muir or Pinchot? Quote two words as evidence.**
+
+## 18. Why did federal irrigation projects matter?
 
 Before 1902, few private companies would pay for large dams in dry regions. Which effect did federal projects have?
 
@@ -141,7 +175,7 @@ Before 1902, few private companies would pay for large dams in dry regions. Whic
 
 **Choose one. Why might a private company refuse to build the dam?**
 
-## 16. How could voters gain more power?
+## 19. How could voters gain more power?
 
 Irrigation review. D is the direct effect. Reformers also believed that party bosses and big business controlled lawmakers.
 
@@ -149,7 +183,7 @@ Irrigation review. D is the direct effect. Reformers also believed that party bo
 
 Image: A huge crowd fills a city street and surrounds several cars. Credit: A Chicago crowd listens to Theodore Roosevelt, 1912. Library of Congress.
 
-## 17. Three tools for voters
+## 20. Three tools for voters
 
 An initiative lets citizens propose a law by collecting signatures. A referendum lets voters approve or reject a law. A recall lets voters remove an official before the term ends.
 
@@ -157,7 +191,7 @@ Many western states adopted these tools in the early 1900s. The Constitution doe
 
 **Citizens collect signatures to put a park plan on the ballot. Voters remove a corrupt mayor. Name each tool.**
 
-## 18. Two amendments in 1913
+## 21. Two amendments in 1913
 
 **16th Amendment**
 
@@ -169,7 +203,7 @@ It let voters elect U.S. senators directly. Before 1913, state legislatures chos
 
 **Which amendment changed how government raised money? Which changed who chose lawmakers?**
 
-## 19. The Progressive Party changed the debate
+## 22. The Progressive Party changed the debate
 
 In 1912, Roosevelt left the Republicans and ran as the Progressive, or Bull Moose, candidate. He called for women’s suffrage, limits on child labor and insurance for workers. Republican votes split, and Democrat Woodrow Wilson won.
 
@@ -177,7 +211,19 @@ Wilson and Congress soon passed a lower tariff, a new income tax and the Federal
 
 **Recall the Populists. How did both third parties influence laws without winning the presidency?**
 
-## 20. Why did Progressives support an income tax?
+## 23. Read the source. Who should pay more?
+
+“The really big fortune . . . by the mere fact of its size acquires qualities which differentiate it in kind as well as in degree from what is possessed by men of relatively small means. Therefore, I believe in a graduated income tax on big fortunes.”
+
+Theodore Roosevelt, “New Nationalism” speech, August 1910
+
+- 1. “Graduated” means rising by steps. What rises?
+- 2. What reason does Roosevelt give?
+- 3. Which amendment made the tax possible?
+
+**Write one sentence that a wealthy critic might say in reply.**
+
+## 24. Why did Progressives support an income tax?
 
 Before 1913, the federal government depended heavily on tariffs, which raised prices for everyone. Which reason best explains support for a graduated income tax?
 
@@ -188,7 +234,7 @@ Before 1913, the federal government depended heavily on tariffs, which raised pr
 
 **Choose one. How would the owner of a large company answer this argument?**
 
-## 21. How did women win the vote?
+## 25. How did women win the vote?
 
 Tax review. B describes a progressive tax. Women had demanded the vote since 1848. This parade took place one day before Wilson’s inauguration.
 
@@ -196,7 +242,7 @@ Tax review. B describes a progressive tax. Women had demanded the vote since 184
 
 Image: Women in uniform play instruments as they march down a street in a suffrage parade. Credit: Suffrage parade band, Washington, 1913. Bain News Service, Library of Congress.
 
-## 22. A long campaign used many tactics
+## 26. A long campaign used many tactics
 
 Susan B. Anthony was arrested for voting in 1872. She used her trial to argue that citizenship should include the vote. Carrie Chapman Catt later led a careful state-by-state lobbying plan.
 
@@ -204,7 +250,7 @@ Alice Paul led pickets at the White House. Some protesters were jailed and went 
 
 **Lobbying means trying to persuade lawmakers. Which woman relied on it? Which one relied more on protest?**
 
-## 23. Two amendments from reform
+## 27. Two amendments from reform
 
 **18th Amendment, 1919**
 
@@ -216,7 +262,7 @@ It barred governments from denying the vote because of sex. Millions of women co
 
 **Many temperance leaders were women. How could the right to vote help them reach other goals?**
 
-## 24. Who was still left out?
+## 28. Who was still left out?
 
 Southern states used poll taxes, literacy tests and violence to keep most Black women and men from voting. Most Native Americans were not recognized as citizens until 1924, and some states blocked their vote after that.
 
@@ -224,7 +270,19 @@ Some suffrage leaders asked Black women to march at the back of the 1913 parade.
 
 **An amendment changed the law. What else had to change before every woman could vote?**
 
-## 25. How far did Progressive reform go?
+## 29. Read the source. Washington offers a bargain
+
+“In all things that are purely social, we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress.”
+
+Booker T. Washington, Atlanta, Georgia, September 1895
+
+- 1. What does Washington seem willing to accept?
+- 2. What does he hope to gain?
+- 3. Why did W. E. B. Du Bois disagree?
+
+**Reformers in this era won new laws. Which problem in this speech did those laws leave alone?**
+
+## 30. How far did Progressive reform go?
 
 Reformers made food safer, protected land, limited some trusts and gave voters more power. They showed how investigation, organizing and amendments could change the country.
 

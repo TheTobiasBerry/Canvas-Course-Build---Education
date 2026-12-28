@@ -1,43 +1,51 @@
-@mc 4.A | Why did Alfred Thayer Mahan want the United States to control islands with good harbors?
-*Ships could refuel and make repairs far from home while protecting trade.
-Settlers could claim free farmland on the islands.
-The islands would let the nation avoid foreign trade.
-The islands could replace the Panama Canal.
-! Mahan connected trade, a strong navy and overseas bases. Steamships needed coal along the way.
-@mc 4.A | How did the Panama Canal affect trade between the East Coast and Asia?
-*It shortened the route, which lowered time and shipping costs.
-It forced ships to sail around South America.
-It gave Colombia control of American trade.
-It ended the need for a navy in the Pacific.
-! Before the canal, ships had to travel around South America. A shorter trip uses less fuel and fewer days of labor.
-@mc 4.C | Which event took place in 1917 and pushed the United States toward war?
+@mc 4.A | Which reason for expansion does Senator Beveridge stress in this excerpt?
+src: “To-day, we are raising more than we can consume, making more than we can use. Therefore we must find new markets for our produce.” || Albert J. Beveridge, “The March of the Flag,” September 1898
+*Farms and factories needed more customers overseas.
+Ships needed ports where they could take on coal. :: Mahan and others made this military argument. This excerpt is about sales.
+Christian groups wanted to teach people in other lands. :: Missionaries were one cause, but this passage discusses goods.
+Settlers wanted farmland because the frontier had closed. :: He says the nation already grows more than it can use.
+! Beveridge gives an economic reason. Expansion also had military, religious and racial motives.
+@mc 4.A | How did the Panama Canal change U.S. influence in the world?
+*Navy and merchant ships could move between two oceans much faster.
+The canal gave Latin American nations control over U.S. trade. :: The United States controlled the canal zone for most of the 20th century.
+The canal ended the need for naval bases in the Pacific. :: Faster travel made bases in Hawaii and the Philippines more useful.
+The canal kept European ships out of the Western Hemisphere. :: Ships of other nations could use the canal.
+! Ships no longer had to sail around South America. That lowered shipping costs and strengthened the navy.
+@mc 4.C | President Wilson asked Congress to declare war in April 1917. Which event led him to make this complaint?
+src: “It was its purpose to put aside all restraints of law or of humanity and use its submarines to sink every vessel that sought to approach either the ports of Great Britain and Ireland or the western coast of Europe.” || President Woodrow Wilson, address to Congress, April 2, 1917
 *Germany returned to unrestricted submarine warfare.
-A German submarine sank the Lusitania.
-Archduke Franz Ferdinand was killed.
-The Treaty of Versailles was signed.
-! The Lusitania sank in 1915. It angered Americans, but the declaration of war came two years later after new attacks and the Zimmermann Telegram.
-@mc 4.F | Why did many senators oppose joining the League of Nations?
-*They feared losing control over when the nation would go to war.
-They wanted the United States to govern Germany.
-They believed the League favored American businesses.
-They thought the League would end all taxes.
-! Opponents said that only Congress should decide when Americans fight.
-@ms 15.D | Which two effects did World War I have on the American workforce? Choose two.
-*Black southerners moved north to take factory jobs.
-*Women filled jobs that men had left.
-Immigration from Europe rose sharply.
-Demand for factory workers fell.
-! The draft removed workers while the war cut immigration. Employers needed new workers, which opened jobs to women and Black migrants.
+Britain set up a naval blockade of Germany. :: Britain did this earlier in the war. Wilson’s complaint is about submarines near British ports.
+Germany promised to warn ships before it attacked. :: Germany gave that promise in 1916. In 1917 it broke the promise.
+A German submarine sank the Lusitania. :: This happened in May 1915, almost two years before the speech.
+! Germany gambled that it could defeat Britain before American troops arrived. The new attacks began on February 1, 1917.
+@mc 4.F | What does this cartoon suggest about the League of Nations?
+img: they-wont-dovetail.jpg | Cartoon from 1919. Woodrow Wilson and Uncle Sam try to join two boards. One is labeled “Proposed Constitution of the League of Nations” and the other “Constitution of the United States.” The edges do not fit. | “They Won’t Dovetail,” by Bronstrup, San Francisco Chronicle, 1919. Library of Congress
+*Joining the League could conflict with powers in the U.S. Constitution.
+The League would help other nations write constitutions like ours. :: The two boards do not fit together. The artist shows conflict, not a model.
+Wilson and Uncle Sam agreed that the two plans fit well. :: Uncle Sam looks at a gap between the boards.
+The Constitution would need the League’s approval to stay in effect. :: Critics feared a loss of control over war, but no one proposed this.
+! “Dovetail” means to fit together. Many senators worried that the League could pull the nation into war without a vote of Congress.
+@ms 13.A | Which two events help explain the change shown in the table? Choose two.
+cap: Black population of three northern cities
+row: City | 1910 | 1920
+row: Chicago | 44,103 | 109,458
+row: New York | 91,709 | 152,467
+row: Detroit | 5,741 | about 40,800
+*The war reduced immigration from Europe, so factories needed workers.
+*Many Black southerners left to escape segregation and violence.
+Northern states had ended discrimination in housing. :: Black families in northern cities still faced unfair treatment in housing and jobs.
+Congress paid southern families to move to northern cities. :: Families made the choice themselves. Newspapers and relatives often encouraged them.
+! Jobs pulled people north, and Jim Crow laws pushed them out of the South. This movement is the Great Migration.
 @drop 4.E | Machine guns made open attacks deadly, so armies dug [1]. The [2] was later developed to cross them and shield soldiers.
-1: *trenches / canals / tunnels under cities
-2: *tank / submarine / telegraph
-! Trenches led to a stalemate. Tanks could crush barbed wire and cross trenches.
+1: *trenches / canals / coal mines
+2: *tank / submarine / airplane
+! Each new weapon led armies to look for a new defense or a new way to attack.
 @match 4.B | Match each policy to its method.
 Big Stick => Using the threat of military force
 Dollar Diplomacy => Encouraging American investment abroad
 Open Door => Asking for equal access to trade in China
 ~ Refusing all contact with other nations
-! All three policies tried to expand American influence. The method was different in each case.
+! Each policy increased American influence. Avoiding foreign commitments is isolationism.
 @scr 12.A | Explain one geographic or environmental challenge that builders faced in Panama and how it affected construction.
 model: Mosquitoes in the wet climate spread yellow fever and malaria. Thousands of workers became sick or died, which slowed the work until crews drained standing water.
-! A complete answer names a challenge and explains its effect. Landslides in the mountains would also work.
+! Landslides in the mountains would also work. Name a challenge and explain an effect.

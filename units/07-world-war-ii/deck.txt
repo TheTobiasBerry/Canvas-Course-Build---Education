@@ -21,6 +21,12 @@ Military leaders controlled Japan’s government. They wanted oil, rubber and la
 In the 1930s, Congress passed Neutrality Acts to stay out of another war. After France fell in 1940, Britain fought almost alone. Roosevelt called the United States the “arsenal of democracy.”
 The Lend-Lease Act (1941) let him send weapons and supplies to Britain, China and later the Soviet Union. He also cut off oil to Japan. Critics said these steps would lead to war.
 > Was the United States still neutral in the summer of 1941? Defend your answer with one action.
+* source | Read the source. The arsenal of democracy
+src: “We must be the great arsenal of democracy. For us this is an emergency as serious as war itself.” || President Franklin D. Roosevelt, Fireside Chat, December 29, 1940
+- What is an arsenal?
+- Is Roosevelt asking for troops or for weapons?
+- Which nation would receive the most help?
+> Is this statement neutral? Point to a word that supports your answer.
 * choice | Which event is an example of militarism?
 Which event best shows military leaders using force to gain resources and land?
 - Congress passed the Neutrality Acts.
@@ -48,6 +54,12 @@ Families planted victory gardens in yards and parks. Home vegetables left more c
 Millions of women took factory jobs, often for the first time. They earned good wages but usually less than men. Black workers moved to defense plants in the North and West.
 Labor leader A. Philip Randolph planned a march on Washington against job discrimination. Roosevelt answered with an order that banned it in defense industries. Mexican workers came through the Bracero Program to harvest crops.
 > Which change came from a worker shortage? Which came from organized pressure?
+* source | Read the source. Roosevelt speaks to Congress
+src: “Always will our whole nation remember the character of the onslaught against us. No matter how long it may take us to overcome this premeditated invasion, the American people in their righteous might will win through to absolute victory.” || President Franklin D. Roosevelt, December 8, 1941
+- “Premeditated” means planned ahead. Why stress it?
+- What does he promise?
+- Who is his audience besides Congress?
+> How could a speech help turn factories and families toward war?
 * choice | How did war change the workforce?
 Between 1940 and 1945, the number of women working outside the home rose by about six million. Which cause best explains this change?
 - Factories cut production during the war.
@@ -75,6 +87,12 @@ Allied troops freed survivors in 1945. Eisenhower visited a camp and ordered sol
 ## Vernon Baker
 Lieutenant Vernon Baker led an attack on German positions in Italy in 1945. The army overlooked Black soldiers for its highest award. He received the Medal of Honor in 1997.
 > Alvin York received his medal within a year of his action. What does Baker’s wait of 52 years show?
+* source | Read the source. Victory at a price
+src: “Our rejoicing is sobered and subdued by a supreme consciousness of the terrible price we have paid to rid the world of Hitler and his evil band.” || President Harry S. Truman, announcing Germany’s surrender, May 8, 1945
+- What two feelings does Truman describe?
+- What is the “terrible price”?
+- What did soldiers learn that spring that made victory feel solemn?
+> Why was it important for leaders to describe the war honestly?
 * choice | Why did Eisenhower want witnesses?
 Eisenhower wrote that he visited the camp to be able to give firsthand evidence in case anyone later called the stories propaganda. What was his main purpose?
 - To plan the invasion of Normandy
@@ -102,6 +120,12 @@ He led forces through the southwest Pacific. He had promised the Philippines, �
 Fighting on Iwo Jima and Okinawa cost many lives on both sides. President Truman was told that an invasion of Japan could cost far more. Scientists of the Manhattan Project had built an atomic bomb.
 The United States bombed Hiroshima on August 6, 1945, and Nagasaki on August 9. By the end of 1945, well over 100,000 people had died, most of them civilians. Japan surrendered in August.
 > The Soviet Union also declared war on Japan on August 8. Why does that fact matter to historians?
+* source | Read the source. Truman explains the bomb
+src: “We have used it in order to shorten the agony of war, in order to save the lives of thousands and thousands of young Americans.” || President Harry S. Truman, radio address, August 9, 1945
+- What two reasons does he give?
+- Whose lives does he mention? Whose does he leave out?
+- When did he say this? What had just happened?
+> A source can be sincere and still leave things out. What else would you read to judge the decision?
 * choice | Evaluate the decision with evidence
 Historians still debate the atomic bombings. Which statement best supports the argument Truman gave at the time?
 - The bombs killed mostly civilians.
@@ -129,6 +153,12 @@ Navajo Marines sent messages in a code based on their language. Japan never brok
 Roosevelt met with Winston Churchill and Joseph Stalin to plan the war. He died in April 1945. Truman met Allied leaders at Potsdam that summer to decide the future of Germany.
 Fifty nations signed the United Nations Charter in 1945. This time, the United States joined. The alliance with the Soviet Union, however, was already breaking down.
 > Compare the UN with the League of Nations. What was different about America’s choice?
+* source | Read the source. The majority explains Korematsu
+src: “Hardships are part of war, and war is an aggregation of hardships. All citizens alike, both in and out of uniform, feel the impact of war in greater or lesser measure.” || Opinion of the Court, Korematsu v. United States, 1944
+- “Aggregation” means a collection. What is the Court’s argument?
+- Did “all citizens alike” face the camps?
+- Who was missing from this comparison?
+> Write one sentence of dissent that answers the Court.
 * close | How did the war change America?
 The war ended the Depression and made the United States a superpower. Women and Black workers proved what they could do. Japanese Americans lost freedom in the name of security.
 A nation that fought racism abroad still practiced it at home. Veterans came back ready to demand change, and two former allies became rivals.

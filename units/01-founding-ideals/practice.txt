@@ -1,43 +1,47 @@
-@mc 1.A | Which purpose did the Declaration of Independence serve in 1776?
-*It explained to the world why the colonies were leaving the British Empire.
-It created three branches of national government.
-It listed the freedoms protected from the national government.
-It settled a border dispute between Britain and France.
-! The Declaration announced and justified independence. The Constitution created the branches, and the Bill of Rights listed protected freedoms.
+@mc 1.A | Which later part of the Constitution answered the complaint in this excerpt from the Declaration of Independence?
+src: “He has kept among us, in times of peace, Standing Armies without the Consent of our legislatures. . . . For Quartering large bodies of armed troops among us.” || Declaration of Independence, 1776
+*The Third Amendment, which limits housing soldiers in private homes
+The First Amendment, which protects speech, religion and the press :: This is also in the Bill of Rights, but the complaint is about soldiers.
+The Preamble, which explains why the people created the Constitution :: The Preamble states goals. It sets no rule about soldiers.
+The 13th Amendment, which ended slavery in the United States :: This came after the Civil War and answered a different injustice.
+! “Quartering” means giving soldiers a place to live. Americans remembered this complaint when they wrote the Bill of Rights.
 @mc 19.B | Congress passes a bill, and the president refuses to sign it. Two-thirds of each house then votes for the bill again. What happens?
 *The bill becomes law because Congress overrode the veto.
-The bill goes to the Supreme Court for approval.
-The bill dies because a veto is final.
-The bill is sent to the states to be ratified.
-! An override is a legislative check on the president. States ratify amendments, not ordinary laws.
-@mc 1.C | A city holds a festival where neighbors share food and music from twenty countries and then recite the Pledge of Allegiance together. Which idea does this best show?
-*E Pluribus Unum
-Laissez-faire
-Judicial review
-Federalism
-! E Pluribus Unum means “out of many, one.” People keep different traditions and still share one national identity.
-@mc 20.A | How did Mapp v. Ohio (1961) change criminal trials?
+The bill goes to the Supreme Court to decide the disagreement. :: The Court reviews laws only when someone brings a case.
+The bill dies because Congress must accept a veto. :: Congress can answer a veto if two-thirds of each house agrees.
+The bill goes to the states, and three-fourths must approve it. :: That step is for amendments to the Constitution.
+! The veto checks Congress. The override checks the president.
+@mc 1.C | Which statement best explains how this observation connects to the motto “E Pluribus Unum”?
+src: “Americans of all ages, all conditions, and all dispositions constantly form associations.” || Alexis de Tocqueville, Democracy in America
+*People with many backgrounds joined together for shared purposes.
+People agreed with one another because they shared one religion. :: The excerpt says “all conditions, and all dispositions,” which means variety.
+People worked alone and avoided joining groups. :: That is one form of individualism. Tocqueville describes people joining together here.
+People depended on the national government to organize their towns. :: Tocqueville noticed that citizens formed these groups themselves.
+! The motto means “out of many, one.” Tocqueville saw different kinds of people acting together.
+@mc 20.A | How did this ruling change criminal trials?
+src: “We hold that all evidence obtained by searches and seizures in violation of the Constitution is, by that same authority, inadmissible in a state court.” || Opinion of the Court, Mapp v. Ohio, 1961
 *State courts could no longer use evidence from illegal searches.
-Police could search any home during an investigation.
-Accused people lost the right to a lawyer.
-Federal courts took over all state trials.
-! The Court applied the Fourth Amendment’s protection to the states through the 14th Amendment.
+Police could no longer search a home without the owner’s permission. :: Police may still search with a warrant. The rule is about illegal searches.
+Accused people gained the right to a lawyer in state courts. :: That right came from Gideon v. Wainwright in 1963.
+Federal courts took over trials that involved illegal searches. :: State courts kept their cases, but they had to follow the rule.
+! “Inadmissible” means that it cannot be used in court. The Fourth Amendment now had real force in state trials.
 @ms 21.A | A man starts a repair shop with his own savings and expects little help or interference from government. Which two values described by Tocqueville does this show? Choose two.
 *Individualism
 *Laissez-faire
-Egalitarianism
-Populism
-! He relies on himself, which is individualism. He expects government to leave business alone, which is laissez-faire. Populism would involve ordinary people taking part in government.
+Egalitarianism :: This means a belief that people are equal. The example does not discuss equality.
+Populism :: This means trust in ordinary people taking part in public life. The example is about a private business.
+! The owner depends on himself and wants government to stay out of his business.
 @drop 19.B | When the Senate rejects a treaty, the [1] branch checks the [2] branch.
 1: *legislative / judicial / executive
 2: *executive / legislative / judicial
-! The Senate is part of Congress, the legislative branch. The president, who heads the executive branch, negotiates treaties.
-@match 1.A | Match each document or idea to its best description.
+! The president makes treaties, but two-thirds of the Senate must approve.
+@match 1.A | Match each document to its best description.
 Declaration of Independence => States natural rights and complaints against the king
 Constitution => Divides power among three branches
 Bill of Rights => Protects speech, religion and fair trials
-~ Gives the president power to write laws
-! Each document has a separate job. No founding document gives the president power to write laws.
-@scr 1.B | Explain one way Americans after 1776 used an idea from the Declaration of Independence to demand change. Use one specific example.
-model: Suffragists used the idea that all people are created equal. They argued that women should be able to vote because a fair government needs the consent of all the people it governs.
-! A complete answer names an idea, names a group or person and explains how the idea supported the demand.
+~ Promises that women may vote
+! Each document solved a different problem. The Bill of Rights is part of the Constitution. Women gained a national right to vote in 1920.
+@scr 1.B | This statement came from a women’s rights meeting. Explain how its writers used the Declaration of Independence to support their cause.
+src: “We hold these truths to be self-evident: that all men and women are created equal.” || Declaration of Sentiments, Seneca Falls, New York, 1848
+model: The writers repeated Jefferson’s sentence but added “and women.” They showed that the nation’s own ideals should apply to women, so denying them the vote broke a promise from 1776.
+! A complete answer notices the changed words and connects them to a demand for rights.

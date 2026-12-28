@@ -5,7 +5,7 @@ Everything except the homepage imports unpublished, so nothing appears to studen
 """
 import csv, html, pathlib, re, sys, zipfile
 from PIL import Image
-from quiz import parse, assessment, meta, gid, item_xml
+from quiz import parse, assessment, meta, gid, images
 from source import deck as read_deck
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -57,6 +57,7 @@ class Course:
 
     def quiz(self, seed, title, desc, items):
         i = gid(seed); xml, pts = assessment(title, items, seed)
+        for name, path in images(items).items(): self.asset(path, f"quiz/{name}")
         self.files[f"{i}/assessment_qti.xml"] = xml.encode()
         self.files[f"non_cc_assessments/{i}.xml.qti"] = xml.encode()
         self.files[f"{i}/assessment_meta.xml"] = meta(title, desc, seed, pts, True, gid("practice group")).encode()
@@ -127,7 +128,7 @@ def sessions():
         elif l.startswith("pair:"): cur["pairs"].append([x.strip() for x in l[5:].split("|")])
         else: cur["q"].append(l)
     for s in out:
-        with tempfile.NamedTemporaryFile("w+", suffix=".txt") as f:
+        with tempfile.NamedTemporaryFile("w+", suffix=".txt", dir=ROOT / "review") as f:  # beside quiz-images
             f.write("\n".join(s["q"])); f.flush(); s["items"] = parse(f.name)
     return out
 

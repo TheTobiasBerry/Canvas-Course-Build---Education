@@ -36,7 +36,19 @@ The military built GPS, and companies later used it to track trucks and guide dr
 
 **Pick one technology. Name one group that gained and one that faced a cost.**
 
-## 5. What changed when robots entered the factory?
+## 5. Read the source. The goal in the Gulf
+
+“This will not stand, this aggression against Kuwait.”
+
+President George H. W. Bush, remarks to reporters, August 5, 1990
+
+- 1. What aggression does he mean?
+- 2. Is this a promise, a threat or both?
+- 3. What would the president need before he acted?
+
+**Leaders in the 1930s answered aggression differently. What lesson might Bush have taken from them?**
+
+## 6. What changed when robots entered the factory?
 
 A car company installs robots that weld faster than workers can. Which effect is most likely?
 
@@ -47,7 +59,7 @@ A car company installs robots that weld faster than workers can. Which effect is
 
 **Choose one. Compare robots with Ford’s assembly line. What did both do to productivity?**
 
-## 6. Who gained from global trade?
+## 7. Who gained from global trade?
 
 Robotics review. B describes higher productivity. President Bill Clinton also faced a debate over trade. Would open borders for goods help American workers or hurt them?
 
@@ -55,7 +67,7 @@ Robotics review. B describes higher productivity. President Bill Clinton also fa
 
 Image: Bill Clinton smiles in front of an American flag. Credit: President Bill Clinton, 1993. White House portrait.
 
-## 7. The argument over NAFTA
+## 8. The argument over NAFTA
 
 The North American Free Trade Agreement took effect in 1994. It removed most tariffs, or taxes on imports, among the United States, Canada and Mexico. It built on GATT, an older agreement that lowered tariffs worldwide.
 
@@ -63,7 +75,7 @@ Supporters expected lower prices and larger markets for U.S. goods. Critics warn
 
 **A shopper and a factory worker look at the same agreement. Why might they judge it differently?**
 
-## 8. Third parties changed two elections
+## 9. Third parties changed two elections
 
 **Ross Perot, 1992**
 
@@ -75,7 +87,7 @@ The Green Party candidate won less than 3 percent nationwide. In Florida, he rec
 
 **A third-party candidate can lose and still matter. Give one way each man affected his election.**
 
-## 9. Congress and the courts step in
+## 10. Congress and the courts step in
 
 In 1994, Republicans promised lower taxes and smaller government in the Contract with America and won control of Congress. In 1998, the House impeached Clinton for lying under oath and obstruction of justice. The Senate acquitted him, so he stayed in office.
 
@@ -83,7 +95,19 @@ The 2000 election came down to Florida. In Bush v. Gore, the Supreme Court stopp
 
 **The House impeaches. The Senate holds the trial. Which branch ended the 2000 recount?**
 
-## 10. Which argument would a NAFTA critic make?
+## 11. Read the source. The Court ends a recount
+
+“Having once granted the right to vote on equal terms, the State may not, by later arbitrary and disparate treatment, value one person’s vote over that of another.”
+
+Opinion of the Court, Bush v. Gore, December 12, 2000
+
+- 1. “Disparate” means different. What was being treated differently?
+- 2. Which amendment promises equal protection?
+- 3. What was the result of the ruling?
+
+**Four justices disagreed. Why might some citizens trust a recount more than a court?**
+
+## 12. Which argument would a NAFTA critic make?
 
 A union leader speaks against NAFTA in 1993. Which statement would most likely appear in the speech?
 
@@ -94,7 +118,7 @@ A union leader speaks against NAFTA in 1993. Which statement would most likely a
 
 **Choose one. Which two statements would a supporter use instead?**
 
-## 11. How did one morning change policy?
+## 13. How did one morning change policy?
 
 Trade review. A states the critics’ main fear. This photograph shows New York six months before the attacks of September 11, 2001.
 
@@ -102,7 +126,7 @@ Trade review. A states the critics’ main fear. This photograph shows New York 
 
 Image: An aerial view shows the twin towers rising above lower Manhattan. Credit: World Trade Center, March 2001. Photo by Jeffmock, CC BY-SA 3.0.
 
-## 12. September 11, 2001
+## 14. September 11, 2001
 
 Members of al-Qaeda, a terrorist group led by Osama bin Laden, hijacked four airplanes. Two destroyed the World Trade Center in New York. One struck the Pentagon. Passengers on the fourth fought back, and it crashed in Pennsylvania.
 
@@ -110,7 +134,7 @@ Nearly 3,000 people died. President George W. Bush announced a War on Terror. Co
 
 **Pearl Harbor and September 11 were both surprise attacks. Name one important difference in who attacked.**
 
-## 13. Two wars with different reasons
+## 15. Two wars with different reasons
 
 **Afghanistan, 2001**
 
@@ -122,7 +146,7 @@ Bush argued that Saddam Hussein had weapons of mass destruction. U.S.-led forces
 
 **Which war was a direct response to September 11? What evidence supports your answer?**
 
-## 14. Safety, liberty and a failed levee
+## 16. Safety, liberty and a failed levee
 
 The USA PATRIOT Act (2001) gave the government more power to search records and monitor communication. Supporters said it could stop attacks. Critics said it threatened Fourth Amendment protections against unreasonable searches.
 
@@ -130,7 +154,19 @@ In a separate crisis, Hurricane Katrina struck the Gulf Coast in August 2005. Le
 
 **Much of New Orleans lies below sea level. How did geography and human decisions combine to cause the disaster?**
 
-## 15. Which concern did critics raise?
+## 17. Read the source. A new kind of enemy
+
+“We will make no distinction between the terrorists who committed these acts and those who harbor them.”
+
+President George W. Bush, address to the nation, September 11, 2001
+
+- 1. “Harbor” means shelter. Who was sheltering al-Qaeda?
+- 2. What does the sentence allow the nation to do?
+- 3. Where could such a policy become hard to limit?
+
+**Which war followed most directly from this statement? Explain the link.**
+
+## 18. Which concern did critics raise?
 
 A citizen opposes the PATRIOT Act at a public meeting. Which statement best shows the constitutional concern?
 
@@ -141,7 +177,7 @@ A citizen opposes the PATRIOT Act at a public meeting. Which statement best show
 
 **Choose one. How would a supporter of the law respond? State that view fairly first.**
 
-## 16. Why was the 2008 election historic?
+## 19. Why was the 2008 election historic?
 
 Rights review. D raises a Fourth Amendment concern. In 2008, voters chose the first African American president during the worst financial crisis since the 1930s.
 
@@ -149,7 +185,7 @@ Rights review. D raises a Fourth Amendment concern. In 2008, voters chose the fi
 
 Image: Barack Obama smiles with folded arms in the Oval Office. Credit: President Barack Obama, December 2012. Pete Souza, White House.
 
-## 17. How did the Great Recession begin?
+## 20. How did the Great Recession begin?
 
 Lenders gave home loans to many buyers who could not afford them. Banks bundled the loans and sold them to investors worldwide. When housing prices fell, borrowers defaulted and large financial firms failed.
 
@@ -157,7 +193,7 @@ Banks cut lending, so businesses laid off workers. Unemployment reached 10 perce
 
 **Compare this with 1929. What role did risky borrowing play in both crises?**
 
-## 18. Two views on health care
+## 21. Two views on health care
 
 **Supporters of the 2010 law**
 
@@ -169,7 +205,7 @@ Critics say the law raised costs for some families and employers. They argue tha
 
 **Summarize the view you agree with less. Your partner decides if the summary is fair.**
 
-## 19. Debates over climate and immigration
+## 22. Debates over climate and immigration
 
 Many Americans support rules that limit carbon emissions and money for clean energy. Others warn that strict rules can raise energy prices and cost jobs. Both sides often use economic evidence.
 
@@ -177,7 +213,19 @@ On immigration, some leaders stress border enforcement. Others stress a path to 
 
 **A post says a policy “destroyed” an industry. What evidence would you check before sharing it?**
 
-## 20. What has moved America?
+## 23. Read the source. Obama describes the crisis
+
+“Our economy is badly weakened, a consequence of greed and irresponsibility on the part of some, but also our collective failure to make hard choices and prepare the nation for a new age. Homes have been lost; jobs shed; businesses shuttered.”
+
+President Barack Obama, First Inaugural Address, January 20, 2009
+
+- 1. Whom does Obama blame?
+- 2. What three effects does he list?
+- 3. How is this like Roosevelt’s speech in 1933?
+
+**Name one cause of the recession that this speech does not explain.**
+
+## 24. What has moved America?
 
 From the Declaration to the digital age, Americans have argued over who has rights, how the economy should work and what role the nation should play in the world.
 

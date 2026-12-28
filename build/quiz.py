@@ -5,7 +5,11 @@
 @match     TEKS | stem          then  left => right  and  ~ extra choice
 @scr       TEKS | prompt        then  model: sample response
 !          explanation shown after submission
-Choice order is shuffled with a fixed seed so rebuilt files stay stable.
+Evidence lines go under the question line, before the choices:
+  src: excerpt text || citation          img: file | alt text | caption
+  cap: table title                       row: cell | cell   (the first row is the header)
+A choice may end with ":: note". The note names the mix-up behind a wrong choice and shows as feedback.
+Images sit in a quiz-images folder beside the text file. Choice order is shuffled with a fixed seed so rebuilt files stay stable.
 """
 import hashlib, html, pathlib, random, re, zipfile
 
@@ -30,10 +34,18 @@ def parse(path):
         if not l: continue
         if l[0] == "@":
             head, stem = l[1:].split("|", 1); kind, teks = head.split()
-            q = dict(kind=kind, teks=teks, stem=stem.strip(), opts=[], blanks={}, pairs=[], extra=[], model="", why="")
+            q = dict(kind=kind, teks=teks, stem=stem.strip(), opts=[], notes={}, blanks={}, pairs=[], extra=[], model="", why="",
+                     ev=[], dir=pathlib.Path(path).parent / "quiz-images")
             items.append(q)
         elif l[0] == "!": q["why"] = l[1:].strip()
-        elif q["kind"] in ("mc", "ms"): q["opts"].append((l.lstrip("*"), l[0] == "*"))
+        elif l.startswith("src:"): q["ev"].append(("src", [x.strip() for x in l[4:].split("||")]))
+        elif l.startswith("img:"): q["ev"].append(("img", [x.strip() for x in l[4:].split("|")]))
+        elif l.startswith("cap:"): q["ev"].append(("tab", [l[4:].strip()]))
+        elif l.startswith("row:"): q["ev"][-1][1].append([x.strip() for x in l[4:].split("|")])
+        elif q["kind"] in ("mc", "ms"):
+            o, _, note = l.partition("::"); o = o.strip(); c = o.lstrip("*")
+            q["opts"].append((c, o[0] == "*"))
+            if note: q["notes"][c] = note.strip()
         elif q["kind"] == "drop":
             k, v = l.split(":", 1)
             q["blanks"][k] = [(o.strip().lstrip("*"), o.strip()[0] == "*") for o in v.split(" / ")]
@@ -41,19 +53,48 @@ def parse(path):
             if l[0] == "~": q["extra"].append(l[1:].strip())
             else: q["pairs"].append(tuple(x.strip() for x in l.split("=>")))
         elif l.startswith("model:"): q["model"] = l[6:].strip()
+    turn = random.Random(items[0]["stem"] if items else 0).sample(range(4), 4)
     for q in items:
         n = sum(c for _, c in q["opts"])
         ok = {"mc": n == 1 and len(q["opts"]) == 4, "ms": n == 2 and len(q["opts"]) >= 4,
               "drop": q["blanks"] and all(f"[{k}]" in q["stem"] and sum(c for _, c in v) == 1 for k, v in q["blanks"].items()),
               "match": len(q["pairs"]) >= 3, "scr": bool(q["model"])}[q["kind"]]
         assert ok and q["why"], f"{path}: {q['stem'][:60]}"
+        assert all(len(x) == {"src": 2, "img": 3}.get(k, len(x)) for k, x in q["ev"]), f"evidence: {path}: {q['stem'][:60]}"
+        for k, x in q["ev"]: assert k != "img" or (q["dir"] / x[0]).exists(), f"missing image {q['dir'] / x[0]}"
         rnd = random.Random(q["stem"])
         rnd.shuffle(q["opts"])
+        if q["kind"] == "mc":  # spread the correct answers evenly over A to D
+            right = q["opts"].pop(next(i for i, o in enumerate(q["opts"]) if o[1]))
+            turn.append(turn.pop(0)); q["opts"].insert(turn[-1], right)
         for v in q["blanks"].values(): rnd.shuffle(v)
     return items
 
 
 e = lambda t: html.escape(t, quote=False)
+IMG = "$IMS-CC-FILEBASE$/quiz/"
+
+
+def evidence(q, base=IMG):
+    """HTML for the excerpts, images and tables above a question."""
+    b = []
+    for k, x in q["ev"]:
+        if k == "src":
+            b.append(f'<blockquote style="border:1px solid #102844;padding:12px 16px;margin:0 0 14px;"><p>{e(x[0])}</p><p style="text-align:right;">{e(x[1])}</p></blockquote>')
+        elif k == "img":
+            b.append(f'<p><img src="{base}{x[0]}" alt="{html.escape(x[1])}" style="max-width:100%;height:auto;"/><br/><small>{e(x[2])}</small></p>')
+        else:
+            c = 'style="border:1px solid #102844;padding:8px 12px;text-align:left;"'
+            rows = "".join("<tr>" + "".join(f'<th scope="col" {c}>{e(v)}</th>' if i == 0 else f"<td {c}>{e(v)}</td>" for v in r) + "</tr>" for i, r in enumerate(x[1:]))
+            b.append(f'<table style="border-collapse:collapse;margin:0 0 14px;"><caption style="text-align:left;font-weight:bold;">{e(x[0])}</caption><tbody>{rows}</tbody></table>')
+    return "".join(b)
+
+
+def images(items):
+    return {x[0]: q["dir"] / x[0] for q in items for k, x in q["ev"] if k == "img"}
+
+
+raw = lambda h: f'<material><mattext texttype="text/html">{e(h)}</mattext></material>'
 mat = lambda t, h=False: (f'<material><mattext texttype="text/html">{e("<p>"+e(t)+"</p>")}</mattext></material>' if h
                           else f'<material><mattext texttype="text/plain">{e(t)}</mattext></material>')
 
@@ -61,7 +102,7 @@ mat = lambda t, h=False: (f'<material><mattext texttype="text/html">{e("<p>"+e(t
 def item_xml(q, seed, n):
     ident = gid(seed, n, q["stem"])
     pts = 2.0 if q["kind"] in ("scr", "ms", "drop") else 1.0
-    pres, cond, ids = [], [], []
+    pres, cond, ids, afb = [], [], [], []
     stem = q["stem"]
     full = '<setvar action="Set" varname="SCORE">100</setvar>'
     if q["kind"] in ("mc", "ms"):
@@ -69,6 +110,7 @@ def item_xml(q, seed, n):
         for i, (o, c) in enumerate(q["opts"]):
             a = str(1000 + n * 10 + i); ids.append(a)
             labs.append(f'<response_label ident="{a}">{mat(o)}</response_label>')
+            if o in q["notes"]: afb.append((a, q["notes"][o]))
         card = "Single" if q["kind"] == "mc" else "Multiple"
         pres.append(f'<response_lid ident="response1" rcardinality="{card}"><render_choice>{"".join(labs)}</render_choice></response_lid>')
         eq = [f'<varequal respident="response1">{a}</varequal>' for a in ids]
@@ -102,9 +144,11 @@ def item_xml(q, seed, n):
               ("assessment_question_identifierref", gid(ident, "aq"))]
     meta = "".join(f"<qtimetadatafield><fieldlabel>{k}</fieldlabel><fieldentry>{v}</fieldentry></qtimetadatafield>" for k, v in fields)
     fb = '<respcondition continue="Yes"><conditionvar><other/></conditionvar><displayfeedback feedbacktype="Response" linkrefid="general_fb"/></respcondition>'
+    fb += "".join(f'<respcondition continue="Yes"><conditionvar><varequal respident="response1">{a}</varequal></conditionvar><displayfeedback feedbacktype="Response" linkrefid="{a}_fb"/></respcondition>' for a, _ in afb)
+    notes = "".join(f'<itemfeedback ident="{a}_fb"><flow_mat>{mat(t, True)}</flow_mat></itemfeedback>' for a, t in afb)
     return (f'<item ident="{ident}" title="{LABEL[q["kind"]]} TEKS {q["teks"]}"><itemmetadata><qtimetadata>{meta}</qtimetadata></itemmetadata>'
-            f'<presentation>{mat(stem, True)}{"".join(pres)}</presentation><resprocessing><outcomes><decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/></outcomes>'
-            f'{fb}{"".join(cond)}</resprocessing><itemfeedback ident="general_fb"><flow_mat>{mat(why, True)}</flow_mat></itemfeedback></item>'), pts
+            f'<presentation>{raw(evidence(q) + "<p>" + e(stem) + "</p>")}{"".join(pres)}</presentation><resprocessing><outcomes><decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/></outcomes>'
+            f'{fb}{"".join(cond)}</resprocessing><itemfeedback ident="general_fb"><flow_mat>{mat(why, True)}</flow_mat></itemfeedback>{notes}</item>'), pts
 
 
 def assessment(title, items, seed, attempts="-1"):
@@ -133,8 +177,9 @@ def qti_zip(path, title, desc, items, seed, practice):
            '<metadata><schema>IMS Content</schema><schemaversion>1.1.3</schemaversion></metadata><organizations/><resources>'
            f'<resource identifier="{i}" type="imsqti_xmlv1p2"><file href="{i}/{i}.xml"/><dependency identifierref="{i}_m"/></resource>'
            f'<resource identifier="{i}_m" type="associatedcontent/imscc_xmlv1p1/learning-application-resource" href="{i}/assessment_meta.xml">'
-           f'<file href="{i}/assessment_meta.xml"/></resource></resources></manifest>')
+           f'<file href="{i}/assessment_meta.xml"/></resource>' + "".join(f'<resource identifier="{gid("img", n)}" type="webcontent" href="web_resources/quiz/{n}"><file href="web_resources/quiz/{n}"/></resource>' for n in images(items)) + "</resources></manifest>")
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         for n, c in (("imsmanifest.xml", man), (f"{i}/{i}.xml", xml), (f"{i}/assessment_meta.xml", meta(title, desc, seed, pts, practice, gid("group", practice)))):
             z.writestr(zipfile.ZipInfo(n, (2027, 1, 1, 0, 0, 0)), c)
+        for n, f in images(items).items(): z.writestr(zipfile.ZipInfo(f"web_resources/quiz/{n}", (2027, 1, 1, 0, 0, 0)), f.read_bytes())
     return pts

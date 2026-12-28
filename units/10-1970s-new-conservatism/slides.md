@@ -36,7 +36,19 @@ Courts also set limits. In Wisconsin v. Yoder (1972), the Supreme Court ruled th
 
 **Which action limited a polluter? A bank? A state government?**
 
-## 5. Which principle did the tapes case show?
+## 5. Read the source. Ford takes office
+
+“My fellow Americans, our long national nightmare is over. Our Constitution works; our great Republic is a government of laws and not of men. Here the people rule.”
+
+President Gerald Ford, August 9, 1974
+
+- 1. What was the “nightmare”?
+- 2. What does “laws and not of men” mean?
+- 3. Which events prove that the Constitution “works”?
+
+**Ford later pardoned Nixon. How might a citizen judge this speech after that?**
+
+## 6. Which principle did the tapes case show?
 
 The Supreme Court ordered a sitting president to turn over evidence. Which principle does this best show?
 
@@ -47,7 +59,7 @@ The Supreme Court ordered a sitting president to turn over evidence. Which princ
 
 **Choose one. Name the two branches that checked the executive branch in this case.**
 
-## 6. Why did gasoline run short?
+## 7. Why did gasoline run short?
 
 Watergate review. C is strongest. The courts and Congress both checked the president. While Washington investigated, drivers waited hours for fuel. Shortages returned in 1979, when this photograph was taken.
 
@@ -55,7 +67,7 @@ Watergate review. C is strongest. The courts and Congress both checked the presi
 
 Image: Cars and pickup trucks jam a street as drivers wait for gasoline. Credit: Drivers wait for gasoline in Maryland, June 1979. Warren Leffler, Library of Congress.
 
-## 7. The oil embargo, 1973–74
+## 8. The oil embargo, 1973–74
 
 In October 1973, Egypt and Syria attacked Israel. The United States sent weapons to Israel. Arab oil-producing nations answered with an embargo, which means they refused to sell oil to the United States.
 
@@ -63,7 +75,7 @@ Oil prices rose to about four times their earlier level. Higher fuel costs raise
 
 **Trace the chain. U.S. aid to Israel led to an embargo, which led to shortages, which led to what?**
 
-## 8. A peace deal and a crisis
+## 9. A peace deal and a crisis
 
 **Camp David Accords, 1978**
 
@@ -75,7 +87,7 @@ Iranians overthrew the shah, a ruler backed by the United States. After Carter l
 
 **In which event did Carter act as a mediator? In which did he seem unable to act?**
 
-## 9. Three words that name three events
+## 10. Three words that name three events
 
 Embargo means refusing to trade. Mediation means helping two sides reach an agreement. A hostage crisis means people are held to force a demand.
 
@@ -83,7 +95,19 @@ Read these clues. Leaders shake hands at a presidential retreat. Drivers buy gas
 
 **Match each clue to a word. Explain which part of the clue gave it away.**
 
-## 10. Why did the hostage crisis matter in 1980?
+## 11. Read the source. Carter lists his goals
+
+“. . . to preserve the lives of the American hostages and to secure, as quickly as possible, their safe release, if possible, to avoid bloodshed.”
+
+President Jimmy Carter, State of the Union Address, January 1980
+
+- 1. What goals does Carter name?
+- 2. Which goal limits his choices?
+- 3. How might an impatient voter react?
+
+**The hostages had been held for eleven weeks. Was patience a strength or a weakness? Give a reason.**
+
+## 12. Why did the hostage crisis matter in 1980?
 
 Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best connects the hostage crisis to the result?
 
@@ -94,7 +118,7 @@ Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best c
 
 **The hostages were freed minutes after Reagan took office on January 20, 1981. Why would that timing affect how people remember Carter?**
 
-## 11. Why did the political map shift?
+## 13. Why did the political map shift?
 
 Iran review. A connects the crisis to voters’ judgment. Reagan also gained from a movement that had been growing for years, especially in the South and West.
 
@@ -102,7 +126,7 @@ Iran review. A connects the crisis to voters’ judgment. Reagan also gained fro
 
 Image: Ronald Reagan smiles behind a podium with U.S. flags behind him. Credit: President Ronald Reagan, December 1981. Library of Congress.
 
-## 12. From the Rust Belt to the Sun Belt
+## 14. From the Rust Belt to the Sun Belt
 
 Between 1970 and 1990, Texas grew from 11.2 million to 17.0 million people. Arizona grew from 1.8 to 3.7 million. Ohio grew only from 10.7 to 10.8 million.
 
@@ -110,7 +134,7 @@ Factories in the Midwest and Northeast closed or cut jobs as foreign competition
 
 **Ask one question this data can answer. Then name one push factor and one pull factor.**
 
-## 13. Who built the conservative movement?
+## 15. Who built the conservative movement?
 
 **Moral Majority, 1979**
 
@@ -122,7 +146,7 @@ This research group wrote policy ideas for lawmakers. It favored lower taxes, le
 
 **One group focused on turning out voters and the other on writing policy. Which name fits each job?**
 
-## 14. What was Reaganomics?
+## 16. What was Reaganomics?
 
 Reagan argued that lower taxes would lead businesses and wealthy people to invest more. New investment would create jobs. He also cut some social programs and reduced federal regulation.
 
@@ -130,7 +154,19 @@ Inflation fell and the economy grew after 1982. Tax cuts and higher military spe
 
 **A supporter and a critic both use facts. Which fact would each one choose?**
 
-## 15. Which goal belonged to the Moral Majority?
+## 17. Read the source. Reagan on federal power
+
+“It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.”
+
+President Ronald Reagan, First Inaugural Address, January 1981
+
+- 1. “Curb” means limit. What does he want to limit?
+- 2. Which amendment reserves powers to the states?
+- 3. Which groups from this lesson would cheer?
+
+**Compare this with Roosevelt in 1933. How did each man see the job of government?**
+
+## 18. Which goal belonged to the Moral Majority?
 
 A voter guide from 1980 lists candidates by their positions. Which position would the Moral Majority most likely support?
 
@@ -141,7 +177,7 @@ A voter guide from 1980 lists candidates by their positions. Which position woul
 
 **Choose one. Which clue about the group’s members led you to the answer?**
 
-## 16. How did the Cold War end?
+## 19. How did the Cold War end?
 
 Conservative movement review. C fits a group led by religious conservatives. Reagan promised “peace through strength.” He built up the military, then negotiated with Soviet leader Mikhail Gorbachev.
 
@@ -149,7 +185,7 @@ Conservative movement review. C fits a group led by religious conservatives. Rea
 
 Image: Mikhail Gorbachev and Ronald Reagan sign documents at a table. Credit: Gorbachev and Reagan sign the INF Treaty, 1987. Reagan Library.
 
-## 17. Lebanon and Iran-Contra
+## 20. Lebanon and Iran-Contra
 
 **Lebanon, 1983**
 
@@ -161,7 +197,7 @@ Officials secretly sold weapons to Iran to help free American hostages in Lebano
 
 **Which event was an attack on U.S. forces? Which was a secret plan that broke the rules set by Congress?**
 
-## 18. From arms buildup to Soviet collapse
+## 21. From arms buildup to Soviet collapse
 
 Military spending rose sharply in the early 1980s and supported many defense jobs. In 1987, the INF Treaty removed a whole class of nuclear missiles. The Berlin Wall opened in November 1989.
 
@@ -169,7 +205,7 @@ The Soviet economy struggled, and its republics demanded independence. The Sovie
 
 **Think back to Unit 8. How could good news about peace become bad news for a town with a weapons plant?**
 
-## 19. Two responses to crises at home
+## 22. Two responses to crises at home
 
 **AIDS epidemic**
 
@@ -181,7 +217,19 @@ Laws in the 1980s set long minimum prison sentences for many drug crimes. Suppor
 
 **In which case did critics say the government did too little? In which did they say punishment went too far?**
 
-## 20. Why did trust in government change?
+## 23. Read the source. Reagan in Berlin
+
+“Mr. Gorbachev, if you seek peace, if you seek prosperity for the Soviet Union and Eastern Europe, if you seek liberalization: Come here to this gate! Mr. Gorbachev, open this gate! Mr. Gorbachev, tear down this wall!”
+
+President Ronald Reagan, West Berlin, June 12, 1987
+
+- 1. Why speak to one man by name?
+- 2. What had the wall stood for since 1961?
+- 3. What pressures inside the Soviet Union also mattered?
+
+**The wall opened in 1989. Did this speech cause it? What evidence would you need?**
+
+## 24. Why did trust in government change?
 
 Watergate and the hostage crisis weakened public confidence. Many voters turned to leaders who promised smaller government and a stronger military. Reagan restored confidence for some, while Iran-Contra raised new doubts.
 

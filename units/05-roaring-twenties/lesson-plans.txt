@@ -1,0 +1,32 @@
+= 1
+a: Students describe the line of cars and predict what happens to price when work speeds up.
+a: It rose. Workers made more cars in fewer hours.
+a: People with high incomes. Mellon expected them to invest, which would create jobs.
+a: Farmers and Black southerners are strong examples. Many factory workers also saw small gains.
+a: Buyers now cared about style as well as price, and many could afford a choice.
+a: D. Ronald Reagan’s tax policy will sound similar.
+mixup: Installment credit helped people buy sooner. It did not make goods cheaper.
+= 2
+a: Students describe the marchers or crowd and infer what they feared.
+a: The Fourth Amendment. Fear leads people to accept shortcuts that they would normally reject.
+a: Both believed that only some people counted as true Americans.
+a: Rights existed on paper, but states still blocked people from using them.
+a: It used the 1890 census, so it favored northern and western Europeans and called that American.
+a: B. An earlier date counted fewer southern and eastern Europeans, so their quotas became small.
+mixup: The Red Scare was about political ideas. The quota laws were about nationality. Fear connected them.
+= 3
+a: Students describe clothing, music or setting and infer pride or change.
+a: It did not end segregation, job discrimination or violence.
+a: Jazz began in New Orleans. Harlem gave it a famous stage and a large audience.
+a: Voting did not guarantee equal pay or equal treatment, so some women asked for an equal rights amendment.
+a: It treats the music and the musician as worthy of art and careful attention.
+a: D. “Too” claims a place that others had denied.
+mixup: The Harlem Renaissance was a cultural movement. The Great Migration helped make it possible.
+= 4
+a: Students describe what the officials are doing and guess whether the law worked.
+a: Because alcohol was illegal but still in demand, criminal gangs made money by selling it.
+a: It did not settle whether science or religious tradition should guide schools.
+a: Testing an airplane uses fair evidence. Eugenics began with prejudice and denied people their rights.
+a: Ask who chose the measure, what evidence supports it, who is harmed and who disagrees.
+a: People could not repay loans, so banks and businesses would lose money.
+mixup: Scopes lost his case. The trial still exposed a national conflict.

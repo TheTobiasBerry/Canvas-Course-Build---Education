@@ -131,6 +131,22 @@ class Deck:
             elif d["kind"] == "choice":
                 self.put(s, x, 180, 1150, 150, d["stem"], 27, body, floor=24)
                 self.put(s, x, 345, 1150, 200, "\n".join(f"{chr(65+i)}.   {o}" for i, o in enumerate(d["options"])), 26, body, floor=22)
+            elif d["kind"] == "source":
+                if d.get("src"):
+                    q, by = d["src"]
+                    bar = s.shapes.add_shape(1, *(Emu(int(v * PX)) for v in (x, 186, 6, 356)))
+                    bar.fill.solid(); bar.fill.fore_color.rgb = RGBColor.from_string(TEAL); bar.line.fill.background()
+                    self.put(s, x + 26, 186, 610, 290, q, 34 if len(q) < 170 else 30 if len(q) < 230 else 27, body, floor=22)
+                    self.put(s, x + 26, 486, 610, 56, by, 19, acc, True, floor=17)
+                    notes.append(f"Source: {by}")
+                else:
+                    im = d["img"]; path = self.dir / "images" / im["file"]
+                    w, h = Image.open(path).size; k = min(640 / w, 368 / h); w, h = w * k, h * k
+                    pic = s.shapes.add_picture(str(path), *(Emu(int(v * PX)) for v in (x, 176, w, h)))
+                    pic._element.nvPicPr.cNvPr.set("descr", im["alt"])
+                    self.put(s, 742, 484, 478, 62, im["caption"], 17, acc, True, floor=14)
+                    notes.append(f"Image credit: {im['caption']} {im.get('url','')} {im.get('license','')}".strip())
+                self.put(s, 742, 186, 478, 356 if d.get("src") else 290, "\n".join(f"{i}.  {o}" for i, o in enumerate(d["options"], 1)), 26, body, floor=22)
             else:
                 raise ValueError(d["kind"])
             if not photo:
@@ -157,6 +173,10 @@ class Deck:
             for h, t in d["cols"]: o += [f"**{h}**", t]
         elif d["kind"] == "choice":
             o += [d["stem"], "\n".join(f"- {chr(65+i)}. {x}" for i, x in enumerate(d["options"]))]
+        elif d["kind"] == "source":
+            if d.get("src"): o += [f"“{d['src'][0].strip('“”')}”", d["src"][1]]
+            else: o.append(f"Image: {d['img']['alt']} Credit: {d['img']['caption']}")
+            o.append("\n".join(f"- {i}. {x}" for i, x in enumerate(d["options"], 1)))
         else:
             o += d["body"] if isinstance(d["body"], list) else [d["body"]]
         o.append(f"**{d['prompt']}**")

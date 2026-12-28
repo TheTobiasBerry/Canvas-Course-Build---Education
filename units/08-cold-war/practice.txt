@@ -1,33 +1,38 @@
-@mc 8.C | Why did President Truman send troops to Korea in 1950?
-*To stop communist North Korea from taking over South Korea
-To help China win its civil war
-To force Japan to surrender
-To remove missiles from an island
-! Containment aimed to stop communism from spreading to additional countries. The missile crisis took place in Cuba in 1962.
-@mc 8.E | Which action best describes Vietnamization?
-*Shifting combat duties to South Vietnamese forces as U.S. troops withdrew
-Sending more U.S. combat troops each month
-Giving North Vietnam control of Saigon
-Asking the United Nations to govern Vietnam
-! Nixon wanted to reduce the U.S. combat role without an immediate departure.
-@mc 19.A | How did the War Powers Resolution of 1973 limit presidents?
-*It required a report to Congress within 48 hours of sending forces into hostilities.
-It banned presidents from commanding the military.
-It gave the Supreme Court power to declare war.
-It required states to approve every deployment.
-! Congress wanted a stronger voice after Vietnam. The Gulf of Tonkin Resolution of 1964 had given the president broad authority.
-@mc 17.B | How did the GI Bill help expand suburbs?
-*It guaranteed home loans for many veterans.
-It required cities to tear down apartments.
-It banned factories from building in cities.
-It gave free cars to new parents.
-! Loan guarantees made lenders more willing to finance homes. Discrimination kept many Black veterans from using the benefit fully.
-@ms 8.B | Which two statements about the Red Scare are accurate? Choose two.
-*HUAC was a committee of the House of Representatives.
-*McCarthy often made accusations with little proof.
-McCarthy served as chairman of HUAC.
-The Senate praised McCarthy’s methods in 1954.
-! McCarthy was a senator, so he did not serve on a House committee. The Senate censured him in 1954.
+@mc 8.C | Which goal did President Truman describe in this speech about the Korean War?
+src: “Our men are fighting, alongside their United Nations allies, because they know, as we do, that the aggression in Korea is part of the attempt of the Russian Communist dictatorship to take over the world, step by step.” || President Harry S. Truman, State of the Union Address, January 1951
+*Stopping communism from spreading into more countries
+Removing communist governments that already held power in Asia :: That goal is rollback. Containment tried to hold the line and did not aim to overturn existing communist states.
+Gaining permanent control of trade and bases in Korea :: That would be imperialism. Truman described a defense with United Nations allies.
+Keeping U.S. troops out of conflicts beyond Europe :: That is closer to isolationism. Troops were already fighting in Asia when he spoke.
+! Truman linked Korea to a step-by-step communist advance. Fighting to stop the next step is containment.
+@mc 8.E | What did President Nixon mean by “Vietnamizing”?
+src: “In the previous administration, we Americanized the war in Vietnam. In this administration, we are Vietnamizing the search for peace.” || President Richard Nixon, address to the nation, November 1969
+*South Vietnamese forces would take over the fighting as U.S. troops left.
+U.S. forces would stay until North Vietnam surrendered. :: Nixon was reducing the U.S. role. He hoped to leave before the fighting ended.
+Congress would send more American troops to defend Saigon. :: That describes escalation under Johnson, which Nixon called Americanizing the war.
+North and South Vietnam would hold an election to unite the country. :: An election was part of the 1954 Geneva plan. It never took place.
+! Nixon contrasted two approaches. Johnson sent more Americans, while Nixon trained South Vietnamese forces and withdrew U.S. troops.
+@mc 19.A | Which event most influenced Congress to write this statement of purpose?
+src: “It is the purpose of this joint resolution to . . . insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities . . . and to the continued use of such forces.” || War Powers Resolution, 1973
+*A long war expanded under broad authority given to the president in 1964
+A president’s decision to blockade Cuba without telling the public :: Kennedy announced the quarantine on television. Congress wrote this law eleven years later.
+A Supreme Court ruling that only presidents may declare war :: The Court made no such ruling. The Constitution gives Congress power to declare war.
+A refusal by Congress to pay for troops during the Korean War :: Congress did fund the Korean War. The 1973 law came near the end of U.S. fighting in Vietnam.
+! The Gulf of Tonkin Resolution let Johnson expand the war. After Vietnam, Congress tried to take back a share in the decision.
+@mc 17.B | Which development helps explain the change shown in the chart?
+img: homeownership.png | Bar chart. Owner-occupied homes rose from 43.6 percent in 1940 to 55.0 percent in 1950 and 61.9 percent in 1960. | Percent of occupied homes lived in by their owners
+*Veterans received home loans backed by the federal government.
+The federal government built houses and gave them to veterans at no cost. :: The GI Bill backed loans from banks. Veterans still had to repay them.
+Loans under the GI Bill reached Black and white veterans equally. :: The law was open to both, but many banks refused loans to Black families.
+City apartments became less expensive than new suburban houses. :: Cheaper apartments would encourage renting. The chart shows more owners.
+! The GI Bill lowered the risk for banks, so many veterans could buy homes with little money down. New suburbs grew to meet the demand.
+@ms 8.B | A senator gave this speech during the Red Scare. Which two concerns does it express? Choose two.
+src: “Those of us who shout the loudest about Americanism in making character assassinations are all too frequently those who, by our own words and acts, ignore some of the basic principles of Americanism—The right to criticize; The right to hold unpopular beliefs; The right to protest; The right of independent thought.” || Senator Margaret Chase Smith, June 1950
+*Unproven accusations can destroy a person’s reputation.
+*Fear of communism can weaken freedom of speech.
+The government is too slow to investigate Soviet spies. :: Smith criticized how the accusations were made. She did not ask for more of them here.
+People with unpopular beliefs should leave government service. :: She listed the right to hold unpopular beliefs as a basic American principle.
+! “Character assassinations” means attacks on a person’s name. Smith believed that these attacks violated the rights Americans were supposed to defend.
 @drop 8.D | [1] was the goal of stopping the spread of communism. [2] was the prediction that one country’s fall would lead nearby countries to fall.
 1: *Containment / Détente / Isolationism
 2: *Domino theory / Vietnamization / Deterrence
@@ -38,6 +43,7 @@ Soviet missiles in Cuba => Naval quarantine
 War-damaged economies in Western Europe => Marshall Plan aid
 ~ Vietnamization
 ! Each response tried to resist Soviet pressure while avoiding a wider war.
-@scr 8.F | Explain how the Tet Offensive changed American public opinion about the Vietnam War.
-model: Officials had said the war was going well. Television showed large surprise attacks across South Vietnam, so many Americans stopped trusting those reports and support for the war fell.
-! A complete answer connects what people saw to a change in trust or support.
+@scr 8.F | President Johnson gave this report two weeks before the Tet Offensive. Explain how Tet affected the way Americans viewed statements like this one.
+src: “The enemy has been defeated in battle after battle. The number of South Vietnamese living in areas under Government protection tonight has grown by more than a million since January of last year. These are all marks of progress.” || President Lyndon B. Johnson, State of the Union Address, January 17, 1968
+model: Johnson said the enemy was losing. Then Tet showed that communist forces could attack cities across South Vietnam. Many Americans stopped trusting official reports and turned against the war, even though the attackers suffered heavy losses.
+! A complete answer connects the claim of progress to the shock of Tet and the loss of trust.

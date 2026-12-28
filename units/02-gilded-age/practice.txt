@@ -1,43 +1,48 @@
-@mc 15.A | In 1893, Frederick Jackson Turner argued that the frontier had shaped the American character. Which evidence prompted him to say an era had ended?
-*The 1890 census reported that a clear frontier line no longer existed.
-The Homestead Act was declared unconstitutional.
-Railroads stopped carrying settlers west.
-Gold was found in the Klondike.
-! The census report showed that settlement had spread across the West. The Klondike rush began three years after Turner spoke.
-@mc 3.A | How did the Dawes Act try to change Native American life?
-*It divided shared tribal land into plots for individual families.
-It returned western land to tribal governments.
-It gave tribes control over boarding schools.
-It moved all tribes east of the Mississippi River.
-! Supporters expected private farms to replace shared landownership and tribal culture. Much of the remaining land was sold to settlers.
-@mc 21.A | Which statement would a supporter of laissez-faire make in 1885?
-*Business grows best when the government does not interfere.
-The government should set a fair price for every product.
-Workers should own the factories where they work.
-Congress should break up large companies.
-! Laissez-faire opposes government involvement in business. The other statements call for control or a change in ownership.
-@mc 13.B | Why did many immigrants support political machines in the late 1800s?
-*Machines helped them find work and housing in return for votes.
-Machines promised to end immigration.
-Machines required every voter to pass a civics exam.
-Machines gave federal land to city residents.
-! Machines offered help when few public services existed. The exchange also gave bosses power that they often misused.
-@ms 3.B | Which two problems led farmers to support the Populist Party? Choose two.
-*Falling crop prices
-*High railroad shipping rates
-A shortage of farm machines
-Too much silver money in circulation
-! Farmers earned less for each bushel and paid high rates to ship it. They wanted more silver in circulation, not less, and new machines had raised production.
+@mc 15.A | How did the Homestead Act encourage settlement of the Great Plains?
+*It offered public land to people who lived on it and farmed it for five years.
+It gave Native American nations control of land that settlers wanted to buy. :: The law helped settlers claim land, which increased pressure on Native nations.
+It paid railroad companies to carry farm families west without charge. :: Railroads received land grants under other laws. This law dealt with settlers.
+It sold large areas to cattle ranchers at the highest price. :: The law offered family plots of 160 acres for a small fee.
+! The government traded land for settlement. By 1890, the census reported that a clear frontier line no longer existed.
+@mc 3.A | The Dawes Act made some Native Americans citizens. What did they have to do to qualify?
+src: “. . . has voluntarily taken up . . . his residence separate and apart from any tribe of Indians therein, and has adopted the habits of civilized life, is hereby declared to be a citizen of the United States.” || Dawes Act, 1887
+*Live apart from the tribe and follow the ways of white settlers
+Move to a reservation and keep land shared by the tribe :: The law tried to break up shared land.
+Serve in the army and help protect western forts :: The excerpt does not mention military service.
+Pass a reading test in English at a boarding school :: Schools were part of assimilation, but this section does not require a test.
+! The phrase “habits of civilized life” shows the bias of the lawmakers. The law aimed to end tribal life and open land to settlers.
+@mc 21.A | What is the main message of this cartoon?
+img: protectors-of-industry.jpg | Cartoon from 1883. Four wealthy businessmen sit on bags of money on a raft of goods. The raft rests on the backs of workers standing in rough water. Signs on the raft list low weekly wages. | “The Protectors of Our Industries,” by Bernhard Gillam, Puck, February 1883. Library of Congress
+*Business owners grew rich from the labor of poorly paid workers.
+Business owners protected workers from dangerous conditions. :: The title says “protectors,” but the picture makes fun of that claim. The workers are the ones in the water.
+Workers and owners shared the profits of industry. :: The money bags are on the raft, and signs list low wages.
+Government rules made it hard for industries to succeed. :: No government appears in the picture, and the owners look comfortable.
+! Compare the title with the picture. A cartoonist who says the opposite of what the picture shows is using irony.
+@mc 13.B | A reporter described a New York tenement in 1890. Which problem of rapid city growth does the excerpt describe?
+src: “The hall is dark and you might stumble over the children pitching pennies back there. . . . The sinks are in the hallway, that all the tenants may have access—and all be poisoned alike by their summer stenches.” || Jacob Riis, How the Other Half Lives, 1890
+*Many families shared crowded buildings with poor sanitation.
+Families left cities because factory jobs had disappeared. :: Factory jobs were drawing people into cities.
+Political machines forced new arrivals to live in public buildings. :: Machines traded help for votes. Private landlords owned most tenements.
+Farm families could not reach cities by railroad. :: Railroads made it easier to move to cities.
+! Cities grew faster than housing and services. Riis used words and photographs to push for reform.
+@ms 3.B | William Jennings Bryan spoke for many farmers in 1896. Which two ideas does his speech express? Choose two.
+src: “Burn down your cities and leave our farms, and your cities will spring up again as if by magic; but destroy our farms and the grass will grow in the streets of every city in the country.” || William Jennings Bryan, “Cross of Gold” speech, July 1896
+*City life depends on farm production.
+*National leaders should pay attention to farmers.
+Farmers should move to cities to find better jobs. :: Bryan defended farm life and asked for changes in national policy.
+Factories had become unnecessary in the United States. :: He argued that farms come first. He did not call factories useless.
+! Bryan used a strong contrast to argue that farmers mattered as much as bankers. He wanted silver money to help raise crop prices.
 @drop 3.B | William Jennings Bryan wanted to add silver to the money supply. He expected crop prices to [1], which would make farm debts [2] to repay.
 1: *rise / fall / stay the same
-2: *easier / harder / illegal
-! More money in circulation tends to raise prices. Farmers would earn more per bushel while their debt payments stayed the same.
+2: *easier / harder / impossible
+! More money in circulation can cause inflation, which helps people with fixed debts.
 @match 15.B | Match each law to the problem it addressed.
 Interstate Commerce Act => Unfair railroad rates
 Sherman Antitrust Act => Business combinations that limited trade
 Pendleton Act => Government jobs given for political loyalty
 ~ Unsafe food and false labels
-! The food laws came later, in 1906, during the Progressive Era.
-@scr 26.A | Explain one economic effect of the Bessemer process on the United States in the late 1800s.
-model: The Bessemer process made steel cheaper, so companies could build longer and stronger railroads. Farmers and factories could then sell their goods in distant markets.
-! A complete answer links cheaper steel to a result. Saying only that steel was important does not explain an effect.
+! Food and drug rules came later, during the Progressive Era.
+@scr 26.A | Use the chart to explain one effect that industry had on where Americans lived.
+img: urban-share.png | Bar chart. The share of Americans living in towns and cities was 28 percent in 1880, 40 percent in 1900 and 51 percent in 1920. | Share of Americans living in towns and cities
+model: The share of people in cities grew from 28 percent in 1880 to 51 percent in 1920. Cheap steel and new machines helped factories grow, so people moved to cities for jobs.
+! A complete answer uses the chart and connects industry to city growth.

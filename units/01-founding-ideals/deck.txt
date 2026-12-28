@@ -21,6 +21,12 @@ People are born with equal worth. No government gives them their basic rights, s
 In 1776, about one in five people in the colonies was enslaved. Thomas Jefferson, the main author, held people in slavery. Women could not vote, and Native nations lost land as settlers moved west.
 Later reformers held the country to its own words. In 1852, Frederick Douglass asked what the Fourth of July meant to an enslaved person.
 > How can one document show both a high ideal and a failure to live up to it?
+* source | Read the source. Douglass asks a hard question
+src: “Your high independence only reveals the immeasurable distance between us. . . . The rich inheritance of justice, liberty, prosperity and independence, bequeathed by your fathers, is shared by you, not by me.” || Frederick Douglass, Fourth of July speech, Rochester, New York, 1852
+- Who are the “you” and the “me” in this speech?
+- Which words come close to the ideas in the Declaration?
+- Does Douglass reject those ideas or demand them?
+> What does Douglass want his listeners to do about the distance he describes?
 * choice | Which idea is at work?
 Voters remove a mayor who ignored their needs and choose a new one. Which idea from the Declaration does this show most clearly?
 - Unalienable rights
@@ -48,6 +54,12 @@ Each branch can limit another. The president can veto a bill. Congress can overr
 Suppose the House and Senate pass a bill, but the president vetoes it. The bill returns to Congress. It becomes law only if two-thirds of each house votes to override.
 Try the math. The House has 435 voting members and the Senate has 100. If everyone votes, how many votes are needed in each house?
 > Two-thirds means 290 in the House and 67 in the Senate. Why did the framers make this difficult?
+* source | Read the source. The Constitution describes a veto
+src: “Every Bill . . . shall, before it become a Law, be presented to the President of the United States; If he approve he shall sign it, but if not he shall return it, with his Objections to that House in which it shall have originated.” || U.S. Constitution, Article I, Section 7
+- What two choices does the president have?
+- Why must the president send objections in writing?
+- What can Congress do next?
+> Put the steps in your own words. Which branch has the last word?
 * choice | Who checks whom?
 The Supreme Court rules that a law passed by Congress and signed by the president violates the Constitution. Which description is correct?
 - The judicial branch checks the legislative and executive branches.
@@ -75,6 +87,12 @@ They limit searches, protect people accused of crimes and ban cruel punishment. 
 Cleveland police forced their way into Dollree Mapp’s home without showing a valid warrant. They used what they found to convict her. She argued that the search violated the Fourth Amendment.
 At first, the Bill of Rights limited only the national government. The Supreme Court used the 14th Amendment to apply many of its protections to the states. This process is called incorporation. In Mapp, the Court barred illegally seized evidence from state trials.
 > Before incorporation, whom did the Fourth Amendment limit? After Mapp, who else had to follow the rule?
+* source | Read the source. How does the First Amendment limit government?
+src: “Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.” || First Amendment, 1791
+- List the five freedoms you find.
+- Whom does the first word limit?
+- How did the 14th Amendment widen that limit?
+> A city bans peaceful meetings in its parks. Which words would you quote in court?
 * choice | What changed after incorporation?
 A state officer searches a home without a warrant or a legal reason. Because of Mapp v. Ohio, what will most likely happen in court?
 - The evidence cannot be used in the state trial.
@@ -102,6 +120,12 @@ Populism means ordinary people take part in government. Laissez-faire means gove
 Britain also valued rights and an elected Parliament. It kept a monarch and noble titles passed down through families. The U.S. Constitution banned titles of nobility and gave the nation an elected president.
 Citizens keep these ideals alive by voting, serving on juries, volunteering and speaking up. Watch for these actions in each era ahead, from the Gilded Age to today.
 > Which practice shows equality better, a noble title or an elected office? Use Britain and the U.S. as evidence.
+* source | Read the source. Seneca Falls, 1848
+src: “He has never permitted her to exercise her inalienable right to the elective franchise. He has compelled her to submit to laws, in the formation of which she had no voice.” || Declaration of Sentiments, Seneca Falls, New York, 1848
+- “Elective franchise” means the right to vote. Who is “he”?
+- Which document from 1776 lists complaints in the same way?
+- Which founding idea does the second sentence use?
+> Why would the writers copy the style of a document that most Americans admired?
 * close | Use the ideals as a measuring tool
 The founding documents promised equality, consent, liberty and limits on power. Each unit this year asks how well the country kept those promises and who pushed it to do better.
 Here is a preview. Factory workers form unions. Women demand the vote. The government limits speech in wartime. Students sit at a lunch counter.

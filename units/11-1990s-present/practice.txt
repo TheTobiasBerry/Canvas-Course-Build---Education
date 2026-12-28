@@ -1,33 +1,45 @@
-@mc 11.A | Why did the United States lead a coalition against Iraq in 1991?
-*Iraq had invaded Kuwait and threatened oil supplies.
-Iraq had attacked the World Trade Center.
-Iraq had joined the Soviet Union.
-Iraq had closed the Panama Canal.
-! The coalition had a limited goal, which was to free Kuwait. The September 11 attacks came ten years later and were carried out by al-Qaeda.
-@mc 17.E | Which concern did critics raise about NAFTA?
-*Companies would move jobs to countries with lower wages.
-Prices for all imports would rise.
-The United States would lose its military bases.
-Canada would refuse to buy American goods.
-! Supporters expected lower prices and more exports. Critics focused on factory jobs.
-@mc 11.C | How did Ross Perot affect the election of 1992?
-*He drew attention to the national debt and won votes from both parties.
-He won the electoral vote in Texas and became president.
-He persuaded the Supreme Court to stop a recount.
-He withdrew the United States from NATO.
-! Perot won about 19 percent of the popular vote but no electoral votes.
-@mc 26.C | What is one likely effect of using robots in factories?
-*Production rises while some workers need new skills.
-Products become slower to make.
-Factories hire more people for the same repeated task.
-Companies stop using computers.
-! Robots raise productivity. They can replace some jobs and create others in programming and repair.
-@ms 18.D | Which two statements describe arguments about the USA PATRIOT Act? Choose two.
-*Supporters said it would help stop terrorist attacks.
-*Critics said it threatened protection from unreasonable searches.
-Supporters said it would end the income tax.
-Critics said it reduced government power too much.
-! The debate weighed security against liberty.
+@mc 11.A | Which statement about the Gulf War of 1991 does the timeline support?
+cap: Events in the Persian Gulf
+row: Date | Event
+row: August 1990 | Iraq invades and takes control of Kuwait
+row: November 1990 | The United Nations approves the use of force if Iraq does not leave
+row: January 1991 | A U.S.-led coalition begins Operation Desert Storm
+row: February 1991 | Kuwait is freed, and President Bush orders a cease-fire
+*The coalition stopped fighting after it reached its main goal.
+The United States fought without the support of other nations. :: The timeline mentions the United Nations and a coalition.
+The war began as a response to an attack on American soil. :: That describes September 11, 2001. This war followed the invasion of Kuwait.
+The war removed Saddam Hussein from power in Iraq. :: He stayed in power in 1991. U.S.-led forces removed him in 2003.
+! The goal was to free Kuwait. The cease-fire came as soon as Iraqi forces had been driven out.
+@mc 17.E | A company in Ohio makes car parts. Which argument would its factory workers most likely make against NAFTA?
+*The company could move production to a place with lower wages.
+The company would pay higher tariffs on parts sold to Canada. :: NAFTA removed most tariffs among the three countries.
+Mexican shoppers would stop buying goods made in Ohio. :: The agreement made it easier to sell in Mexico. Supporters used that point.
+Prices for imported goods would rise in American stores. :: Lower tariffs tend to lower prices. Workers worried more about jobs.
+! Wages were lower in Mexico, and goods could return to the United States without a tariff.
+@mc 11.C | Which conclusion does the table support?
+cap: Presidential election of 1992
+row: Candidate | Popular vote | Electoral votes
+row: Bill Clinton | 43% | 370
+row: George H. W. Bush | 37% | 168
+row: Ross Perot | 19% | 0
+*A third-party candidate can win many votes without winning a state.
+The candidate with the most votes had support from a majority of voters. :: Clinton had the most, but 43 percent is less than half.
+Perot’s electoral votes kept Bush from winning. :: Perot received none.
+Electoral votes were divided in proportion to the popular vote. :: Clinton won 43 percent of the vote and about 69 percent of the electoral votes.
+! Most states give all their electoral votes to the winner. Perot’s support was spread across the country, so he did not finish first in any state.
+@mc 26.C | A car factory replaces some welders with robots. Which effect is the company most likely to report?
+*It makes more cars per hour and needs workers who can program and repair machines.
+It makes fewer cars per hour and needs workers with less training. :: Companies buy robots to raise output, and the machines take skill to maintain.
+It makes more cars per hour and hires more people to weld by hand. :: The robots took over the welding.
+It pays more for each car it makes and raises prices to match. :: Higher productivity usually lowers the cost of each car.
+! Productivity means output per hour of work. The change helped some workers and cost others their jobs.
+@ms 18.D | Critics of the USA PATRIOT Act often pointed to this amendment. Which two arguments could they base on it? Choose two.
+src: “The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause.” || Fourth Amendment, 1791
+*The law made it too easy for agents to examine private records.
+*The government should show good cause before it searches.
+The law limited what newspapers could print about the government. :: That would be a First Amendment argument about the press.
+Congress lacked the power to pay for airport security. :: The amendment is about searches. It does not discuss spending.
+! “Papers, and effects” and “probable cause” connect to records and proof. Supporters answered that agents needed faster tools to stop attacks.
 @drop 11.C | In 2000, the Supreme Court case [1] ended a recount in [2] and settled the presidential election.
 1: *Bush v. Gore / United States v. Nixon / Schenck v. United States
 2: *Florida / Texas / Ohio
@@ -36,8 +48,9 @@ Critics said it reduced government power too much.
 1991 => The Soviet Union broke apart
 2001 => Terrorists attacked New York and the Pentagon
 2008 => Barack Obama was elected president
-~ The Berlin Airlift began
-! These turning points changed foreign policy, security and politics. The airlift began in 1948.
-@scr 18.D | Explain one cause of the recession that began in 2007.
-model: Banks gave home loans to people who could not afford them. When housing prices fell, many borrowers stopped paying, and large financial companies lost money and cut lending.
-! A complete answer explains how the cause spread through the economy.
+~ The Berlin Wall opened
+! These turning points changed foreign policy, security and politics. The Berlin Wall opened in 1989, two years before the Soviet Union ended.
+@scr 18.D | Use the chart to explain one effect of the Great Recession and how Congress responded.
+img: unemployment-2007.png | Bar chart of the yearly average unemployment rate. 2007, 4.6 percent. 2008, 5.8. 2009, 9.3. 2010, 9.6. 2011, 8.9. 2012, 8.1. | U.S. unemployment rate, 2007–2012
+model: Unemployment doubled from 4.6 percent in 2007 to 9.6 percent in 2010 because businesses could not borrow and laid off workers. Congress passed the American Recovery and Reinvestment Act to create jobs through tax cuts and public works.
+! A complete answer uses the chart, explains a cause and connects it to the 2009 law.

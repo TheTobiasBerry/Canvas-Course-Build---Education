@@ -21,6 +21,12 @@ Economic trouble and independence movements broke up the USSR. Fifteen countries
 Robots took over repeated factory tasks such as welding car frames. Productivity rose and costs fell. Some workers lost jobs while others learned to program and repair the machines.
 The military built GPS, and companies later used it to track trucks and guide drivers. Satellites and the internet let a store order goods from another continent and follow every shipment.
 > Pick one technology. Name one group that gained and one that faced a cost.
+* source | Read the source. The goal in the Gulf
+src: “This will not stand, this aggression against Kuwait.” || President George H. W. Bush, remarks to reporters, August 5, 1990
+- What aggression does he mean?
+- Is this a promise, a threat or both?
+- What would the president need before he acted?
+> Leaders in the 1930s answered aggression differently. What lesson might Bush have taken from them?
 * choice | What changed when robots entered the factory?
 A car company installs robots that weld faster than workers can. Which effect is most likely?
 - The company needs more workers to do the same welding.
@@ -48,6 +54,12 @@ The Green Party candidate won less than 3 percent nationwide. In Florida, he rec
 In 1994, Republicans promised lower taxes and smaller government in the Contract with America and won control of Congress. In 1998, the House impeached Clinton for lying under oath and obstruction of justice. The Senate acquitted him, so he stayed in office.
 The 2000 election came down to Florida. In Bush v. Gore, the Supreme Court stopped a recount. George W. Bush won the electoral vote, although Al Gore had more popular votes.
 > The House impeaches. The Senate holds the trial. Which branch ended the 2000 recount?
+* source | Read the source. The Court ends a recount
+src: “Having once granted the right to vote on equal terms, the State may not, by later arbitrary and disparate treatment, value one person’s vote over that of another.” || Opinion of the Court, Bush v. Gore, December 12, 2000
+- “Disparate” means different. What was being treated differently?
+- Which amendment promises equal protection?
+- What was the result of the ruling?
+> Four justices disagreed. Why might some citizens trust a recount more than a court?
 * choice | Which argument would a NAFTA critic make?
 A union leader speaks against NAFTA in 1993. Which statement would most likely appear in the speech?
 - Employers will move jobs to places with lower wages.
@@ -75,6 +87,12 @@ Bush argued that Saddam Hussein had weapons of mass destruction. U.S.-led forces
 The USA PATRIOT Act (2001) gave the government more power to search records and monitor communication. Supporters said it could stop attacks. Critics said it threatened Fourth Amendment protections against unreasonable searches.
 In a separate crisis, Hurricane Katrina struck the Gulf Coast in August 2005. Levees failed, and about 80 percent of New Orleans flooded. Many residents moved to Texas. Critics said the federal response was too slow.
 > Much of New Orleans lies below sea level. How did geography and human decisions combine to cause the disaster?
+* source | Read the source. A new kind of enemy
+src: “We will make no distinction between the terrorists who committed these acts and those who harbor them.” || President George W. Bush, address to the nation, September 11, 2001
+- “Harbor” means shelter. Who was sheltering al-Qaeda?
+- What does the sentence allow the nation to do?
+- Where could such a policy become hard to limit?
+> Which war followed most directly from this statement? Explain the link.
 * choice | Which concern did critics raise?
 A citizen opposes the PATRIOT Act at a public meeting. Which statement best shows the constitutional concern?
 - The law will raise the price of imported goods.
@@ -102,6 +120,12 @@ Critics say the law raised costs for some families and employers. They argue tha
 Many Americans support rules that limit carbon emissions and money for clean energy. Others warn that strict rules can raise energy prices and cost jobs. Both sides often use economic evidence.
 On immigration, some leaders stress border enforcement. Others stress a path to legal status for people already here. Smartphones and social media spread each argument quickly, along with false claims.
 > A post says a policy “destroyed” an industry. What evidence would you check before sharing it?
+* source | Read the source. Obama describes the crisis
+src: “Our economy is badly weakened, a consequence of greed and irresponsibility on the part of some, but also our collective failure to make hard choices and prepare the nation for a new age. Homes have been lost; jobs shed; businesses shuttered.” || President Barack Obama, First Inaugural Address, January 20, 2009
+- Whom does Obama blame?
+- What three effects does he list?
+- How is this like Roosevelt’s speech in 1933?
+> Name one cause of the recession that this speech does not explain.
 * close | What has moved America?
 From the Declaration to the digital age, Americans have argued over who has rights, how the economy should work and what role the nation should play in the world.
 Pick two units from this year. Find one change and one continuity that connect them. For example, compare assembly lines with robots, or the 15th Amendment with the Voting Rights Act.

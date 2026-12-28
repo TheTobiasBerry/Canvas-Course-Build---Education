@@ -1,43 +1,58 @@
-@mc 9.G | How did President Truman use executive power to support civil rights?
-*He ordered equal treatment and opportunity in the armed forces.
-He argued Brown v. Board of Education.
-He signed the Voting Rights Act.
-He led the Montgomery Bus Boycott.
-! Executive Order 9981 came in 1948. Truman could act without Congress because he commanded the military.
-@mc 17.D | Which program from the Great Society helped older Americans pay for medical care?
-*Medicare
-Head Start
-Job Corps
-VISTA
-! Head Start served young children. Job Corps and VISTA addressed job skills and poverty.
-@mc 9.H | What did Governors Orval Faubus and George Wallace have in common?
-*Both used state power to resist school integration.
-Both ordered federal troops to protect students.
-Both argued cases for the NAACP.
-Both supported the Civil Rights Act of 1964.
-! Faubus acted in Little Rock, and Wallace acted at the University of Alabama. Presidents responded with federal power in each case.
-@mc 9.E | How did the Black Panther Party differ from Martin Luther King Jr.?
-*It supported armed self-defense.
-It opposed all community programs.
-It supported segregation in schools.
-It ignored police violence.
-! King led nonviolent protests. The Panthers also ran community programs such as free breakfasts.
-@ms 9.G | Which two problems did the Voting Rights Act of 1965 address? Choose two.
-*Literacy tests used to block voters
-*States changing voting rules in unfair ways
-Segregated lunch counters
-Unequal pay for women
-! The Civil Rights Act of 1964 covered segregated restaurants. The Voting Rights Act focused on access to the ballot.
+@mc 9.G | President Kennedy made this argument in June 1963. Which later action most directly answered it?
+src: “If an American, because his skin is dark, cannot eat lunch in a restaurant open to the public, if he cannot send his children to the best public school available . . . then who among us would be content to have the color of his skin changed and stand in his place?” || President John F. Kennedy, address on civil rights, June 11, 1963
+*The Civil Rights Act of 1964 banned segregation in public places.
+The Voting Rights Act of 1965 ended literacy tests for voters. :: That law protected the ballot. The excerpt describes restaurants and schools.
+Executive Order 9981 ended segregation in the armed forces. :: Truman signed that order in 1948, fifteen years before this speech.
+The 24th Amendment ended poll taxes in federal elections. :: Poll taxes concern voting. Kennedy’s examples here concern public places.
+! Kennedy asked Congress for this law in the same speech. It passed after his death.
+@mc 17.D | Which conclusion about the Great Society does the chart best support?
+img: poverty-rate.png | Bar chart. The share of Americans in poverty was 22.4 percent in 1959, 19.0 percent in 1964, 14.7 percent in 1966, 12.1 percent in 1969 and 11.1 percent in 1973. | Share of Americans living below the poverty line
+*Poverty fell during the years when antipoverty programs grew.
+Great Society programs were the single cause of falling poverty. :: Poverty was already falling before 1964, and wages were rising. A chart like this cannot prove one cause.
+Poverty increased after Medicare and Medicaid began in 1965. :: The bars after 1965 are shorter, which means a lower rate.
+Most Americans were living in poverty when Johnson took office. :: The rate in 1964 was 19 percent, or about one person in five.
+! The data show a drop at the same time as the programs. They do not prove how much of the drop the programs caused.
+@mc 9.H | In 1956, about 100 southern members of Congress signed this statement. Which argument did they use to oppose school desegregation?
+src: “We regard the decisions of the Supreme Court in the school cases as a clear abuse of judicial power. It climaxes a trend in the Federal Judiciary undertaking to legislate, in derogation of the authority of Congress, and to encroach upon the reserved rights of the States and the people.” || Declaration of Constitutional Principles, known as the Southern Manifesto, March 1956
+*The federal courts had taken power that belonged to the states.
+The president should decide which schools must integrate. :: The statement objects to federal power. It does not ask for more of it.
+The Brown ruling did not go far enough to protect Black students. :: The signers opposed Brown because it required change.
+Local courts had ignored orders from the Supreme Court. :: The complaint is about the Supreme Court’s decisions, not about local judges.
+! “Encroach upon the reserved rights of the States” is a states’ rights argument. The signers used it to defend segregation.
+@mc 9.E | Which statement is best supported by the table?
+cap: Two approaches to change in the 1960s
+row: Question | Martin Luther King Jr. | Black Panther Party
+row: How should people respond to violence? | Use nonviolent direct action | Carry weapons for self-defense
+row: Where was much of the work centered? | Southern cities and towns, then Chicago | Oakland and other cities in the North and West
+row: What else did supporters do? | Marches, boycotts and voter drives | Free breakfasts, health clinics and police patrols
+*Both worked for change, but they disagreed about self-defense and tactics.
+Both rejected violence but disagreed about where to protest. :: The first row shows that the Panthers supported armed self-defense.
+King wanted integration, and the Panthers wanted a return to segregation laws. :: The Panthers wanted control of their own communities. They did not support Jim Crow laws.
+King led protests, and the Panthers worked mainly through Congress. :: The table shows community programs and patrols, not work in Congress.
+! The two groups shared some goals. Their methods and the places where they worked were different.
+@ms 9.G | Which two statements about the Voting Rights Act of 1965 does the table support? Choose two.
+cap: Black citizens of voting age who were registered to vote
+row: State | March 1965 | November 1988
+row: Mississippi | 6.7% | 74.2%
+row: Alabama | 19.3% | 68.4%
+row: Georgia | 27.4% | 56.8%
+row: Louisiana | 31.6% | 77.1%
+*Barriers to voting were especially severe in Mississippi before the law passed.
+*Registration more than doubled in each of these states after the law passed.
+Registration reached the same level in each of these states by 1988. :: The 1988 rates run from 56.8 to 77.1 percent, so they were not the same.
+Black citizens could not register in these states before 1965. :: Some did, though the rates were low because of tests, taxes and threats.
+! The law suspended literacy tests and sent federal examiners to places with a record of discrimination. The figures come from the U.S. Department of Justice.
 @drop 20.A | In [1], the Supreme Court allowed “separate but equal” facilities. In [2], it ruled that separate public schools are inherently unequal.
 1: *Plessy v. Ferguson / Mapp v. Ohio / Korematsu v. United States
-2: *Brown v. Board of Education / Tinker v. Des Moines / Bush v. Gore
-! Plessy supported segregation in 1896. Brown rejected it in public schools in 1954.
+2: *Brown v. Board of Education / Sweatt v. Painter / Hernandez v. Texas
+! Plessy supported segregation in 1896. Brown rejected it in public schools in 1954. Sweatt involved one law school in 1950.
 @match 9.C | Match each leader to the cause.
 Dolores Huerta => Fair pay and safer conditions for farmworkers
 Betty Friedan => Equal opportunities for women
 Thurgood Marshall => Court cases against school segregation
-~ Land for western railroads
+~ Voting rights marches in Selma
 ! Different groups used different tools, including boycotts, organizations and lawsuits.
-@scr 20.A | Explain one effect of Plessy v. Ferguson on African Americans.
-model: The Court said separate facilities were legal, so states could require Black children to attend separate schools. Those schools usually received less money, which limited opportunities.
-! A complete answer links the ruling to a result in people’s lives. Defining the case without an effect is incomplete.
+@scr 20.A | Explain one effect of the reasoning in this Supreme Court opinion on African Americans.
+src: “We consider the underlying fallacy of the plaintiff’s argument to consist in the assumption that the enforced separation of the two races stamps the colored race with a badge of inferiority. If this be so, it is not by reason of anything found in the act, but solely because the colored race chooses to put that construction upon it.” || Majority opinion, Plessy v. Ferguson, 1896
+model: The Court said that separating people by race did not harm anyone. This let southern states pass more segregation laws, so African Americans were kept in separate and usually worse schools and train cars for decades.
+! A complete answer states what the Court allowed and explains a result. The language of the opinion reflects its time.

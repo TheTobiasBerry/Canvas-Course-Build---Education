@@ -1,0 +1,8 @@
+- file: urban-share.png
+  title: "Americans living in towns and cities"
+  kind: bar
+  x: [1880, 1900, 1920]
+  series: {Urban share: [28, 40, 51]}
+  y: Percent of people
+  pct: true
+  source: U.S. Census Bureau

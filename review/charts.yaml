@@ -1,0 +1,8 @@
+- file: poverty-1959-1973.png
+  title: "Americans living in poverty"
+  kind: bar
+  x: [1959, 1964, 1969, 1973]
+  series: {Poverty rate: [22.4, 19.0, 12.1, 11.1]}
+  y: Percent of people
+  pct: true
+  source: U.S. Census Bureau, Historical Poverty Tables

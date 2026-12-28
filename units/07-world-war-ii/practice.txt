@@ -1,43 +1,57 @@
-@mc 7.A | Which event directly brought the United States into World War II?
-*Japan attacked Pearl Harbor.
-Germany invaded Poland.
-Italy invaded Ethiopia.
-Congress passed Lend-Lease.
-! Several acts of aggression came first, but Congress declared war after the attack on December 7, 1941.
-@mc 7.F | How did victory gardens support the war effort?
-*Families grew some of their own food, which left more for the troops.
-Farmers sold vegetables to raise money for bonds.
-Soldiers planted gardens on the battlefield.
-The government ended rationing in 1942.
-! Home gardens reduced the demand for canned and shipped food.
-@mc 7.E | Which leader commanded the Allied invasion of Normandy?
+@mc 7.A | President Roosevelt described four freedoms in January 1941. How do these ideas help explain why he supported Britain before the United States entered the war?
+cap: The four freedoms
+row: Freedom | Example of a threat
+row: Freedom of speech | Dictators jailed their critics
+row: Freedom of worship | Nazis attacked Jewish people and synagogues
+row: Freedom from want | War destroyed farms and homes
+row: Freedom from fear | Armies invaded weaker neighbors
+*He believed that dictators threatened democratic values.
+He believed that Britain planned to give up its overseas empire. :: The speech is about freedoms under threat. Britain did not plan this in 1941.
+He believed that Congress had already declared war on Germany. :: The declaration came in December 1941, eleven months later.
+He believed that neutrality would protect democracy around the world. :: He argued for more aid to nations fighting the dictators.
+! The speech gave moral reasons for Lend-Lease, which Congress passed two months later.
+@mc 7.F | What was the main purpose of this poster?
+img: grow-it-yourself.jpg | Poster by Herbert Bayer. Carrots, cabbage, onions, tomatoes and potatoes grow from dark soil under a blue sprinkler. The text says, “Grow it yourself. Plan a farm garden now.” | Poster by Herbert Bayer for the Rural Electrification Administration, 1941–1943. Library of Congress
+*To increase the food supply by having people grow their own
+To advise farmers to stop selling crops to the army :: The government wanted the army to have more food, not less.
+To persuade families to move from crowded cities to open farmland :: Families could plant gardens where they lived.
+To announce that food rationing had come to an end :: Gardens helped people live with rationing.
+! Home gardens produced a large share of the nation’s vegetables by 1943.
+@mc 7.D | Why do historians call the Battle of Midway a turning point?
+*Japan lost four aircraft carriers and could no longer expand across the Pacific.
+Japan surrendered after losing control of its home islands. :: Japan surrendered in 1945. Midway took place in June 1942.
+American troops captured the Philippines and freed prisoners. :: U.S. forces returned to the Philippines in 1944.
+American planes proved that battleships were stronger than carriers. :: The battle showed the power of aircraft carriers.
+! A turning point changes the direction of events. After Midway, U.S. forces began to push toward Japan.
+@mc 7.E | Which leader had the job described in the table?
+cap: Planning the D-Day invasion
+row: Challenge | Decision
+row: Troops from several nations | Unite them under one command
+row: Strong German defenses at Calais | Land in Normandy and mislead the enemy
+row: Storms in the English Channel | Delay the attack by one day
 *Dwight D. Eisenhower
-Chester Nimitz
-Douglas MacArthur
-George Marshall
-! Nimitz and MacArthur led forces in the Pacific.
-@mc 7.D | Why is the Battle of Midway considered a turning point?
-*Japan lost four aircraft carriers and its advance stopped.
-Germany lost control of France.
-The United States dropped the first atomic bomb.
-The Philippines became independent.
-! Without those carriers, Japan could no longer expand across the Pacific.
-@ms 17.A | Which two changes in the workforce took place during World War II? Choose two.
-*Women took jobs in defense plants.
-*Black workers moved to cities with war industries.
-Unemployment rose above 25 percent.
-Factories stopped hiring because of the draft.
-! The military took workers while production rose, so employers hired people they had often excluded.
+Douglas MacArthur :: He led Allied forces in the southwest Pacific.
+Chester Nimitz :: He led the U.S. fleet in the central Pacific.
+George Marshall :: He was army chief of staff in Washington. Roosevelt chose Eisenhower to lead the invasion.
+! Eisenhower was supreme commander of the Allied forces in Europe.
+@ms 17.A | Which two statements does this order help explain? Choose two.
+src: “There shall be no discrimination in the employment of workers in defense industries or government because of race, creed, color, or national origin.” || Executive Order 8802, June 1941
+*Black workers had been turned away from many defense jobs.
+*More Black families moved to cities with war industries.
+The armed forces ended segregation at the start of the war. :: The order covered defense jobs and government. Truman integrated the military in 1948.
+Women won the legal right to equal pay in defense plants. :: The order does not list sex, and women were often paid less.
+! A. Philip Randolph planned a march on Washington. Roosevelt issued the order, and Randolph called off the march.
 @drop 7.B | Before the attack on Pearl Harbor, Roosevelt aided the Allies through [1]. He called the United States the “arsenal of [2].”
-1: *Lend-Lease / the Neutrality Acts / the League of Nations
+1: *Lend-Lease / the Neutrality Acts / the Marshall Plan
 2: *democracy / Europe / industry
-! Lend-Lease sent weapons and supplies to nations fighting the Axis powers.
+! An arsenal is a place where weapons are made or stored. Lend-Lease moved the nation away from neutrality.
 @match 7.G | Match each group to its contribution.
 Tuskegee Airmen => Black pilots who flew combat missions in Europe
 Navajo Code Talkers => Marines who sent messages the enemy could not read
 Flying Tigers => American volunteer pilots who defended China
-~ Sailors who captured Hawaii
-! Each group served in a different way. Two of them faced discrimination at home while they served.
-@scr 18.B | Explain how Executive Order 9066 affected the rights of Japanese Americans.
-model: The order let the army force about 120,000 people from their homes into camps. Most were citizens, but the government took their freedom without charging them with a crime.
-! A complete answer names what happened and the right that was denied, such as liberty or due process.
+~ Workers who built ships and planes at home
+! Several groups fought for the country while facing unequal treatment in it.
+@scr 18.B | Explain why Justice Murphy disagreed with the government’s treatment of Japanese Americans.
+src: “Such exclusion goes over ‘the very brink of constitutional power,’ and falls into the ugly abyss of racism.” || Justice Frank Murphy, dissent in Korematsu v. United States, 1944
+model: Executive Order 9066 let the army remove about 120,000 people from their homes because of their ancestry. Most were citizens who had not been charged with a crime. Murphy believed this was racism and not a real military need.
+! A dissent is an opinion by a judge who disagrees with the ruling. A complete answer explains how rights were violated.

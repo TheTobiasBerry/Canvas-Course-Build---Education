@@ -1,43 +1,47 @@
-@mc 5.B | What did muckrakers such as Ida Tarbell and Upton Sinclair have in common?
-*They published investigations that exposed problems to the public.
-They served in Congress and wrote reform laws.
-They led strikes against railroad companies.
-They managed national forests.
-! Both writers informed the public. Voters and lawmakers then acted on what they learned.
-@mc 15.B | How is the Pure Food and Drug Act different from the Sherman Antitrust Act?
-*The first protects buyers from unsafe products, and the second protects competition.
-The first raises taxes, and the second lowers them.
-The first applies to railroads, and the second applies to farms.
-The first ended child labor, and the second ended strikes.
-! Both laws regulate business, but they solve different problems.
-@mc 26.B | How did irrigation projects under the Newlands Reclamation Act affect the West?
-*They allowed farms and towns to grow in dry regions.
-They ended the need for railroads.
-They moved farm production to eastern cities.
-They returned dammed rivers to their natural paths.
-! Dams and canals brought water to dry land. They also changed rivers, which harmed some fisheries and communities.
-@mc 5.A | Which change did the 17th Amendment make?
-*Voters began to elect U.S. senators directly.
-Congress gained power to tax incomes.
-Women gained voting rights nationwide.
-States gained power to recall presidents.
-! Before 1913, state legislatures chose senators. The income tax came from the 16th Amendment.
+@mc 5.B | How did writing like this help bring about reform?
+src: “This is no fairy story and no joke; the meat would be shoveled into carts, and the man who did the shoveling would not trouble to lift out a rat even when he saw one.” || Upton Sinclair, The Jungle, 1906
+*It shocked readers, who pressed Congress to protect their food.
+It persuaded meat companies to fix the problem before Congress acted. :: The companies resisted. New laws forced the change.
+It led workers to take control of the meatpacking plants. :: Sinclair hoped to help workers, but most readers worried about their food.
+It convinced the Supreme Court to break up the meat companies. :: That describes antitrust cases. This passage is about safety.
+! Congress passed the Meat Inspection Act and the Pure Food and Drug Act in 1906, the year the book came out.
+@mc 15.B | Which situation would the Pure Food and Drug Act address?
+src: “It shall be unlawful for any person to manufacture within any Territory or the District of Columbia any article of food or drug which is adulterated or misbranded.” || Pure Food and Drug Act, 1906
+*A company sells medicine with a label that hides a dangerous drug inside.
+A company buys its rivals and raises the price of medicine. :: The Sherman and Clayton Antitrust Acts dealt with competition.
+A company hires children to pack medicine at night. :: Child labor laws addressed this problem.
+A company pays railroads for a secret discount on shipping. :: The Interstate Commerce Act and later railroad laws covered rates.
+! “Misbranded” means having a false label. The law protected buyers.
+@mc 26.B | A dam built under the Newlands Reclamation Act sends water to a dry valley. Which pair shows one benefit and one cost of the project?
+*Farms and towns could grow, but the river below the dam had less water.
+Farms and towns could grow, but railroads lost their western customers. :: New farms gave railroads more business.
+The river ran as it had before, but fewer farmers could settle there. :: A dam changes the river, and water brought more farmers.
+The state sold more forests, but factories moved to the desert. :: The law paid for irrigation. It did not sell forests or move factories.
+! The government changed the environment to help people settle in dry places. Dams helped farms and harmed some rivers and fish.
+@mc 5.A | Which idea does this cartoon express?
+img: the-awakening.jpg | Cartoon from 1915. A woman in a gold robe marked “Votes for Women” carries a torch and strides east across a map of the United States. Western states are white. Women in the darker eastern states reach toward her. | “The Awakening,” by Henry Mayer, Puck, February 1915. Library of Congress
+*Women in the East hoped to gain the voting rights that many western states already had.
+Women in the West hoped to move east to find factory jobs. :: The robe says “Votes for Women.” The woman is carrying an idea across the map.
+Congress had already given women in each state the right to vote. :: The cartoon is from 1915. The 19th Amendment came in 1920.
+Eastern states had given women the vote before western states did. :: The bright states are in the West, where women gained the vote first.
+! The bright and dark states show where women could and could not vote. The torch stands for liberty.
 @ms 22.A | Which two actions are examples of lobbying lawmakers for women’s suffrage? Choose two.
 *Meeting with members of Congress to ask for their votes
 *Organizing letters from voters to state legislators
-Voting illegally to test a law in court
-Refusing to eat while in jail
-! Lobbying tries to persuade lawmakers directly. Test cases and hunger strikes are other forms of protest.
+Voting illegally to test a law in court :: This is civil disobedience and litigation. Susan B. Anthony used it in 1872.
+Picketing in front of the White House with banners :: This is protest. It aimed at the public and the president.
+! Lobbying means trying to persuade lawmakers directly.
 @drop 5.A | A progressive tax takes a [1] share from people with higher incomes. The [2] Amendment allowed Congress to tax incomes.
 1: *larger / smaller / equal
 2: *16th / 17th / 18th
-! Progressive means the rate rises as income rises. The amendment was ratified in 1913.
+! “Progressive” here means that the rate rises as income rises.
 @match 20.B | Match each reform to the situation that shows it.
 Initiative => Citizens gather signatures to propose a law
 Referendum => Voters approve or reject a law on the ballot
 Recall => Voters remove an official before the term ends
 ~ A governor vetoes a bill
-! The first three give power directly to voters. A veto is an executive power.
-@scr 5.C | Explain one way the Progressive Party of 1912 influenced American politics even though it lost the election.
-model: The party supported ideas such as limits on child labor and more power for voters. Major parties saw that these ideas were popular and later adopted some of them.
-! A complete answer names an idea and explains how it moved into the major parties or into law.
+! These reforms gave voters more direct power over state and local government.
+@scr 5.C | Theodore Roosevelt used ideas like this one when he ran as a Progressive in 1912. Explain how the party influenced American politics even though it lost.
+src: “The Constitution guarantees protections to property, and we must make that promise good. But it does not give the right of suffrage to any corporation.” || Theodore Roosevelt, “New Nationalism” speech, August 1910
+model: Roosevelt believed corporations had too much power over government. Many voters agreed, so the major parties later supported some Progressive ideas, such as stronger business rules and limits on child labor.
+! A third party can lose an election and still change what the major parties support.

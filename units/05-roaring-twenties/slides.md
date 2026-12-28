@@ -36,7 +36,19 @@ Scandal also hurt trust. Interior Secretary Albert Fall took bribes to lease gov
 
 **A headline says “Everyone is rich.” Which two groups prove it wrong?**
 
-## 5. What was the purpose of Mellon’s tax policy?
+## 5. Read the source. Ford chooses one model
+
+“Any customer can have a car painted any colour that he wants so long as it is black.”
+
+Henry Ford, My Life and Work, 1922
+
+- 1. Is this really a choice?
+- 2. How would one model and one color save time?
+- 3. What did buyers gain? What did they give up?
+
+**Later, General Motors sold cars in many colors. What does that tell you about consumers by the late 1920s?**
+
+## 6. What was the purpose of Mellon’s tax policy?
 
 Andrew Mellon believed high tax rates discouraged investment. Which result did he expect from tax cuts?
 
@@ -47,7 +59,7 @@ Andrew Mellon believed high tax rates discouraged investment. Which result did h
 
 **Choose one. Which later president’s tax ideas, still ahead this year, might sound similar?**
 
-## 6. Who was welcome in the 1920s?
+## 7. Who was welcome in the 1920s?
 
 Tax review. D describes Mellon’s theory. While the economy grew, many native-born Americans wanted fewer newcomers. In 1921, Congress set the first broad limits on European immigration.
 
@@ -55,7 +67,7 @@ Tax review. D describes Mellon’s theory. While the economy grew, many native-b
 
 Image: Women, men and officials wait in a crowded inspection hall behind a wire fence. Credit: Immigrants at Ellis Island, between 1907 and 1917. Library of Congress.
 
-## 7. The first Red Scare
+## 8. The first Red Scare
 
 In 1917, communists took power in Russia. In 1919, strikes and mail bombs in the United States frightened many people. They feared a revolution at home.
 
@@ -63,7 +75,7 @@ Attorney General A. Mitchell Palmer ordered raids that arrested thousands, often
 
 **Which amendment protects people from searches without good cause? How does fear make rights harder to protect?**
 
-## 8. Two forms of nativism
+## 9. Two forms of nativism
 
 **Quota laws**
 
@@ -75,7 +87,7 @@ The Ku Klux Klan grew to millions of members. It attacked Black Americans, Catho
 
 **One used law and one used terror. What belief did they share?**
 
-## 9. Citizenship without a ballot
+## 10. Citizenship without a ballot
 
 The Indian Citizenship Act of 1924 made all Native Americans born in the United States citizens. Many had already served in World War I.
 
@@ -83,7 +95,19 @@ Several states still kept Native Americans from voting. Arizona and New Mexico d
 
 **Compare this with the 15th Amendment. What pattern do you see?**
 
-## 10. What was the goal of the 1924 quotas?
+## 11. Read the source. Coolidge on immigration
+
+“New arrivals should be limited to our capacity to absorb them into the ranks of good citizenship. America must be kept American.”
+
+President Calvin Coolidge, message to Congress, December 1923
+
+- 1. What limit does Coolidge want?
+- 2. How might he define “American”?
+- 3. Who could be left out of that definition?
+
+**Congress passed the National Origins Act five months later. How did its formula answer his question of who belongs?**
+
+## 12. What was the goal of the 1924 quotas?
 
 The law based each country’s limit on the U.S. population in 1890, before most southern and eastern Europeans arrived. Why did lawmakers choose that year?
 
@@ -94,7 +118,7 @@ The law based each country’s limit on the U.S. population in 1890, before most
 
 **Choose one. How does picking a date turn into picking people?**
 
-## 11. How did new voices change culture?
+## 13. How did new voices change culture?
 
 Quota review. B explains the choice of 1890. The Great Migration was also changing who lived in northern cities, and those cities began to sound different.
 
@@ -102,7 +126,7 @@ Quota review. B explains the choice of 1890. The Great Migration was also changi
 
 Image: Langston Hughes wears a dark suit and looks to one side. Credit: Writer Langston Hughes, 1936. Carl Van Vechten, Library of Congress.
 
-## 12. The Harlem Renaissance
+## 14. The Harlem Renaissance
 
 Many Black migrants settled in Harlem, in New York City. Writers, painters and musicians there celebrated Black life and protested racism. Langston Hughes wrote about ordinary people in the rhythms of the blues.
 
@@ -110,7 +134,7 @@ Marcus Garvey urged Black pride, Black-owned businesses and ties to Africa. Whit
 
 **The movement won respect for Black art. What did it not end?**
 
-## 13. Where did jazz come from?
+## 15. Where did jazz come from?
 
 **Roots**
 
@@ -122,7 +146,7 @@ Musicians carried jazz north during the Great Migration. Radio and records sprea
 
 **A quiz says jazz began in Harlem. Fix the statement. What role did Harlem really play?**
 
-## 14. What changed for women?
+## 16. What changed for women?
 
 Women could vote in national elections after 1920. More of them worked in offices and shops. Flappers cut their hair, wore shorter dresses and challenged rules about how women should act.
 
@@ -130,7 +154,19 @@ Change had limits. Employers paid women less and often fired them when they marr
 
 **Winning the vote was one goal. What does the 1923 proposal tell you about what remained?**
 
-## 15. What did the Harlem Renaissance accomplish?
+## 17. Read the source. Hughes hears the blues
+
+“Droning a drowsy syncopated tune, / Rocking back and forth to a mellow croon, / I heard a Negro play.”
+
+Langston Hughes, “The Weary Blues,” 1925
+
+- 1. Read it aloud. Where do you hear rhythm?
+- 2. Why put music inside a poem?
+- 3. Hughes uses the respectful term of his time. What does the poem honor?
+
+**How does this poem show Black culture as something to value?**
+
+## 18. What did the Harlem Renaissance accomplish?
 
 Langston Hughes wrote, “I, too, sing America.” Which effect of the Harlem Renaissance does this line show?
 
@@ -141,7 +177,7 @@ Langston Hughes wrote, “I, too, sing America.” Which effect of the Harlem Re
 
 **Choose one. Which single word in the line does the most work?**
 
-## 16. Did Prohibition work?
+## 19. Did Prohibition work?
 
 Harlem review. D matches the word “too,” which claims a place. In 1920, the nation banned making and selling alcohol. Many people kept drinking.
 
@@ -149,7 +185,7 @@ Harlem review. D matches the word “too,” which claims a place. In 1920, the 
 
 Image: Men tip a barrel of liquor into a sewer while two officials watch. Credit: Liquor poured into a sewer during Prohibition, New York, about 1921. Library of Congress.
 
-## 17. Two effects of Prohibition
+## 20. Two effects of Prohibition
 
 Demand for alcohol did not disappear, so illegal sales became a business. Gangsters such as Al Capone made millions and used violence to control it. They paid police and officials to look away.
 
@@ -157,7 +193,7 @@ People drank less overall, especially at first. But many ordinary citizens broke
 
 **Write one complete effect. Begin with “Because alcohol was illegal but still in demand…”**
 
-## 18. The Scopes Trial, 1925
+## 21. The Scopes Trial, 1925
 
 **Modern view**
 
@@ -169,7 +205,7 @@ William Jennings Bryan helped the prosecution. Supporters believed the lesson at
 
 **Scopes was found guilty and fined. Which part of the conflict did the verdict fail to settle?**
 
-## 19. Heroes and a dangerous idea
+## 22. Heroes and a dangerous idea
 
 In 1927, Charles Lindbergh flew alone from New York to Paris without stopping. Radio and newspapers made him a hero of modern technology and individual courage.
 
@@ -177,7 +213,19 @@ Supporters of eugenics claimed that some groups were born superior. They misused
 
 **Both stories involve faith in science. How is testing an airplane different from ranking human beings?**
 
-## 20. Was the decade modern or traditional?
+## 23. Read the source. The Court backs eugenics
+
+“It is better for all the world, if . . . society can prevent those who are manifestly unfit from continuing their kind.”
+
+Majority opinion, Buck v. Bell, 1927
+
+- 1. Who decides who is “unfit”?
+- 2. Which rights are at risk?
+- 3. Why did it matter that a court said this?
+
+**Science can be used to cover prejudice. What questions would you ask before you trusted this claim?**
+
+## 24. Was the decade modern or traditional?
 
 Cars, radio and jazz pulled the nation toward new ways of living. Prohibition, quotas and the Klan showed how strongly some people resisted change. Both forces shaped the same years.
 

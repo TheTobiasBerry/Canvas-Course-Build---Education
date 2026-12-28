@@ -36,7 +36,17 @@ Gold drew about 100,000 people toward Canada’s Yukon by way of Alaska. Steep m
 
 **These were two very different journeys. Which physical feature made the biggest difference?**
 
-## 5. Which policy best explains the change?
+## 5. Read the image. What story does it tell?
+
+Image: A woman in white floats west over the Plains with a schoolbook and telegraph wire. Settlers, trains and wagons follow her. Native people and bison move away into darkness. Credit: American Progress, print after John Gast, 1873. Library of Congress.
+
+- 1. What moves with the woman? What moves away from her?
+- 2. Where is the picture bright? Where is it dark?
+- 3. Whose view of expansion is missing?
+
+**What did the artist want buyers to feel about westward expansion?**
+
+## 6. Which policy best explains the change?
 
 Between 1870 and 1890, the number of farms in Kansas and Nebraska grew sharply. Which cause best explains the growth?
 
@@ -47,7 +57,7 @@ Between 1870 and 1890, the number of farms in Kansas and Nebraska grew sharply. 
 
 **Choose one. Name the push or pull factor in your answer.**
 
-## 6. What did expansion cost Native nations?
+## 7. What did expansion cost Native nations?
 
 Settlement review. B connects policy to migration. Railroads and farms spread across land that treaties had promised to Native nations. These children were sent far from home.
 
@@ -55,7 +65,7 @@ Settlement review. B connects policy to migration. Railroads and farms spread ac
 
 Image: Native American students in school uniforms read at desks as a teacher stands at the chalkboard. Credit: A class at Carlisle Indian School, Pennsylvania, 1901. Frances B. Johnston, Library of Congress.
 
-## 7. From treaties to reservations
+## 8. From treaties to reservations
 
 The government pressured Native nations onto reservations and often broke its treaties. Commercial hunters killed millions of buffalo, which Plains nations needed for food, clothing and shelter.
 
@@ -63,7 +73,7 @@ Many people resisted. The Lakota and Cheyenne defeated Custer in 1876. In Decemb
 
 **Destroying the buffalo was not a battle. How could it still defeat a nation?**
 
-## 8. Two policies, one goal
+## 9. Two policies, one goal
 
 **Dawes Act, 1887**
 
@@ -75,7 +85,7 @@ Children were taken from home, often by force or pressure. Schools cut their hai
 
 **Assimilation means making one group adopt another’s culture. How did each policy try to do that?**
 
-## 9. Read a slogan critically
+## 10. Read a slogan critically
 
 Richard Henry Pratt founded the Carlisle school in 1879. He said the goal was to “kill the Indian in him, and save the man.” He believed he was helping.
 
@@ -83,7 +93,19 @@ Students lost contact with their families. Many became sick, and some died at sc
 
 **Separate the goal from the result. What did Pratt claim to save? What did he try to destroy?**
 
-## 10. What was the main purpose of the Dawes Act?
+## 11. Read the source. A treaty promises land
+
+“. . . set apart for the absolute and undisturbed use and occupation of the Indians herein named . . . and the United States now solemnly agrees that no persons, except those herein designated . . . shall ever be permitted to pass over, settle upon, or reside in the territory.”
+
+Fort Laramie Treaty with the Sioux and Arapaho, 1868
+
+- 1. Which words make the promise sound permanent?
+- 2. Gold was found in the Black Hills in 1874. Predict the result.
+- 3. How did the Dawes Act change shared land like this?
+
+**Compare the promise with what happened. What does the difference show about federal policy?**
+
+## 12. What was the main purpose of the Dawes Act?
 
 Supporters of the Dawes Act said owning private farms would “civilize” Native Americans. Which conclusion follows best from that claim?
 
@@ -94,7 +116,7 @@ Supporters of the Dawes Act said owning private farms would “civilize” Nativ
 
 **Choose one. Which word in the quotation shows the writers’ point of view?**
 
-## 11. How did steel build modern America?
+## 13. How did steel build modern America?
 
 Dawes review. B names both land and culture. While farms spread west, mills like this one changed cities in the East and Midwest.
 
@@ -102,7 +124,7 @@ Dawes review. B names both land and culture. While farms spread west, mills like
 
 Image: A long row of smokestacks rises above a steel mill. A locomotive and workers stand in front. Credit: Homestead Steel Works, Pennsylvania, about 1907. Library of Congress.
 
-## 12. One invention, many effects
+## 14. One invention, many effects
 
 The Bessemer process made strong steel quickly and cheaply. Railroads bought steel rails that lasted longer. Cheaper rail travel created a national market, so a factory in Ohio could sell in Texas.
 
@@ -110,7 +132,7 @@ Steel frames also let builders put up skyscrapers. Electric light allowed longer
 
 **Build a chain. Cheap steel leads to better railroads, which leads to what for farmers or shoppers?**
 
-## 13. Was Carnegie a hero or a robber baron?
+## 15. Was Carnegie a hero or a robber baron?
 
 **Captain of industry**
 
@@ -122,7 +144,7 @@ He controlled mines, ships and mills to beat competitors. His workers faced long
 
 **Both columns are true. Which facts would a steelworker choose? Which would a library visitor choose?**
 
-## 14. From laissez-faire to regulation
+## 16. From laissez-faire to regulation
 
 Many leaders believed in laissez-faire. They thought business grew best when government stayed out. Railroads and trusts then used their power to raise prices and block competitors.
 
@@ -130,7 +152,17 @@ Congress began to respond. The Interstate Commerce Act (1887) said railroad rate
 
 **A senator in 1885 says the market will correct itself. Is that laissez-faire or regulation? How do you know?**
 
-## 15. Explain an economic effect of steel
+## 17. Read the cartoon. Who runs the Senate?
+
+Image: Giant men with bodies shaped like money bags labeled as trusts stand behind small senators at their desks. A door marked People’s Entrance is closed. Credit: “The Bosses of the Senate,” Joseph Keppler, Puck, 1889. Library of Congress.
+
+- 1. What are the giant figures? How do you know?
+- 2. Which entrance is closed?
+- 3. What is the artist’s opinion of big business?
+
+**The Sherman Antitrust Act passed one year later. What fear in this cartoon did it answer?**
+
+## 18. Explain an economic effect of steel
 
 A question asks for one way cheaper steel changed the economy. Which answer explains the effect fully?
 
@@ -141,7 +173,7 @@ A question asks for one way cheaper steel changed the economy. Which answer expl
 
 **Choose one. Then write a second effect that uses the word because.**
 
-## 16. Why did workers organize?
+## 19. Why did workers organize?
 
 Steel review. A shows a cause and an effect. The same growth depended on workers like this child. How does her height compare with the machine?
 
@@ -149,7 +181,7 @@ Steel review. A shows a cause and an effect. The same growth depended on workers
 
 Image: A small girl stands beside a long row of spinning machines in a cotton mill. Credit: Sadie Pfeifer, Lancaster, South Carolina, 1908. Lewis Hine, Library of Congress.
 
-## 17. Work in the new factories
+## 20. Work in the new factories
 
 Many people worked ten to twelve hours a day, six days a week. Injured workers rarely received help. Families often needed wages from children, and women earned less than men for similar work.
 
@@ -157,7 +189,7 @@ One worker who complained could be replaced. Unions used collective bargaining, 
 
 **Why does a threat to stop work mean more when a thousand people make it together?**
 
-## 18. Two strikes, one pattern
+## 21. Two strikes, one pattern
 
 **Homestead, 1892**
 
@@ -169,7 +201,7 @@ A railcar company cut wages but not rents in its company town. Eugene V. Debs le
 
 **In both strikes, which side did the government help? What might workers conclude from that?**
 
-## 19. Whose account can you trust?
+## 22. Whose account can you trust?
 
 A newspaper owned by a friend of the company writes that strikers “attacked peaceful guards.” A striker writes that guards “fired on families without warning.” Each writer has a reason to shape the story.
 
@@ -177,7 +209,19 @@ A careful reader asks who wrote it, when and why. Then the reader looks for inde
 
 **Which facts could both sides agree on? Those facts are a good place to begin.**
 
-## 20. Which source adds the most reliable evidence?
+## 23. Read the source. A platform describes workers
+
+“The urban workmen are denied the right to organize for self-protection, imported pauperized labor beats down their wages, a hireling standing army, unrecognized by our laws, is established to shoot them down.”
+
+Omaha Platform of the People’s Party, July 1892
+
+- 1. What three complaints do you find?
+- 2. Which words show strong feeling?
+- 3. What does the writer think of immigrant workers?
+
+**The Homestead Strike was happening that same week. How might that explain the language?**
+
+## 24. Which source adds the most reliable evidence?
 
 You want to know how many people were injured in a strike. Which source would help most?
 
@@ -188,7 +232,7 @@ You want to know how many people were injured in a strike. Which source would he
 
 **Choose one. What question could one of the other sources answer better?**
 
-## 21. Who built the industrial city?
+## 25. Who built the industrial city?
 
 Strike review. B gives independent evidence. Millions of people crowded into cities for factory jobs. How many signs of crowding can you find here?
 
@@ -196,7 +240,7 @@ Strike review. B gives independent evidence. Millions of people crowded into cit
 
 Image: Men look out from doorways and stairs in a narrow New York alley hung with laundry. Credit: Bandits’ Roost, Mulberry Street, New York, 1888. Jacob Riis.
 
-## 22. Two streams into the city
+## 26. Two streams into the city
 
 **Immigration from abroad**
 
@@ -208,7 +252,7 @@ Machines reduced the need for farmworkers. Falling crop prices left families in 
 
 **Immigration crosses a national border. Which stream was immigration? What did both groups want?**
 
-## 23. Crowding and exclusion
+## 27. Crowding and exclusion
 
 Families squeezed into tenements with little light or clean water. Factory waste and sewage polluted rivers, and disease spread. Settlement houses offered English classes and child care, often teaching American customs. This process was called Americanization.
 
@@ -216,7 +260,7 @@ Some Americans blamed newcomers for low wages. The Chinese Exclusion Act (1882) 
 
 **Employers recruited Chinese workers to build railroads. Why would Congress later shut them out?**
 
-## 24. How does a person become a citizen?
+## 28. How does a person become a citizen?
 
 Eligibility comes first. Today, most applicants must be at least 18, hold a green card for five years and show good character. A person married to a citizen may qualify sooner.
 
@@ -224,7 +268,19 @@ Then come the steps. The applicant files a form, attends an interview and passes
 
 **Sort these. Living here five years, taking the oath, being 18, passing a civics test. Which are eligibility? Which are steps?**
 
-## 25. Which effect did rapid urban growth cause?
+## 29. Read the source. Congress closes a door
+
+“In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities.”
+
+Chinese Exclusion Act, 1882
+
+- 1. What reason does the law give?
+- 2. What evidence does it offer?
+- 3. Which workers might have wanted this law?
+
+**The law calls this an “opinion.” Why does that word matter?**
+
+## 30. Which effect did rapid urban growth cause?
 
 Between 1870 and 1900, New York and Chicago each gained more than a million people. Which problem was the most direct result?
 
@@ -235,7 +291,7 @@ Between 1870 and 1900, New York and Chicago each gained more than a million peop
 
 **Choose one. Who might step in to solve the problem if the city government did not?**
 
-## 26. Who really ran the city?
+## 31. Who really ran the city?
 
 Urban growth review. B names the direct result. City bosses offered help that governments did not. In this cartoon, what does the artist suggest about who controls the count of votes?
 
@@ -243,7 +299,7 @@ Urban growth review. B names the direct result. City bosses offered help that go
 
 Image: In a cartoon, Boss Tweed leans on a box marked “In counting there is strength.” A ballot jar stands behind him. Credit: “That’s What’s the Matter,” 1871. Thomas Nast, Harper’s Weekly.
 
-## 27. Why did people support machines?
+## 32. Why did people support machines?
 
 A political machine was an organization that controlled votes in a city. Its leaders met immigrants at the docks and helped them find housing, jobs and coal for winter. In return, they expected votes.
 
@@ -251,7 +307,7 @@ Machines also stole public money. In New York, William “Boss” Tweed and his 
 
 **A new immigrant gets a job from the machine and votes for its candidate. Is this help, corruption or both?**
 
-## 28. Two ways to fill a government job
+## 33. Two ways to fill a government job
 
 **Patronage**
 
@@ -263,7 +319,7 @@ Applicants take an exam. The best qualified people are hired. Workers cannot be 
 
 **You need a clerk to test the city’s drinking water. Which system would you trust?**
 
-## 29. A murder led to reform
+## 34. A murder led to reform
 
 In 1881, a man who believed he deserved a government job shot President James Garfield. The president died that September. The public demanded change.
 
@@ -271,7 +327,19 @@ The Pendleton Civil Service Act (1883) required exams for some federal jobs and 
 
 **Trace the cause and effect. Patronage, assassination, public anger, new law. Which link is strongest?**
 
-## 30. Why did immigrants often back political machines?
+## 35. Read the source. A machine leader explains himself
+
+“There’s an honest graft, and I’m an example of how it works. . . . I seen my opportunities and I took ’em.”
+
+George Washington Plunkitt, New York politician, 1905
+
+- 1. “Graft” means gaining money through political power. What does he mean by “honest”?
+- 2. Does he sound proud or ashamed?
+- 3. How would a reformer answer him?
+
+**Which would limit Plunkitt more, a merit system or an angry newspaper story? Explain.**
+
+## 36. Why did immigrants often back political machines?
 
 Reformers were surprised that many immigrants voted for corrupt bosses. Which reason best explains their choice?
 
@@ -282,7 +350,7 @@ Reformers were surprised that many immigrants voted for corrupt bosses. Which re
 
 **Choose one. What service could a reformer offer to win these voters honestly?**
 
-## 31. Why were farmers angry?
+## 37. Why were farmers angry?
 
 Machine review. D explains the exchange. Farmers had a different problem. They grew more food than ever, yet many sank into debt.
 
@@ -290,7 +358,7 @@ Machine review. D explains the exchange. Farmers had a different problem. They g
 
 Image: A colorful campaign poster shows William Jennings Bryan, his family and the words of a famous speech. Credit: William Jennings Bryan campaigns for president, October 1896. Library of Congress.
 
-## 32. A squeeze from both sides
+## 38. A squeeze from both sides
 
 Railroads opened distant markets for cattle and grain. New machines raised production, so crop prices fell. Farmers had borrowed money for land and equipment, and those payments did not shrink.
 
@@ -298,7 +366,7 @@ Railroads also charged high rates where farmers had no other way to ship. Farmer
 
 **Corn sells for less each year, but the loan payment stays the same. How many more bushels must you sell?**
 
-## 33. Why did Bryan want more money in use?
+## 39. Why did Bryan want more money in use?
 
 The gold standard limited the money supply. Populists wanted to coin silver too. More money in circulation would raise prices, a change called inflation. Farmers would earn more for each bushel, so debts would be easier to repay.
 
@@ -306,7 +374,7 @@ Bankers disagreed. They did not want to be repaid in dollars worth less. Bryan w
 
 **Inflation usually sounds bad. Why did farmers in debt want it?**
 
-## 34. Loss in 1896, influence later
+## 40. Loss in 1896, influence later
 
 **What Populists demanded**
 
@@ -318,7 +386,19 @@ The party faded after 1896. Major parties adopted some of its ideas. The 16th an
 
 **How can a third party lose elections and still change the country?**
 
-## 35. Who gained from the Gilded Age?
+## 41. Read the source. Bryan speaks for farmers
+
+“You shall not press down upon the brow of labor this crown of thorns, you shall not crucify mankind upon a cross of gold.”
+
+William Jennings Bryan, Democratic National Convention, July 1896
+
+- 1. What does “gold” stand for?
+- 2. Who is being harmed, according to Bryan?
+- 3. Why would he choose religious images?
+
+**Restate Bryan’s point as a plain economic argument.**
+
+## 42. Who gained from the Gilded Age?
 
 Industry created wealth, cities and new products. It also left workers, farmers, immigrants and Native nations with serious losses. Each group organized in a different way to be heard.
 

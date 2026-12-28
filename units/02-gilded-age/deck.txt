@@ -21,6 +21,12 @@ The land was flat and open, with few trees and little rain. Railroads made suppl
 ## The Klondike, 1896–99
 Gold drew about 100,000 people toward Canada’s Yukon by way of Alaska. Steep mountain passes, bitter cold and few supply routes stopped most of them.
 > These were two very different journeys. Which physical feature made the biggest difference?
+* source | Read the image. What story does it tell?
+img: american-progress.jpg | A woman in white floats west over the Plains with a schoolbook and telegraph wire. Settlers, trains and wagons follow her. Native people and bison move away into darkness. | American Progress, print after John Gast, 1873. Library of Congress. | https://www.loc.gov/item/97507547/ | No known restrictions on publication
+- What moves with the woman? What moves away from her?
+- Where is the picture bright? Where is it dark?
+- Whose view of expansion is missing?
+> What did the artist want buyers to feel about westward expansion?
 * choice | Which policy best explains the change?
 Between 1870 and 1890, the number of farms in Kansas and Nebraska grew sharply. Which cause best explains the growth?
 - Congress banned immigration from Europe.
@@ -48,6 +54,12 @@ Children were taken from home, often by force or pressure. Schools cut their hai
 Richard Henry Pratt founded the Carlisle school in 1879. He said the goal was to “kill the Indian in him, and save the man.” He believed he was helping.
 Students lost contact with their families. Many became sick, and some died at school. Others used their English later to defend tribal rights in court and in Congress.
 > Separate the goal from the result. What did Pratt claim to save? What did he try to destroy?
+* source | Read the source. A treaty promises land
+src: “. . . set apart for the absolute and undisturbed use and occupation of the Indians herein named . . . and the United States now solemnly agrees that no persons, except those herein designated . . . shall ever be permitted to pass over, settle upon, or reside in the territory.” || Fort Laramie Treaty with the Sioux and Arapaho, 1868
+- Which words make the promise sound permanent?
+- Gold was found in the Black Hills in 1874. Predict the result.
+- How did the Dawes Act change shared land like this?
+> Compare the promise with what happened. What does the difference show about federal policy?
 * choice | What was the main purpose of the Dawes Act?
 Supporters of the Dawes Act said owning private farms would “civilize” Native Americans. Which conclusion follows best from that claim?
 - They wanted to protect tribal governments.
@@ -75,6 +87,12 @@ He controlled mines, ships and mills to beat competitors. His workers faced long
 Many leaders believed in laissez-faire. They thought business grew best when government stayed out. Railroads and trusts then used their power to raise prices and block competitors.
 Congress began to respond. The Interstate Commerce Act (1887) said railroad rates must be reasonable. The Sherman Antitrust Act (1890) banned combinations that limited trade. Enforcement was weak at first.
 > A senator in 1885 says the market will correct itself. Is that laissez-faire or regulation? How do you know?
+* source | Read the cartoon. Who runs the Senate?
+img: bosses-senate.jpg | Giant men with bodies shaped like money bags labeled as trusts stand behind small senators at their desks. A door marked People’s Entrance is closed. | “The Bosses of the Senate,” Joseph Keppler, Puck, 1889. Library of Congress. | https://www.loc.gov/item/2002718861/ | No known restrictions on publication
+- What are the giant figures? How do you know?
+- Which entrance is closed?
+- What is the artist’s opinion of big business?
+> The Sherman Antitrust Act passed one year later. What fear in this cartoon did it answer?
 * choice | Explain an economic effect of steel
 A question asks for one way cheaper steel changed the economy. Which answer explains the effect fully?
 - Cheaper steel rails extended railroads, so farmers and factories could sell to distant markets.
@@ -102,6 +120,12 @@ A railcar company cut wages but not rents in its company town. Eugene V. Debs le
 A newspaper owned by a friend of the company writes that strikers “attacked peaceful guards.” A striker writes that guards “fired on families without warning.” Each writer has a reason to shape the story.
 A careful reader asks who wrote it, when and why. Then the reader looks for independent evidence, such as medical records, photographs or a report from someone with no stake in the outcome.
 > Which facts could both sides agree on? Those facts are a good place to begin.
+* source | Read the source. A platform describes workers
+src: “The urban workmen are denied the right to organize for self-protection, imported pauperized labor beats down their wages, a hireling standing army, unrecognized by our laws, is established to shoot them down.” || Omaha Platform of the People’s Party, July 1892
+- What three complaints do you find?
+- Which words show strong feeling?
+- What does the writer think of immigrant workers?
+> The Homestead Strike was happening that same week. How might that explain the language?
 * choice | Which source adds the most reliable evidence?
 You want to know how many people were injured in a strike. Which source would help most?
 - A cartoon that mocks the strikers
@@ -129,6 +153,12 @@ Some Americans blamed newcomers for low wages. The Chinese Exclusion Act (1882) 
 Eligibility comes first. Today, most applicants must be at least 18, hold a green card for five years and show good character. A person married to a citizen may qualify sooner.
 Then come the steps. The applicant files a form, attends an interview and passes tests in English and civics. The final step is an oath of allegiance at a ceremony.
 > Sort these. Living here five years, taking the oath, being 18, passing a civics test. Which are eligibility? Which are steps?
+* source | Read the source. Congress closes a door
+src: “In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities.” || Chinese Exclusion Act, 1882
+- What reason does the law give?
+- What evidence does it offer?
+- Which workers might have wanted this law?
+> The law calls this an “opinion.” Why does that word matter?
 * choice | Which effect did rapid urban growth cause?
 Between 1870 and 1900, New York and Chicago each gained more than a million people. Which problem was the most direct result?
 - Farmland became more crowded than cities.
@@ -156,6 +186,12 @@ Applicants take an exam. The best qualified people are hired. Workers cannot be 
 In 1881, a man who believed he deserved a government job shot President James Garfield. The president died that September. The public demanded change.
 The Pendleton Civil Service Act (1883) required exams for some federal jobs and created a commission to oversee them. It covered about 10 percent of jobs at first and grew over time.
 > Trace the cause and effect. Patronage, assassination, public anger, new law. Which link is strongest?
+* source | Read the source. A machine leader explains himself
+src: “There’s an honest graft, and I’m an example of how it works. . . . I seen my opportunities and I took ’em.” || George Washington Plunkitt, New York politician, 1905
+- “Graft” means gaining money through political power. What does he mean by “honest”?
+- Does he sound proud or ashamed?
+- How would a reformer answer him?
+> Which would limit Plunkitt more, a merit system or an angry newspaper story? Explain.
 * choice | Why did immigrants often back political machines?
 Reformers were surprised that many immigrants voted for corrupt bosses. Which reason best explains their choice?
 - Machines supported a ban on immigration.
@@ -183,6 +219,12 @@ The People’s Party platform of 1892 called for an income tax based on ability 
 ## What happened later
 The party faded after 1896. Major parties adopted some of its ideas. The 16th and 17th Amendments in 1913 brought an income tax and direct election of senators.
 > How can a third party lose elections and still change the country?
+* source | Read the source. Bryan speaks for farmers
+src: “You shall not press down upon the brow of labor this crown of thorns, you shall not crucify mankind upon a cross of gold.” || William Jennings Bryan, Democratic National Convention, July 1896
+- What does “gold” stand for?
+- Who is being harmed, according to Bryan?
+- Why would he choose religious images?
+> Restate Bryan’s point as a plain economic argument.
 * close | Who gained from the Gilded Age?
 Industry created wealth, cities and new products. It also left workers, farmers, immigrants and Native nations with serious losses. Each group organized in a different way to be heard.
 Partner task, 3 minutes. Partner A lists two gains. Partner B lists two costs. Together, name one person who experienced both.

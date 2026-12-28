@@ -1,43 +1,52 @@
 @mc 16.B | Which action is an example of speculation in the 1920s?
 *Borrowing money to buy stock in hopes of a quick profit
-Keeping savings in a bank account
-Buying a tractor to plant more wheat
-Paying a monthly bill for a radio
-! Speculators take a risk because they expect prices to rise soon. Buying a radio on credit is consumer debt.
-@mc 16.C | What was one effect of Mexican repatriation in the 1930s?
-*Many U.S. citizens of Mexican descent were pressured to leave the country.
-Unemployment ended in the Southwest.
-Mexico joined the New Deal.
-Congress raised immigration quotas for Mexico.
-! Officials blamed one group for a job shortage with many causes. Many people who left had been born in the United States.
-@mc 16.D | Which criticism did conservatives make of the New Deal?
-*It gave the federal government too much power.
-It gave too little power to the president.
-It did not protect bank deposits.
-It cut federal spending too quickly.
-! Conservatives objected to cost and federal power. Critics such as Huey Long complained that the New Deal did too little.
-@mc 19.B | Why did many members of Congress oppose Roosevelt’s 1937 plan to add Supreme Court justices?
-*They believed it would weaken the Court’s independence.
-They believed the Court had too few cases.
-They wanted the states to choose all justices.
-They wanted Roosevelt to become a justice.
-! Adding friendly justices could let one branch control another, which would upset checks and balances.
+Borrowing money to buy a tractor and plant more wheat :: This is an investment in a farm. It carried risk but was not a bet on stock prices.
+Paying for a radio in monthly amounts for one year :: This is installment credit. The buyer uses the product.
+Putting savings in a bank account that pays interest :: Savers expected safety. They learned later that banks could also fail.
+! Speculators cared about a fast rise in price more than the real value of a company.
+@mc 16.C | A family of Mexican descent lives in Los Angeles in 1931. The children were born in California. Which problem would the family most likely face?
+*Officials might pressure them to leave the country even though the children are citizens.
+Officials might draft the parents to work in the Civilian Conservation Corps. :: The CCC began in 1933 for young men who volunteered.
+Officials might return them to Mexico under the National Origins Act. :: That law limited new immigrants from Europe and Asia. It did not set a quota for Mexico.
+Officials might offer them federal relief if they agreed to become citizens. :: The children already were citizens, and local leaders often tried to avoid paying relief.
+! During Mexican repatriation, many people were pushed out through threats and raids. A large share were U.S. citizens.
+@mc 16.D | Which statement best describes the disagreement shown in the table?
+cap: Two presidents on helping the unemployed
+row: President | Statement
+row: Herbert Hoover, 1931 | “I am opposed to any direct or indirect Government dole.”
+row: Franklin D. Roosevelt, 1933 | “Our greatest primary task is to put people to work. . . . It can be accomplished in part by direct recruiting by the Government itself.”
+*They disagreed about how much the federal government should do to help.
+They disagreed about whether unemployment was a serious problem. :: Both spoke about the problem. Hoover wanted charities and local governments to respond.
+They agreed that businesses should create jobs without help. :: Roosevelt called for “direct recruiting by the Government.”
+They agreed that states should pay for relief programs. :: Hoover preferred local help, but Roosevelt expanded the federal role.
+! A “dole” means money given directly to people. Roosevelt answered with federal job programs such as the CCC and the WPA.
+@mc 19.B | Roosevelt gave this reason for adding justices to the Supreme Court in 1937. Why did many members of Congress reject his plan?
+cap: The debate over the Supreme Court in 1937
+row: View | Reason
+row: President Roosevelt | The Court was blocking laws that the nation needed. New justices would help it keep up with its work.
+row: Senators who opposed him | A president who can add friendly justices can control the Court’s decisions.
+*They believed that the plan would weaken checks and balances.
+They believed that the Constitution fixed the number of justices at nine members. :: Congress sets the number by law, and it has changed. Opponents worried about independence.
+They believed that the Court should approve each New Deal law. :: Many opponents were Democrats who supported New Deal laws.
+They believed that Congress should decide court cases instead. :: They wanted to protect the Court, not take over its work.
+! Even some members of his own party feared giving the president control over another branch.
 @ms 16.E | Which two New Deal reforms still operate today? Choose two.
 *Insurance on bank deposits through the FDIC
 *Pensions through Social Security
-Jobs planting trees in the CCC
-Construction jobs in the WPA
-! The CCC and WPA gave temporary relief and ended in the 1940s. The FDIC and Social Security were meant to last.
+Work in parks and forests through the CCC :: Congress ended the CCC in 1942, though people still use the parks it built.
+Construction and arts jobs through the WPA :: The WPA ended in 1943, when war production created jobs.
+! Some programs gave short-term relief. Others made lasting changes to the economy.
 @drop 18.B | Social Security became law in 1935 when [1] passed the bill and [2] signed it.
-1: *Congress / the Supreme Court / the states
+1: *Congress / the Supreme Court / the cabinet
 2: *President Roosevelt / President Hoover / the chief justice
-! The program enlarged the federal role. The legislative branch still had to pass the law.
+! The new law showed the growing role of the federal government in daily life.
 @match 12.A | Match each part of the Dust Bowl to its role.
 Drought => A natural cause
 Plowing up grassland => A human cause
 Migration to California => An effect
-~ A New Deal bank reform
-! Dry weather and farming practices worked together. Families then left ruined farms.
-@scr 16.B | Explain one reason many banks failed during the early 1930s.
-model: Many people became afraid and withdrew their savings at the same time. Banks had lent out most of the money, so they could not pay everyone and had to close.
-! A complete answer explains how a cause led to failure. Loans that borrowers could not repay would also work.
+~ A New Deal response
+! Nature and people both played a part. The government responded by teaching farmers to protect the soil.
+@scr 16.B | President Roosevelt explained banking to the public on the radio. Use his point to explain why many banks failed.
+src: “When you deposit money in a bank the bank does not put the money into a safe deposit vault. It invests your money in many different forms of credit.” || President Franklin D. Roosevelt, Fireside Chat, March 12, 1933
+model: Banks lent out or invested most of the money that people deposited. When frightened customers all wanted their savings at once, the banks did not have enough cash, so they had to close.
+! A complete answer explains that the money was not sitting in the bank and connects this to bank runs.

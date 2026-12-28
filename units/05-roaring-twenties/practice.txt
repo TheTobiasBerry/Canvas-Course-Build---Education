@@ -1,43 +1,46 @@
 @mc 26.C | How did the moving assembly line help more families buy cars?
-*It cut production time, which lowered the price.
-It required workers to buy the cars they built.
-It replaced steel with cheaper wood.
-It allowed only wealthy buyers to order custom cars.
-! Higher productivity spread costs over more cars. Ford could lower the price and still make a profit.
-@mc 16.A | Andrew Mellon supported lower income tax rates in the 1920s. What did he expect to happen?
-*Business owners would invest more and create jobs.
-The government would hire more workers.
-Imports would replace American goods.
-Farm prices would be set by Congress.
-! Mellon believed tax cuts would leave more money to invest in production.
-@mc 25.C | Where did jazz begin?
-*In Black communities in New Orleans
-In theaters in Harlem
-On radio stations in Chicago
-In dance halls in Paris
-! Musicians carried jazz north during the Great Migration. Harlem helped make it famous, and radio helped spread it.
-@mc 6.A | Which belief best explains support for the National Origins Act of 1924?
-*Immigrants from northern and western Europe were more desirable than others.
-All immigrants should be welcomed equally.
-Native Americans should leave the United States.
-Factories needed many more workers from Asia.
-! The quotas used the 1890 population to limit southern and eastern Europeans. This reflects nativism.
+*It cut the time needed to build a car, which lowered the price.
+It cut the number of cars built, which raised their quality. :: Ford’s factories built far more cars, not fewer.
+It let each worker build a whole car, which required more skill. :: Each worker repeated one small task as the car moved past.
+It raised the price of cars, which allowed for higher wages. :: Ford raised wages in 1914 while the price of a Model T kept falling.
+! Faster production lowered the cost of each car. Lower prices brought more buyers.
+@mc 16.A | President Coolidge supported this policy in 1925. Which result did he and Treasury Secretary Andrew Mellon expect?
+src: “The policy that stands out with the greatest clearness is that of economy in public expenditure with reduction and reform of taxation.” || President Calvin Coolidge, Inaugural Address, March 1925
+*Businesses would invest the money they saved and create jobs.
+The government would use new taxes to hire unemployed workers. :: Direct government jobs came with the New Deal in the 1930s.
+Congress would raise tariffs to replace the lost tax money. :: Tariffs did rise in the 1920s, but this excerpt is about spending and income taxes.
+Prices would fall because Americans would have less money to spend. :: Lower taxes leave people with more money to spend.
+! “Economy” here means careful spending. The goal was to cut taxes and government costs so that business could grow.
+@mc 25.C | Which statement best explains how jazz grew during the 1920s?
+*It began in Black communities in New Orleans and spread through migration, records and radio.
+It began in Harlem theaters and moved south as performers returned home. :: Harlem was a famous center for jazz, but the music began earlier in New Orleans.
+It began in European concert halls and became popular through sheet music. :: Jazz grew from Black American music such as blues and ragtime.
+It began on national radio networks and led Black musicians to move north. :: Radio spread the music. The music came first, and jobs drew many people north.
+! The Great Migration and new technology carried jazz to Chicago, New York and the world.
+@mc 6.A | What does this cartoon show about U.S. immigration policy in 1921?
+img: only-way-to-handle-it.jpg | Cartoon from 1921. A huge crowd in Europe enters the wide end of a funnel. Uncle Sam holds a gate marked “3 percent” at the narrow end, so a few people come out onto land marked U.S.A. | “The Only Way to Handle It,” 1921. Library of Congress
+*The government used quotas to reduce the number of immigrants from Europe.
+The government closed the nation to all immigrants from Europe. :: A few people still pass through the gate. The law set limits.
+The government gave each European nation the same number of places. :: The 3 percent limit depended on how many people from each nation already lived here.
+The government asked Europe to send more workers for American factories. :: The funnel and gate hold people back.
+! Congress lowered the limit again in 1924. The new formula favored people from northern and western Europe.
 @ms 6.A | Which two statements describe women’s lives after the 19th Amendment? Choose two.
 *Women could vote in national elections but often earned less than men.
 *Some women campaigned for an Equal Rights Amendment.
-All women held the same jobs as men.
-Congress ended every law that treated women differently.
-! Voting was a major gain. The new campaign shows that activists still saw unequal treatment.
+State rules no longer kept Black women in the South from voting. :: Poll taxes, literacy tests and threats still kept many Black women from voting.
+Most married women held full-time jobs outside the home. :: The number grew, but most married women did not have paid jobs in the 1920s.
+! The vote was a major gain, but it did not end unequal treatment.
 @drop 6.B | In the Scopes Trial, a teacher was charged with teaching [1]. The case showed a conflict between modern science and [2] values.
-1: *evolution / communism / jazz
-2: *traditional religious / foreign military / consumer
-! The jury found Scopes guilty, but the national argument over science and religion continued.
+1: *evolution / communism / birth control
+2: *traditional religious / progressive / consumer
+! The 1925 trial in Tennessee drew national attention through newspapers and radio.
 @match 6.A | Match each 1920s event to its description.
 Palmer Raids => Arrests of suspected radicals, often without warrants
 Teapot Dome => Bribes for government oil leases
 Indian Citizenship Act => Citizenship for Native Americans born in the U.S.
-~ A treaty that ended World War I
-! The first involves fear, the second corruption and the third legal status. Citizenship did not guarantee access to the ballot in every state.
-@scr 6.A | Explain one effect of Prohibition on American society.
-model: Prohibition led to more organized crime. People still wanted alcohol, so gangsters made money by selling it illegally and used violence to control the business.
-! A complete answer explains why the effect happened. The words because and so can help.
+~ Limits on immigrants based on the census of 1890
+! The National Origins Act used the 1890 census. It is easy to confuse with the citizenship act, since both passed in 1924.
+@scr 6.A | Attorney General Palmer wrote this in 1920. Explain how fear affected the rights of immigrants during the First Red Scare.
+src: “Like a prairie-fire, the blaze of revolution was sweeping over every American institution of law and order a year ago.” || Attorney General A. Mitchell Palmer, “The Case Against the ‘Reds,’” 1920
+model: Palmer made people believe a revolution was coming. Government agents arrested thousands of immigrants, often without warrants, and some were deported because of their beliefs instead of crimes.
+! A complete answer connects the fear in the excerpt to an action that limited rights.

@@ -3,12 +3,18 @@ intro: Find out which eras you know well and where your points are going. Every 
 pair: Content gap | You did not know the person, law or event. Return to the concept map for that unit.
 pair: Source misread | You knew the topic but missed a clue in the quotation, map or table. Read the source line and date first.
 pair: Incomplete response | You gave an answer without explaining it. Add because and one specific fact.
-@mc 2.A | Which list places these eras in the correct order?
-*Gilded Age, Progressive Era, Roaring Twenties, Great Depression
-Progressive Era, Gilded Age, Great Depression, Roaring Twenties
-Gilded Age, Roaring Twenties, Progressive Era, Great Depression
-Roaring Twenties, Gilded Age, Progressive Era, Great Depression
-! The Gilded Age covers the late 1800s. Progressive reform followed, then the 1920s boom and the crash of 1929.
+@mc 2.A | Which list places these sources in the correct order from earliest to latest?
+cap: Four sources without dates
+row: Source | Clue
+row: Source 1 | A family in Oklahoma shovels dust out of its kitchen.
+row: Source 2 | A telegram describes gold found near the Klondike River.
+row: Source 3 | A shopper buys a radio with $5 down and $5 a month.
+row: Source 4 | A writer describes rats in a meatpacking plant.
+*Source 2, Source 4, Source 3, Source 1
+Source 4, Source 2, Source 1, Source 3 :: The gold rush came in the 1890s, before The Jungle in 1906.
+Source 2, Source 3, Source 4, Source 1 :: Installment buying of radios belongs to the 1920s, after the meatpacking reports.
+Source 4, Source 2, Source 3, Source 1 :: The last two are right. The Klondike gold rush began before The Jungle.
+! Klondike gold, 1896. The Jungle, 1906. Radios on credit, 1920s. Dust Bowl, 1930s.
 @match 2.B | Match each year to its turning point.
 1898 => The United States gained overseas territories
 1929 => The stock market crashed
@@ -16,12 +22,13 @@ Roaring Twenties, Gilded Age, Progressive Era, Great Depression
 1968 => Tet and two assassinations shook the nation
 ~ The Homestead Act opened public land
 ! The Homestead Act passed in 1862, before all four of these years.
-@mc 28.A | A letter from 1936 describes dirt covering the kitchen table each morning. Which era does the source come from?
-*Great Depression
-Progressive Era
-World War I
-Cold War
-! The date and the dust point to the Dust Bowl on the southern Plains.
+@mc 28.A | A student wants to learn how the public reacted to New Deal programs. What is the main limit of this source?
+src: “The President’s program put our neighbors back to work and restored hope to our town. Vote on Tuesday to keep it.” || Sample campaign letter by a local party leader, October 1936 (written for this lesson)
+*The writer had a reason to praise the program during an election.
+The writer lived too long after the event to remember it well. :: The letter is dated during the New Deal, so distance in time is not the problem.
+The writer described a program that did not begin until World War II. :: Relief for the unemployed began in 1933.
+The writer used numbers that disagree with government records. :: The letter gives no numbers to check.
+! Check who wrote a source, when and why. A biased source is still useful, but it needs to be compared with others.
 @scr 2.B | Choose one turning point from this course and explain one way it changed the United States.
 model: The attack on Pearl Harbor in 1941 brought the United States into World War II. Factories switched to war production, which ended mass unemployment.
 ! Name the event, then explain a change that followed from it.
@@ -35,24 +42,26 @@ pair: Antitrust | Laws that stop companies from destroying competition.
 pair: Individualism | A belief in relying on yourself.
 pair: Populism | A belief in political participation by ordinary people.
 @mc 26.A | Which statement explains an effect of cheap steel instead of only describing it?
-*Cheap steel let railroads lay more track, so farmers reached distant buyers.
-Cheap steel was produced by the Bessemer process.
-Cheap steel was a major product of Pittsburgh.
-Cheap steel was used during the late 1800s.
-! An effect tells what changed because of something else. The word so signals the link.
+*Cheap steel let railroads lay more track, so farmers could reach distant buyers.
+Cheap steel came from the Bessemer process, which blew air through melted iron. :: This tells how it was made. It is a cause, not an effect.
+Cheap steel became a major product of Pittsburgh in the late 1800s. :: This tells where and when, but not what changed.
+Cheap steel replaced iron because it was stronger and lasted longer. :: This tells why people chose steel. It does not give a result for the nation.
+! An effect tells what changed because of something else. The word “so” signals the link.
 @drop 19.B | When Congress overrides a veto, the [1] branch limits the [2] branch.
 1: *legislative / judicial / executive
 2: *executive / judicial / legislative
 ! A veto belongs to the president. The override belongs to Congress.
-@mc 5.A | Which reform gave voters power to remove an elected official before the end of a term?
-*Recall
-Initiative
-Referendum
-Merit system
-! An initiative proposes a law, and a referendum decides on one.
-@scr 26.A | Explain two different effects of steel production on the United States in the late 1800s.
-model: Steel rails made railroads stronger, so goods could reach national markets. Steel frames held up taller buildings, so cities could grow upward as more people arrived.
-! The two effects must be different. Growth of trade and growth of cities count as two.
+@mc 13.B | What point does this cartoon make about political machines?
+img: tammany-ring.jpg | Cartoon from 1871. Boss Tweed and other New York officials and contractors stand in a circle. Each man points to the man next to him. The caption asks, “Who stole the people’s money?” and answers, “’Twas him.” | “Who Stole the People’s Money?” by Thomas Nast, Harper’s Weekly, August 1871. Library of Congress
+*Leaders and contractors shared the blame for corruption, but none would admit it.
+Leaders and contractors worked together to find the person who stole the money. :: The men stand in a ring and blame one another. The artist is accusing them.
+Leaders refused to give city jobs to immigrants. :: Machines often gave jobs in return for votes. The question in the caption is about stolen money.
+Leaders tried to stop newspapers from printing false stories about them. :: The picture shows guilt, not false reports.
+! Boss Tweed led Tammany Hall. Nast’s cartoons helped turn the public against him.
+@scr 5.B | Explain how a muckraker could help cause a new law. Use the excerpt or another example.
+src: “The meat would be shoveled into carts, and the man who did the shoveling would not trouble to lift out a rat even when he saw one.” || Upton Sinclair, The Jungle, 1906
+model: Sinclair showed that meat plants were filthy. Readers were disgusted and wrote to leaders, so Congress passed the Meat Inspection Act and the Pure Food and Drug Act in 1906.
+! Show each step: the report, the public reaction and the law.
 
 = 3 | Imperialism and World War I | 4
 intro: Canal and naval questions were among the hardest on recent state tests. Use geography to explain power, trade and construction problems.
@@ -62,25 +71,30 @@ pair: Causes of war in 1914 | Alliances, militarism, empire and nationalism in E
 pair: Causes of U.S. entry in 1917 | Submarine attacks and the Zimmermann Telegram.
 pair: Big Stick | Threat of military force.
 pair: Dollar Diplomacy | Influence through investment.
-@mc 12.A | Why was controlling mosquitoes important to finishing the Panama Canal?
-*Mosquitoes spread diseases that killed and weakened workers.
-Mosquitoes destroyed the steel locks.
-Mosquitoes blocked ships from entering the harbor.
-Mosquitoes ruined crops needed for trade.
-! Yellow fever and malaria had helped defeat the earlier French effort.
+@mc 12.A | How did geography make both sides of this trade-off important in Panama?
+cap: Two plans for the Panama Canal
+row: Plan | Advantage | Problem
+row: Dig a channel at sea level | Ships could sail straight through | Workers would have to cut through mountains
+row: Build locks and a lake | Ships could be lifted over high ground | Ships would have to wait at each lock
+*High land in the center made digging down to sea level slow and dangerous.
+A dry climate left too little water to fill a channel or a lake. :: Panama is rainy. Heavy rain caused landslides and filled the lake behind the dam.
+A long distance between the oceans made both plans too costly to finish. :: Panama is narrow, which is why builders chose it. The lock canal opened in 1914.
+Frozen ground in winter stopped work for several months each year. :: Panama is near the equator and stays warm.
+! Engineers chose locks. Landslides still slowed the digging through the mountains.
 @ms 4.A | Which two benefits did the Panama Canal give the United States? Choose two.
 *Lower shipping costs between the coasts
 *Faster movement of warships between oceans
-Control of trade in Europe
-An end to the need for overseas bases
+An end to the need for naval bases overseas :: The canal made distant bases more useful.
+Friendly relations with Colombia :: Colombia was angry because the United States supported Panama’s revolt.
 ! One benefit is economic and the other is military.
 @drop 15.D | During World War I, the military draft and lower [1] created a labor shortage. Many Black southerners moved [2] to fill factory jobs.
 1: *immigration / production / wages
-2: *north / to Europe / to Panama
+2: *north / west to the Great Plains / to Europe
 ! The shortage opened jobs, and segregation and violence pushed people to leave the South.
-@scr 4.A | Explain one reason Alfred Thayer Mahan’s ideas encouraged the United States to gain territory in the Pacific.
-model: Mahan said a strong navy needed bases where ships could refuel. Islands such as Hawaii gave the navy harbors that helped protect trade with Asia.
-! Link the idea to a real place or action.
+@scr 4.A | Explain how the reasoning in this speech encouraged the United States to gain territory in the Pacific.
+src: “In the islands of the East, even to the gates of Asia, coaling stations are to be ours at the very least.” || Albert J. Beveridge, “The March of the Flag,” September 1898
+model: Ships needed coal, so a navy that protected trade with Asia needed stops along the way. Islands such as Hawaii, Guam and the Philippines gave the navy harbors where ships could refuel.
+! Link the idea to a real place. Alfred Thayer Mahan made the same argument.
 
 = 4 | The 1920s and the New Deal | 5,6
 intro: Students often mix up causes of the Depression, effects of Prohibition and federal responses. Sort each fact before you answer.
@@ -90,18 +104,19 @@ pair: Relief | Help right away, such as CCC jobs.
 pair: Reform | Rules meant to prevent another crisis, such as the FDIC.
 pair: Hoover | Local and voluntary aid first.
 pair: Roosevelt | Direct federal programs.
-@mc 16.A | Which idea best describes Andrew Mellon’s tax policy?
-*Lower taxes encourage investment that creates jobs.
-Higher taxes on business pay for relief.
-Tariffs should replace all income taxes.
-Everyone should pay the same dollar amount.
-! Mellon expected business growth to spread benefits through the economy.
-@mc 19.B | Congress refused to add justices to the Supreme Court in 1937. Which principle were many members defending?
-*Independence of the judicial branch
-Freedom of the press
-Universal voting rights
-States’ power over trade
-! Critics said the plan would let the president control the Court.
+@mc 16.A | How would Andrew Mellon most likely answer someone who said that tax cuts for the wealthy would not help workers?
+*“Investors will build businesses, and those businesses will hire workers.”
+“Workers will receive the money through government relief checks.” :: Mellon wanted private growth, not federal relief.
+“Workers will benefit because the government will set a minimum wage.” :: A national minimum wage came with the New Deal in 1938.
+“Investors will pay higher tariffs, which will replace the lost taxes.” :: Buyers of imported goods pay most of the cost of tariffs. This was not his argument for workers.
+! Supporters expected growth to reach workers. Critics said that most of the gains stayed with the rich.
+@mc 16.D | How would President Hoover and President Roosevelt most likely have disagreed about the idea in this excerpt?
+src: “Our people are providing against distress from unemployment in true American fashion by a magnificent response to public appeal and by action of the local governments.” || President Herbert Hoover, message to Congress, December 1931
+*Hoover thought local help was enough, and Roosevelt wanted direct federal action.
+Hoover thought federal jobs were best, and Roosevelt preferred private charity. :: This reverses their positions.
+Hoover thought unemployment was over, and Roosevelt thought it had just begun. :: Hoover admitted that there was “distress.” The debate was about who should help.
+Hoover wanted the states to print money, and Roosevelt wanted banks to do it. :: The excerpt is about help for the unemployed, not about printing money.
+! Look for who is doing the helping. Hoover names the people and local governments.
 @match 16.E | Match each New Deal program to its purpose.
 FDIC => Protect bank deposits
 SEC => Set rules for the stock market
@@ -120,23 +135,29 @@ pair: HUAC | A House committee that investigated suspected communists.
 pair: McCarthy | A senator whose accusations led to his censure.
 pair: Gulf of Tonkin Resolution | Expanded presidential power in 1964.
 pair: War Powers Resolution | Limited presidential power in 1973.
-@mc 8.C | Why did China’s entry into the Korean War matter?
-*It pushed UN forces back and helped produce a stalemate.
-It ended the war within a week.
-It forced North Korea to surrender.
-It led the United States to leave South Korea.
-! Chinese troops entered after UN forces moved close to the Chinese border.
-@mc 7.A | Which action is an example of militarism in the 1930s?
-*Japan’s military leaders invaded China.
-Congress passed the Neutrality Acts.
-Britain accepted Lend-Lease aid.
-The United Nations wrote its charter.
-! Militarism puts military power at the center of national goals.
+@mc 8.C | President Truman gave this reason for defending South Korea. Which idea does he use?
+src: “If we let the Republic of Korea go under, some other country would be next, and then another.” || President Harry S. Truman, farewell address, January 1953
+*Domino theory
+Détente :: This means easing tension, as Nixon did with China and the Soviet Union.
+Isolationism :: This means staying out of conflicts overseas. Truman argues for taking part.
+Mutually assured destruction :: This refers to nuclear weapons that keep both sides from attacking.
+! Truman describes one country falling after another. The same idea later shaped decisions about Vietnam.
+@mc 7.A | How were events of the 1930s and the Cold War connected in the minds of American leaders?
+*Leaders believed that failing to stop aggression early would lead to a larger war.
+Leaders believed that neutrality had kept the nation safe from attack. :: Pearl Harbor ended support for neutrality.
+Leaders believed that the League of Nations had stopped dictators without war. :: The League failed to stop Japan, Italy and Germany.
+Leaders believed that defeated nations should pay for the damage they caused. :: That idea guided the Treaty of Versailles. After 1945, the United States helped its former enemies recover.
+! Memories of Hitler shaped containment. Leaders used this lesson to explain action in Korea and Vietnam.
 @drop 8.E | Nixon’s policy of [1] shifted fighting to South Vietnamese troops. In [2], North Vietnamese forces captured Saigon.
 1: *Vietnamization / détente / containment
-2: *1975 / 1968 / 1964
-! U.S. withdrawal and the fall of Saigon were separate events.
-@scr 8.C | Compare the outcomes of the Korean War and the Vietnam War.
+2: *1975 / 1973 / 1968
+! U.S. withdrawal in 1973 and the fall of Saigon in 1975 were separate events.
+@scr 8.C | Use the table to compare the outcomes of the Korean War and the Vietnam War.
+cap: Two wars of the Cold War
+row: Question | Korea | Vietnam
+row: What was the U.S. goal? | Protect South Korea from communist control | Protect South Vietnam from communist control
+row: How did U.S. fighting end? | Armistice in 1953 | Peace agreement and withdrawal in 1973
+row: What happened to the South? | It remained independent | It fell to North Vietnam in 1975
 model: Both wars were meant to contain communism. South Korea remained independent after the armistice, but South Vietnam fell to communist forces in 1975.
 ! A comparison must mention both wars.
 
@@ -148,27 +169,29 @@ pair: Voting Rights Act of 1965 | Literacy tests and federal oversight of voting
 pair: Medicare | Health insurance mainly for people 65 and older.
 pair: Medicaid | Health coverage for many people with low incomes.
 pair: Executive Order 9981 | Integration of the armed forces.
-@mc 17.D | Which program was designed to prepare young children from low-income families for school?
-*Head Start
-Medicare
-Job Corps
-GI Bill
-! Job Corps trained young adults for work.
-@mc 9.H | Why did George Wallace stand in a doorway at the University of Alabama in 1963?
-*To block the integration of the school
-To support a federal court order
-To open a new Head Start program
-To register students to vote
-! Wallace used his office to resist desegregation and stepped aside after federal action.
+@mc 17.D | Which conclusion does the chart best support?
+img: poverty-1959-1973.png | Bar chart. The share of Americans in poverty was 22.4 percent in 1959, 19.0 percent in 1964, 12.1 percent in 1969 and 11.1 percent in 1973. | Share of Americans living below the poverty line
+*The largest drop came in the years when Great Society programs began.
+The Great Society ended poverty by the early 1970s. :: More than one person in ten was still poor in 1973.
+Poverty began to fall when Johnson became president. :: The rate had already dropped between 1959 and 1964.
+Poverty fell because Medicare paid wages to older workers. :: Medicare pays medical bills. The chart does not show the effect of one program.
+! The rate fell 6.9 points between 1964 and 1969. A strong economy also helped.
+@mc 9.H | George Wallace stood in a doorway at the University of Alabama in 1963. How was his action similar to the action of Orval Faubus in Little Rock in 1957?
+*Both used the office of governor to resist federal orders to integrate schools.
+Both used the state legislature to repeal the 14th Amendment. :: A state cannot repeal a constitutional amendment.
+Both asked the president to send troops to protect Black students. :: Presidents Eisenhower and Kennedy acted against the governors’ wishes.
+Both closed their states’ public universities to all students. :: Both schools stayed open that fall. The governors tried to keep Black students out.
+! In both cases, federal action opened the school. The conflict shows a limit on states’ rights.
 @match 20.A | Match each case to its result.
 Plessy v. Ferguson => Allowed “separate but equal”
 Brown v. Board of Education => Rejected segregation in public schools
 Hernandez v. Texas => Protected Mexican Americans from exclusion on juries
-~ Allowed illegally seized evidence in court
-! Each ruling interpreted the 14th Amendment’s promise of equal protection.
-@scr 9.B | Explain how state laws limited the rights promised by the 15th Amendment.
-model: Southern states charged poll taxes and gave unfair literacy tests. These rules did not mention race, but officials used them to stop Black citizens from voting.
-! Name a law or rule, then explain how it blocked the right.
+~ Blocked illegally seized evidence in state courts
+! These rulings interpreted the 14th Amendment’s promise of equal protection. The extra result belongs to Mapp v. Ohio.
+@scr 9.B | Explain how the practice described here limited a right promised by the 15th Amendment.
+src: “The Negro citizen may go to register only to be told that the day is wrong, or the hour is late, or the official in charge is absent.” || President Lyndon B. Johnson, address to Congress, March 1965
+model: The 15th Amendment says that race cannot be used to deny the vote. Officials made up excuses to turn Black citizens away, so they lost the right without a law that mentioned race.
+! Name the practice, then explain how it blocked the right. The language of the speech reflects its time.
 
 = 7 | The 1970s to the present | 10,11
 intro: Three events with Iran and the Middle East cause the most confusion. Learn the action that defines each one.
@@ -178,18 +201,23 @@ pair: Iran-Contra, 1985–86 | Officials secretly sold arms to Iran and funded r
 pair: Push factor | Factory closings in the Rust Belt.
 pair: Pull factor | Jobs and lower costs in the Sun Belt.
 pair: Gulf War, 1991 | A coalition freed Kuwait.
-@mc 10.C | Which event involved a secret plan to fund rebels in Nicaragua?
-*Iran-Contra affair
-Iran hostage crisis
-Camp David Accords
-Oil embargo
-! Money from secret weapons sales went to the Contras, although Congress had banned the aid.
-@mc 17.E | A factory worker in Michigan opposed NAFTA in 1993. Which reason is most likely?
-*Employers might move production to Mexico.
-Imports would become too expensive.
-Farm exports would increase.
-Canada would leave the agreement.
-! Critics feared that lower wages in Mexico would draw jobs away.
+@mc 10.C | Which row describes the Iran-Contra affair?
+cap: Three events that are easy to confuse
+row: Event | What happened | Who acted
+row: Event 1 | Oil sales to the United States stopped | Arab oil producers
+row: Event 2 | Americans were held for 444 days | Militants in Iran
+row: Event 3 | Weapons were sold in secret to pay for a rebel group | U.S. officials
+*Event 3, because officials broke limits set by Congress
+Event 1, because the money was used to support Israel :: Event 1 is the 1973 embargo. Producers acted because the United States supported Israel.
+Event 2, because officials traded land for hostages :: Event 2 is the Iran hostage crisis of 1979–81.
+Event 2 and Event 3 together, because they took place in the same year :: The hostage crisis ended in 1981. The secret weapons sales came in 1985–86.
+! Find the action first. Then ask who did it and when.
+@mc 17.E | Which statement best explains why the same trade agreement could help one American and hurt another?
+*NAFTA opened markets for exporters while increasing competition for some factory workers.
+NAFTA raised tariffs on farm goods while lowering tariffs on cars. :: The agreement lowered most tariffs on both kinds of goods.
+NAFTA helped workers in Mexico only by closing farms in Canada. :: Farms in all three nations continued to operate and trade.
+NAFTA protected older industries while limiting new technology companies. :: The agreement did not limit technology companies.
+! Economic changes often have winners and losers. Name the group before you explain the effect.
 @drop 13.A | In the 1970s and 1980s, many people moved from the [1] to the [2] in search of work.
 1: *Rust Belt / Sun Belt / Great Plains
 2: *Sun Belt / Rust Belt / Northeast
@@ -206,21 +234,22 @@ pair: Incomplete response | Write answer, because, evidence. Check for all three
 @ms 18.B | Which two actions expanded the power or role of the federal government? Choose two.
 *The Social Security Act created national pensions.
 *The Voting Rights Act sent federal examiners to counties.
-The Supreme Court’s Plessy ruling supported state segregation laws.
-Local charities ran breadlines in 1931.
-! The first two created new federal duties. Plessy left segregation to the states, and charities were private.
+The Supreme Court’s Plessy ruling allowed state segregation laws. :: Plessy left the matter to the states, so it limited federal protection.
+The War Powers Resolution required the president to report to Congress. :: This law shifted some control between two federal branches. It did not enlarge the government’s role in daily life.
+! The first two created new federal duties. Ask whether an action adds a duty or moves it to someone else.
 @match 5.C | Match each third party or candidate to an influence.
 Populist Party => Direct election of senators was later adopted
 Progressive Party of 1912 => Republican votes were split
 Ross Perot => Both parties gave more attention to debt
-~ Ended the Vietnam War
-! Third parties can affect ideas and results without winning.
-@mc 15.C | Which group of laws shows efforts to limit immigration?
-*Chinese Exclusion Act and National Origins Act
-Homestead Act and Pacific Railway Act
-Social Security Act and Medicare
-Title IX and the Civil Rights Act of 1964
-! Both laws used nationality to decide who could enter.
+~ The Supreme Court ended a recount in Florida
+! Third parties can affect ideas and results without winning. The Florida recount came in 2000.
+@mc 15.C | This cartoon appeared in 1882. Which later law was based on a similar idea?
+img: only-one-barred-out.jpg | Cartoon from 1882. A Chinese man sits outside a closed door marked “Golden Gate of Liberty.” His bags are labeled Industry and Order. A sign says that communists and hoodlums are welcome, but Chinese people may not enter. | “The Only One Barred Out,” Frank Leslie’s Illustrated Newspaper, April 1882. Library of Congress
+*The National Origins Act of 1924, which favored some nationalities over others
+The Homestead Act of 1862, which offered land to people who planned to become citizens :: This law came earlier and included many immigrants.
+The Indian Citizenship Act of 1924, which made Native Americans citizens :: This law passed the same year as the quotas, but it expanded citizenship.
+The Civil Rights Act of 1964, which banned discrimination by national origin :: This law did the opposite. It rejected unfair treatment based on origin.
+! The Chinese Exclusion Act of 1882 barred workers by nationality. The sign uses a term that is offensive today, and the artist uses it to criticize the law.
 @scr 9.I | Explain how one court case, law or protest expanded the rights of Americans.
 model: In Brown v. Board of Education, the Supreme Court ruled that separate public schools are inherently unequal. This removed the legal defense for school segregation.
 ! Name the action, the group and the right that changed.

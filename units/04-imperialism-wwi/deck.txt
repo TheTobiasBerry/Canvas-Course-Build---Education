@@ -21,6 +21,12 @@ The United States governed Hawaii, Guam and Puerto Rico directly. It gained harb
 ## Open Door policy, 1899
 Secretary of State John Hay asked other powers to keep trade with China open to all nations. The United States wanted customers in China and did not claim a colony there.
 > In which case did the United States want markets without ruling the land?
+* source | Read the source. Why look overseas?
+src: “Shall we occupy new markets for what our farmers raise, our factories make, our merchants sell?” || Albert J. Beveridge, “The March of the Flag,” September 1898
+- Which three groups does he name?
+- What does each group want?
+- Who would live in the places we “occupy”? What might they say?
+> Is this reason military, economic or religious? Underline the words that prove it.
 * choice | Which reason best fits Mahan’s argument?
 A naval planner in 1895 wants the United States to acquire islands in the Pacific. Which reason follows Mahan’s ideas most closely?
 - The islands could serve as coaling stations that support a fleet and protect trade.
@@ -48,6 +54,12 @@ Filipinos led by Emilio Aguinaldo had expected independence. They fought U.S. ru
 In 1900, Senator Albert Beveridge said of the Philippines that Americans would not give up their part in “the mission of our race.” He also praised the islands’ trade with China.
 The Anti-Imperialist League answered that governing people without their consent broke the promise of the Declaration of Independence. Members included Andrew Carnegie and Mark Twain.
 > Which words show bias toward one group? Which side uses the consent of the governed?
+* source | Read the source. How independent was Cuba?
+src: “The government of Cuba consents that the United States may exercise the right to intervene for the preservation of Cuban independence, the maintenance of a government adequate for the protection of life, property, and individual liberty.” || Platt Amendment, Article III, 1901
+- What may the United States do?
+- What reasons does it give?
+- Why might a Cuban leader object?
+> Can one nation protect another nation’s independence by sending troops? Defend your answer.
 * choice | Why did 1898 change the nation’s role?
 Which statement best explains why 1898 is considered a turning point for the United States?
 - The United States became a world power with overseas territories.
@@ -75,6 +87,12 @@ Theodore Roosevelt said to “speak softly and carry a big stick.” He used the
 ## Dollar Diplomacy
 President William Howard Taft encouraged American banks and companies to invest in Latin America and Asia. He hoped investment would increase U.S. influence.
 > A warship sails toward a port. A bank lends money for a railroad. Match each to a policy.
+* source | Read the source. Who controls the canal zone?
+src: Panama “grants to the United States all the rights, power, and authority within the zone . . . which the United States would possess and exercise if it were the sovereign of the territory.” || Hay–Bunau-Varilla Treaty, 1903
+- “Sovereign” means having final power. Who gains it?
+- What does Panama keep inside the zone?
+- Why might this cause trouble later?
+> The United States had just helped Panama break away from Colombia. How might that explain the terms?
 * choice | Explain a barrier to building the canal
 A question asks for one challenge that builders faced in Panama. Which answer gives a full explanation?
 - It was hard to build.
@@ -102,6 +120,12 @@ Germany later promised to limit its attacks. In February 1917, it began attackin
 In January 1917, Germany’s foreign minister sent a secret message to Mexico. If the United States entered the war, Germany offered to help Mexico regain Texas, New Mexico and Arizona.
 British agents decoded the message, and newspapers printed it in March. Wilson asked Congress to declare war in April. He said the world must be made “safe for democracy.”
 > Why would this message matter most to Texans? Which reason for war came from Wilson’s ideals?
+* source | Read the source. Wilson’s reasons for war
+src: “The world must be made safe for democracy. Its peace must be planted upon the tested foundations of political liberty. We have no selfish ends to serve. We desire no conquest, no dominion.” || President Woodrow Wilson, address to Congress, April 2, 1917
+- What goal does Wilson name?
+- What does he say the nation does not want?
+- Which facts from this lesson does he leave out here?
+> Would submarines or ideals persuade more Americans? Give a reason.
 * choice | Which event led most directly to U.S. entry?
 Which event in 1917 most directly pushed the United States toward a declaration of war?
 - The assassination of Archduke Franz Ferdinand
@@ -129,6 +153,12 @@ Tanks could cross trenches, crush wire and shield soldiers from machine guns. Ea
 General John J. Pershing commanded the American Expeditionary Forces. He insisted that Americans fight as their own army. More than one million of them took part in the Meuse-Argonne offensive in the fall of 1918.
 The attack helped break German defenses and cost more than 26,000 American lives. Corporal Alvin York led a small group that captured 132 Germans. He earned the Medal of Honor. Fighting ended on November 11.
 > How did fresh American troops change a war of tired armies?
+* source | Read the source. A soldier describes gas
+src: “Gas! Gas! Quick, boys!—An ecstasy of fumbling, / Fitting the clumsy helmets just in time; / But someone still was yelling out and stumbling / And flound’ring like a man in fire or lime.” || Wilfred Owen, British soldier and poet, “Dulce et Decorum Est,” written 1917
+- What are the soldiers trying to do?
+- Which words show panic?
+- What can a poem teach that a weapons list cannot?
+> Owen served on the Western Front. How does that affect the value of this source?
 * choice | Match the weapon to its effect
 An army’s attacks keep failing because machine guns stop its soldiers in front of the wire. Which technology was developed to solve this problem?
 - The telegraph
@@ -156,6 +186,12 @@ Factories in Chicago, Detroit and New York offered higher wages. Black newspaper
 The Espionage Act (1917) and Sedition Act (1918) punished people who interfered with the draft or criticized the war. Eugene V. Debs was sentenced to ten years in prison for a speech.
 In Schenck v. United States (1919), the Supreme Court said speech could be limited when it created a “clear and present danger.” Critics said the laws violated the First Amendment.
 > A speaker in 1918 calls the draft unfair. What would the government say? What would a First Amendment defender say?
+* source | Read the poster. Who is being asked to help?
+img: food-poster.jpg | Immigrants on a ship look toward the Statue of Liberty and a rainbow over New York. The text says, Food will win the war. You came here seeking freedom. You must now help to preserve it. Wheat is needed for the allies. Waste nothing. | U.S. Food Administration poster, 1917. Library of Congress. | https://www.loc.gov/item/2002720171/ | No known restrictions on publication
+- Who are the people on the ship?
+- What are they asked to do?
+- Which feeling does the poster use?
+> How does this message connect loyalty with daily life?
 * choice | Which two effects came from the war at home?
 World War I changed the American workforce. Choose the two statements that describe direct effects.
 - More Black southerners moved north for factory jobs.
@@ -183,6 +219,12 @@ Wilson toured the country to win support but suffered a stroke. He refused to ac
 Partner A supports joining the League. Nations that work together can stop aggression early. Partner B opposes joining. Congress alone should decide when Americans fight.
 Take one minute each. Before you reply, restate your partner’s best point fairly. Then answer it with one fact.
 > Begin with this frame. “My colleague argues that… I respectfully disagree because…”
+* source | Read the source. The fourteenth point
+src: “A general association of nations must be formed under specific covenants for the purpose of affording mutual guarantees of political independence and territorial integrity to great and small states alike.” || President Woodrow Wilson, Fourteen Points, January 1918
+- What does Wilson want nations to form?
+- What would members promise one another?
+- Which word worried senators most?
+> How might a promise to protect every member pull the United States into war?
 * close | How did the war change America’s role?
 In 1898 the country gained territories. In 1917 it sent an army to Europe. In 1919 it helped shape a peace treaty and then stepped back from the world organization its own president had designed.
 The war years also changed home. Workers moved, women gained support for the vote and arguments over free speech grew sharper.

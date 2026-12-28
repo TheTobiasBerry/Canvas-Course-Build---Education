@@ -36,7 +36,19 @@ Later reformers held the country to its own words. In 1852, Frederick Douglass a
 
 **How can one document show both a high ideal and a failure to live up to it?**
 
-## 5. Which idea is at work?
+## 5. Read the source. Douglass asks a hard question
+
+“Your high independence only reveals the immeasurable distance between us. . . . The rich inheritance of justice, liberty, prosperity and independence, bequeathed by your fathers, is shared by you, not by me.”
+
+Frederick Douglass, Fourth of July speech, Rochester, New York, 1852
+
+- 1. Who are the “you” and the “me” in this speech?
+- 2. Which words come close to the ideas in the Declaration?
+- 3. Does Douglass reject those ideas or demand them?
+
+**What does Douglass want his listeners to do about the distance he describes?**
+
+## 6. Which idea is at work?
 
 Voters remove a mayor who ignored their needs and choose a new one. Which idea from the Declaration does this show most clearly?
 
@@ -47,7 +59,7 @@ Voters remove a mayor who ignored their needs and choose a new one. Which idea f
 
 **Choose one. Restate the idea in your own words before you explain the match.**
 
-## 6. How do you limit a government?
+## 7. How do you limit a government?
 
 Declaration review. D fits because voters give power and can take it away. In 1787, delegates had to build a government strong enough to work and too limited to become a tyranny.
 
@@ -55,7 +67,7 @@ Declaration review. D fits because voters give power and can take it away. In 17
 
 Image: George Washington stands above delegates gathered to sign the Constitution. Credit: Scene at the Signing of the Constitution. Howard Chandler Christy, 1940.
 
-## 7. Separation of powers
+## 8. Separation of powers
 
 The Constitution divides power among three branches. Congress makes laws. The president carries them out and commands the military. Federal courts interpret laws and the Constitution.
 
@@ -63,7 +75,7 @@ Power is also divided between the national government and the states. This divis
 
 **Match each job to a branch. Declare war, lead the army, decide a lawsuit about a law.**
 
-## 8. Separation is not the same as checks
+## 9. Separation is not the same as checks
 
 **Separation of powers**
 
@@ -75,7 +87,7 @@ Each branch can limit another. The president can veto a bill. Congress can overr
 
 **The Senate rejects a president’s choice for the Supreme Court. Which idea does this show?**
 
-## 9. Follow a bill through a veto
+## 10. Follow a bill through a veto
 
 Suppose the House and Senate pass a bill, but the president vetoes it. The bill returns to Congress. It becomes law only if two-thirds of each house votes to override.
 
@@ -83,7 +95,19 @@ Try the math. The House has 435 voting members and the Senate has 100. If everyo
 
 **Two-thirds means 290 in the House and 67 in the Senate. Why did the framers make this difficult?**
 
-## 10. Who checks whom?
+## 11. Read the source. The Constitution describes a veto
+
+“Every Bill . . . shall, before it become a Law, be presented to the President of the United States; If he approve he shall sign it, but if not he shall return it, with his Objections to that House in which it shall have originated.”
+
+U.S. Constitution, Article I, Section 7
+
+- 1. What two choices does the president have?
+- 2. Why must the president send objections in writing?
+- 3. What can Congress do next?
+
+**Put the steps in your own words. Which branch has the last word?**
+
+## 12. Who checks whom?
 
 The Supreme Court rules that a law passed by Congress and signed by the president violates the Constitution. Which description is correct?
 
@@ -94,7 +118,7 @@ The Supreme Court rules that a law passed by Congress and signed by the presiden
 
 **Choose one. Name the branch that acts first, then the branches whose action is stopped.**
 
-## 11. Why add a Bill of Rights?
+## 13. Why add a Bill of Rights?
 
 Checks review. A is correct because a court stops a law made by the other two branches. Many Americans in 1787 still wanted their rights written down.
 
@@ -102,7 +126,7 @@ Checks review. A is correct because a court stops a law made by the other two br
 
 Image: A large handwritten parchment lists the proposed amendments to the Constitution. Credit: Bill of Rights, 1789. National Archives.
 
-## 12. A promise that won support
+## 14. A promise that won support
 
 Federalists supported the new Constitution. Antifederalists feared a powerful national government that could crush personal liberty. Several states approved the Constitution but asked for a list of rights.
 
@@ -110,7 +134,7 @@ The first ten amendments were ratified in 1791. They protect speech, religion, t
 
 **Which side worried more about national power? How did the Bill of Rights answer that worry?**
 
-## 13. Match the right to the situation
+## 15. Match the right to the situation
 
 **First Amendment**
 
@@ -122,7 +146,7 @@ They limit searches, protect people accused of crimes and ban cruel punishment. 
 
 **Peaceful marchers carry signs outside city hall. Name two First Amendment rights they are using.**
 
-## 14. Mapp v. Ohio, 1961
+## 16. Mapp v. Ohio, 1961
 
 Cleveland police forced their way into Dollree Mapp’s home without showing a valid warrant. They used what they found to convict her. She argued that the search violated the Fourth Amendment.
 
@@ -130,7 +154,19 @@ At first, the Bill of Rights limited only the national government. The Supreme C
 
 **Before incorporation, whom did the Fourth Amendment limit? After Mapp, who else had to follow the rule?**
 
-## 15. What changed after incorporation?
+## 17. Read the source. How does the First Amendment limit government?
+
+“Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.”
+
+First Amendment, 1791
+
+- 1. List the five freedoms you find.
+- 2. Whom does the first word limit?
+- 3. How did the 14th Amendment widen that limit?
+
+**A city bans peaceful meetings in its parks. Which words would you quote in court?**
+
+## 18. What changed after incorporation?
 
 A state officer searches a home without a warrant or a legal reason. Because of Mapp v. Ohio, what will most likely happen in court?
 
@@ -141,7 +177,7 @@ A state officer searches a home without a warrant or a legal reason. Because of 
 
 **Choose one. Explain how the 14th Amendment made this result possible.**
 
-## 16. What holds a diverse nation together?
+## 19. What holds a diverse nation together?
 
 Mapp review. A follows from the ruling. Look for the Latin words on the ribbon. They mean “out of many, one.”
 
@@ -149,7 +185,7 @@ Mapp review. A follows from the ruling. Look for the Latin words on the ribbon. 
 
 Image: An eagle holds an olive branch, arrows and a ribbon reading E Pluribus Unum. Credit: The Great Seal design, 1890s print. Andrew B. Graham, Library of Congress.
 
-## 17. Two mottos, two messages
+## 20. Two mottos, two messages
 
 **E Pluribus Unum**
 
@@ -161,7 +197,7 @@ The phrase appeared on coins in 1864, during the Civil War. Congress made it the
 
 **Immigrants from ten countries become citizens in one ceremony. Which motto fits best? Why?**
 
-## 18. Tocqueville described five values
+## 21. Tocqueville described five values
 
 Alexis de Tocqueville visited from France in 1831. Later writers used his observations to describe American values. Liberty means freedom from unfair control. Egalitarianism is a belief in equal worth. Individualism means relying on yourself.
 
@@ -169,7 +205,7 @@ Populism means ordinary people take part in government. Laissez-faire means gove
 
 **A woman starts a bakery with her own savings. A town meeting votes on a road. Match each to a value.**
 
-## 19. How was America different?
+## 22. How was America different?
 
 Britain also valued rights and an elected Parliament. It kept a monarch and noble titles passed down through families. The U.S. Constitution banned titles of nobility and gave the nation an elected president.
 
@@ -177,7 +213,19 @@ Citizens keep these ideals alive by voting, serving on juries, volunteering and 
 
 **Which practice shows equality better, a noble title or an elected office? Use Britain and the U.S. as evidence.**
 
-## 20. Use the ideals as a measuring tool
+## 23. Read the source. Seneca Falls, 1848
+
+“He has never permitted her to exercise her inalienable right to the elective franchise. He has compelled her to submit to laws, in the formation of which she had no voice.”
+
+Declaration of Sentiments, Seneca Falls, New York, 1848
+
+- 1. “Elective franchise” means the right to vote. Who is “he”?
+- 2. Which document from 1776 lists complaints in the same way?
+- 3. Which founding idea does the second sentence use?
+
+**Why would the writers copy the style of a document that most Americans admired?**
+
+## 24. Use the ideals as a measuring tool
 
 The founding documents promised equality, consent, liberty and limits on power. Each unit this year asks how well the country kept those promises and who pushed it to do better.
 

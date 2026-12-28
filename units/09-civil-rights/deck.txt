@@ -21,6 +21,12 @@ The Ku Klux Klan and other groups used threats, beatings and lynching. Violence 
 Homer Plessy sat in a train car reserved for white passengers to challenge a Louisiana law. He argued that forced separation violated the 14th Amendment. The Supreme Court ruled against him.
 The Court said separate facilities were legal if they were equal. States then used “separate but equal” to defend segregation in schools, hospitals and parks. The separate facilities were rarely equal.
 > Trace the effect. Plessy gave states a legal defense, so segregation spread and lasted for more than fifty years.
+* source | Read the source. One justice disagrees
+src: “Our Constitution is color-blind, and neither knows nor tolerates classes among citizens.” || Justice John Marshall Harlan, dissent in Plessy v. Ferguson, 1896
+- “Dissent” means disagreement. With whom does he disagree?
+- What does he mean by “color-blind”?
+- Did his opinion change the result in 1896?
+> Why might a losing opinion still matter fifty-eight years later?
 * choice | Which claim explains the long reach of Plessy?
 A student must explain one way Plessy v. Ferguson affected African Americans. Which response gives a cause and its effect?
 - Plessy was a Supreme Court case about a train in 1896.
@@ -48,6 +54,12 @@ Thurgood Marshall and the NAACP argued that separate public schools harmed child
 In 1957, Governor Orval Faubus used the Arkansas National Guard to keep nine Black students out of Central High School. His choice defied a federal court order.
 President Eisenhower sent the 101st Airborne Division and placed the state’s Guard under federal control. The nine students entered the school under armed protection.
 > A court can make a ruling. Which branch had to enforce it in Little Rock?
+* source | Read the source. Brown explains the harm
+src: Separation “generates a feeling of inferiority as to their status in the community. . . . Separate educational facilities are inherently unequal.” || Opinion of the Court, Brown v. Board of Education, 1954
+- What harm does the Court describe?
+- “Inherently” means by its very nature. Why does that word matter?
+- Would better buildings have solved the problem?
+> How does this sentence overturn the reasoning in Plessy?
 * choice | Match the action to the power
 Which action is an example of a president using executive power to end segregation in the military?
 - The Supreme Court decided Brown v. Board of Education.
@@ -75,6 +87,12 @@ Lawyers bring a case to court. A favorable ruling can strike down a law for a wh
 In February 1960, four Black college students sat at a whites-only lunch counter in Greensboro, North Carolina. Sit-ins spread to dozens of cities within weeks. Young people formed the Student Nonviolent Coordinating Committee.
 In 1961, Freedom Riders tested rulings against segregated bus travel. Mobs attacked them in Alabama. Their courage pushed federal officials to enforce the rules.
 > Nonviolence was a strategy that required training. What might happen to public opinion if protesters hit back?
+* source | Read the source. Students state their purpose
+src: “We affirm the philosophical or religious ideal of nonviolence as the foundation of our purpose . . . and the manner of our action.” || Statement of Purpose, Student Nonviolent Coordinating Committee, 1960
+- What does the group promise?
+- Why write the promise down?
+- How is a “purpose” different from a “manner of action”?
+> A person is hit during a sit-in. How would this statement guide the response?
 * choice | Defend a claim about organizing
 Claim. The Montgomery boycott succeeded because it was well organized. Which two details give the best support? Choose two.
 - Volunteers arranged rides for thousands of people.
@@ -102,6 +120,12 @@ King spoke to about 250,000 people and a national television audience. He used t
 In June 1963, Alabama Governor George Wallace stood in a doorway at the University of Alabama to block two Black students. President Kennedy put the state’s National Guard under federal control. Wallace stepped aside.
 In 1964, southern Democrats in the Senate used a filibuster to delay a vote on the civil rights bill. Senators from both parties finally voted to end debate after about two months.
 > Wallace used a governor’s power. The senators used a rule about debate. What goal did they share?
+* source | Read the source. Kennedy calls it a moral issue
+src: “We are confronted primarily with a moral issue. It is as old as the scriptures and is as clear as the American Constitution.” || President John F. Kennedy, televised address, June 11, 1963
+- What two authorities does he name?
+- How is a moral issue different from a legal one?
+- What had viewers seen from Birmingham that spring?
+> Why would a president use this language when he needed votes in Congress?
 * choice | What did the Civil Rights Act of 1964 do?
 President Johnson signed the act in July 1964. It banned segregation in public places and discrimination in employment. Which situation would the law address most directly?
 - A citizen must pay a tax before voting for president.
@@ -129,6 +153,12 @@ A week later President Johnson asked Congress for a voting law. Marchers reached
 In early 1965, about 7 percent of eligible Black citizens in Mississippi were registered to vote. By 1967, the figure was about 60 percent, according to the U.S. Commission on Civil Rights.
 Draw two bars on a scale from 0 to 100 percent. Label the years. Then write one sentence that explains the change.
 > The numbers show a change. Which part of the new law best explains why it happened so quickly?
+* source | Read the source. What the law says
+src: “No voting qualification or prerequisite to voting, or standard, practice, or procedure shall be imposed or applied by any State or political subdivision to deny or abridge the right of any citizen of the United States to vote on account of race or color.” || Voting Rights Act of 1965, Section 2
+- “Abridge” means reduce. Which practices would this cover?
+- Who is limited by the law?
+- Which amendment does it sound like?
+> The 15th Amendment said this in 1870. What did the 1965 law add?
 * choice | Which conclusion does the evidence support?
 Use the Mississippi figures. Which statement goes no further than the evidence allows?
 - Every eligible Black citizen in Mississippi voted in 1967.
@@ -156,6 +186,12 @@ The Elementary and Secondary Education Act of 1965 sent federal money to schools
 The national poverty rate fell from 19 percent in 1964 to about 12 percent in 1969. A growing economy also helped, so historians debate how much credit the programs deserve.
 Millions of older Americans gained hospital coverage. Critics argued that the programs cost too much and gave Washington too much power. Vietnam War spending also competed for money.
 > Name one result and one criticism. What evidence would you need to judge which matters more?
+* source | Read the source. A war on poverty
+src: “This administration today, here and now, declares unconditional war on poverty in America. . . . The richest Nation on earth can afford to win it. We cannot afford to lose it.” || President Lyndon B. Johnson, State of the Union Address, January 1964
+- Why call it a war?
+- What reason does Johnson give for spending money?
+- How could anyone tell if this war was won?
+> Name one program from this lesson and explain which “battle” it fought.
 * choice | Which outcome belongs to the Great Society?
 A question asks for one direct result of Great Society legislation. Which answer fits?
 - Banks received federal insurance on deposits.
@@ -183,6 +219,12 @@ AIM began in Minneapolis in 1968. It protested broken treaties and poor living c
 In Hernandez v. Texas (1954), the Supreme Court ruled that the 14th Amendment protected Mexican Americans from being shut out of juries. Affirmative action later asked employers and colleges to widen opportunities for excluded groups.
 Chicano artists painted large public murals about farm labor, heritage and pride. A mural reached people who might never visit a museum.
 > A painted wall and a court ruling both make a claim. Which one changes the law? What can the other one change?
+* source | Read the source. Texas juries on trial
+src: “It taxes our credulity to say that mere chance resulted in their being no members of this class among the over six thousand jurors called in the past 25 years.” || Opinion of the Court, Hernandez v. Texas, 1954
+- “Taxes our credulity” means it is hard to believe. What is hard to believe?
+- What number does the Court use as evidence?
+- Who was “this class”?
+> How did a number help the Court see discrimination that no law admitted?
 * choice | Match the strategy to the problem
 Growers refuse to negotiate with farmworkers who have little money and few legal protections. Which strategy did the union use to gain support far from the fields?
 - A national consumer boycott of grapes
@@ -210,6 +252,12 @@ Senator Robert Kennedy was killed in June. Tet had shaken trust in the war. Viol
 Black elected officials numbered fewer than 1,500 in 1970. By 2000 there were more than 9,000. In 2008, Barack Obama became the first African American elected president.
 In 2009, Sonia Sotomayor became the first Hispanic justice on the Supreme Court. She grew up in public housing in the Bronx. Artists changed culture as well. Motown’s Black musicians reached audiences of every race.
 > Choose one change. Which earlier law, court case or protest helped make it possible?
+* source | Read the source. A warning in 1968
+src: “Our Nation is moving toward two societies, one black, one white—separate and unequal.” || National Advisory Commission on Civil Disorders, February 1968
+- Which court case do the last words recall?
+- Major civil rights laws had already passed. What was still unequal?
+- Would King and the Black Panthers agree with this warning?
+> Which goal of the movement was hardest to reach through law alone?
 * close | What made change last?
 Court cases broke the legal defense of segregation. Protest made injustice visible. Laws gave the federal government power to enforce equal treatment. No single tool did the work alone.
 Work with a partner. Choose one photograph from this unit. Write a caption in your own words, name its source and explain what it shows about strategy or resistance.

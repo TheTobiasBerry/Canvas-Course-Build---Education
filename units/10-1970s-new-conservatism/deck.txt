@@ -21,6 +21,12 @@ The president’s own staff and campaign broke the law. Nixon used his office to
 The Environmental Protection Agency opened in 1970 to enforce limits on pollution. The Endangered Species Act (1973) protected threatened animals and habitats. The Community Reinvestment Act (1977) pushed banks to lend in all the neighborhoods they served.
 Courts also set limits. In Wisconsin v. Yoder (1972), the Supreme Court ruled that Amish parents could end formal schooling after eighth grade because of their religious beliefs.
 > Which action limited a polluter? A bank? A state government?
+* source | Read the source. Ford takes office
+src: “My fellow Americans, our long national nightmare is over. Our Constitution works; our great Republic is a government of laws and not of men. Here the people rule.” || President Gerald Ford, August 9, 1974
+- What was the “nightmare”?
+- What does “laws and not of men” mean?
+- Which events prove that the Constitution “works”?
+> Ford later pardoned Nixon. How might a citizen judge this speech after that?
 * choice | Which principle did the tapes case show?
 The Supreme Court ordered a sitting president to turn over evidence. Which principle does this best show?
 - Presidents may ignore courts during an investigation.
@@ -48,6 +54,12 @@ Iranians overthrew the shah, a ruler backed by the United States. After Carter l
 Embargo means refusing to trade. Mediation means helping two sides reach an agreement. A hostage crisis means people are held to force a demand.
 Read these clues. Leaders shake hands at a presidential retreat. Drivers buy gas only on certain days. A failed rescue mission ends in the desert.
 > Match each clue to a word. Explain which part of the clue gave it away.
+* source | Read the source. Carter lists his goals
+src: “. . . to preserve the lives of the American hostages and to secure, as quickly as possible, their safe release, if possible, to avoid bloodshed.” || President Jimmy Carter, State of the Union Address, January 1980
+- What goals does Carter name?
+- Which goal limits his choices?
+- How might an impatient voter react?
+> The hostages had been held for eleven weeks. Was patience a strength or a weakness? Give a reason.
 * choice | Why did the hostage crisis matter in 1980?
 Ronald Reagan defeated Jimmy Carter in the 1980 election. Which statement best connects the hostage crisis to the result?
 - It convinced many voters that Carter’s leadership was weak.
@@ -75,6 +87,12 @@ This research group wrote policy ideas for lawmakers. It favored lower taxes, le
 Reagan argued that lower taxes would lead businesses and wealthy people to invest more. New investment would create jobs. He also cut some social programs and reduced federal regulation.
 Inflation fell and the economy grew after 1982. Tax cuts and higher military spending also helped nearly triple the national debt. Critics said the gains went mostly to people who were already wealthy.
 > A supporter and a critic both use facts. Which fact would each one choose?
+* source | Read the source. Reagan on federal power
+src: “It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.” || President Ronald Reagan, First Inaugural Address, January 1981
+- “Curb” means limit. What does he want to limit?
+- Which amendment reserves powers to the states?
+- Which groups from this lesson would cheer?
+> Compare this with Roosevelt in 1933. How did each man see the job of government?
 * choice | Which goal belonged to the Moral Majority?
 A voter guide from 1980 lists candidates by their positions. Which position would the Moral Majority most likely support?
 - Ending all military spending
@@ -104,6 +122,12 @@ Doctors reported the first U.S. cases in 1981. Activists said the government act
 ## War on Drugs
 Laws in the 1980s set long minimum prison sentences for many drug crimes. Supporters wanted safer streets. The prison population grew, and Black Americans were imprisoned at much higher rates.
 > In which case did critics say the government did too little? In which did they say punishment went too far?
+* source | Read the source. Reagan in Berlin
+src: “Mr. Gorbachev, if you seek peace, if you seek prosperity for the Soviet Union and Eastern Europe, if you seek liberalization: Come here to this gate! Mr. Gorbachev, open this gate! Mr. Gorbachev, tear down this wall!” || President Ronald Reagan, West Berlin, June 12, 1987
+- Why speak to one man by name?
+- What had the wall stood for since 1961?
+- What pressures inside the Soviet Union also mattered?
+> The wall opened in 1989. Did this speech cause it? What evidence would you need?
 * close | Why did trust in government change?
 Watergate and the hostage crisis weakened public confidence. Many voters turned to leaders who promised smaller government and a stronger military. Reagan restored confidence for some, while Iran-Contra raised new doubts.
 Sort these into causes and effects. Oil embargo, inflation, embassy seizure, Reagan’s victory, tax cuts, rising debt.
