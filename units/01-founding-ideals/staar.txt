@@ -1,0 +1,30 @@
+= 2025 Q38
+asks: Name the principle shown when Congress overrides a president’s veto. The example is the Comprehensive Anti-Apartheid Act of 1986.
+answer: Checks and balances.
+why: Each branch can limit the others. President Reagan used a veto to check Congress. Congress then used an override to check the president.
+mixup: Federalism may sound right because it also divides power. Federalism is about national and state governments, not two branches.
+strategy: List who acts. If two branches limit each other, think checks and balances.
+= 2026 Q19
+asks: Identify an example of a value that Alexis de Tocqueville noticed, the laissez-faire approach to the economy.
+answer: Individuals make their own economic decisions about what to produce, how much and at what price.
+why: Laissez-faire keeps government out of most business choices. The other choices describe populism, egalitarianism and liberty.
+mixup: Liberty is close, because economic choice is a kind of freedom. The question asks for the economic value.
+strategy: Match each value to one key word. Laissez-faire goes with business, populism with voters and egalitarianism with equality.
+= 2025 Q53
+asks: Choose the description that best fits the motto “Out of many, one.”
+answer: A nation shaped by many cultures with different characteristics.
+why: The motto first described the effort to unite different states. It also fits a nation that joins people of many backgrounds.
+mixup: Equality is an American ideal, but equal groups could still stay divided. The motto is about unity.
+strategy: Translate the motto into your own words. Look for a choice that includes both many and one.
+= 2023 Q35
+asks: Sort examples by whether they came from the original Constitution or were added by the Bill of Rights.
+answer: Separating governmental powers and creating a court system belong to the original Constitution. Peaceful protest and trial by jury belong to the Bill of Rights.
+why: Articles I, II and III set up the three branches. The First Amendment protects assembly, and the Sixth protects a jury trial.
+mixup: Trial by jury may seem to belong with courts. The Constitution created the court system, while the amendment protects the accused person.
+strategy: Ask whether the example builds the government or protects a person from it.
+= 2025 Q61
+asks: Select the words by Tocqueville that show Americans were free to pursue economic opportunity.
+answer: The phrase about a “boundless field to human activity, and inexhaustible materials for industry.”
+why: Boundless means without limits. The phrase connects that freedom to industry, which is economic activity.
+mixup: The phrase about electing a representative shows political freedom. The question asks about economic freedom.
+strategy: Underline the topic in the question. Then look for words that fit it, such as industry.

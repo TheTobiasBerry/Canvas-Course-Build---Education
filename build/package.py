@@ -112,7 +112,7 @@ def staar_page(n, title):
         b.append(f'<h2 style="color:{TEAL};margin-top:32px;">{k}. {E(r["Focus"])}</h2><p><a style="{B2}" href="{E(r["URL"])}" target="_blank" rel="noopener">Open {r["TEA link"]} with TEA’s explanation</a></p>')
         for lab, key in (("What the question asks", "asks"), ("Answer", "answer"), ("Why it works", "why"), ("A possible mix-up", "mixup"), ("Strategy", "strategy")):
             if x.get(key): b.append(f"<p><strong>{lab}.</strong> {E(x[key])}</p>")
-    b.append(f'<p style="margin-top:24px;"><small>Released questions and official rationales belong to the Texas Education Agency. The reasoning on this page is a classroom summary. “Possible mix-up” notes are teaching guesses, because the state does not report why students chose each answer.</small></p>')
+    b.append(f'<p style="margin-top:24px;"><small>Released questions and official rationales belong to the Texas Education Agency. The notes on this page are a classroom summary based on TEA’s published rationales. Open the released test to read each full question. “Possible mix-up” notes are teaching guesses, because the state does not report why students chose each answer.</small></p>')
     return "".join(b), len([r for r in rows if notes.get(r["TEA link"])])
 
 

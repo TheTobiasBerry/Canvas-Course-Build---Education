@@ -1,0 +1,30 @@
+= 2026 Q51
+asks: Identify why people worried about Franklin Roosevelt’s bill to change the Supreme Court.
+answer: They believed he was trying to increase the power of the president.
+why: New justices could help him keep New Deal programs in place. That would weaken the Court’s check on the president.
+mixup: Congress would vote on the plan, but the plan did not give Congress more power.
+strategy: Ask which branch would gain if the plan passed.
+= 2023 Q17
+asks: Use a speech by Roosevelt to identify what he wanted to do to the Supreme Court.
+answer: Add new justices, which could have raised the number from nine to fifteen.
+why: He proposed one new justice for each justice over 70 who had served at least ten years. The Court had struck down parts of the New Deal.
+mixup: The speech criticizes the Court, so some readers may think he wanted to end New Deal programs. He wanted to save them.
+strategy: Find the speaker’s goal first. Roosevelt always defends the New Deal.
+= 2023 Q11
+asks: Use a passage about the American Liberty League to explain how its goals differed from the New Deal.
+answer: The League focused on business and property rights.
+why: The New Deal gave help to many groups. The League wanted government to protect owners and support business.
+mixup: The word liberty may suggest that the group helped everyone. The passage points to property owners.
+strategy: Do not rely on a group’s name. Look for the people and goals named in the passage.
+= 2025 Q51
+asks: Identify how stock market speculation affected the economy in the 1920s.
+answer: It created a false sense of prosperity and drew people to buy stocks at inflated prices.
+why: Prices rose because buyers expected them to keep rising. The prices no longer matched what the companies were worth.
+mixup: Bank withdrawals happened too, but people rushed to banks after the crash.
+strategy: Place each choice before or after October 1929. Speculation came before.
+= 2024 Q4
+asks: Use a passage to identify the power of Congress that allowed Social Security.
+answer: The power to tax and spend for the general welfare.
+why: Social Security collects taxes from workers and employers. It pays benefits that support the general welfare.
+mixup: Congress also regulates trade between states. That power is not the basis for pensions.
+strategy: Ask where the money comes from and where it goes. That points to taxing and spending.

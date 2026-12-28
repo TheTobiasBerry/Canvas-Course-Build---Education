@@ -1,0 +1,30 @@
+= 2024 Q60
+asks: Identify a criticism of NAFTA.
+answer: It contributed to the loss of U.S. jobs when companies moved manufacturing to Mexico.
+why: Wages were lower in Mexico, so some companies could raise profits by moving production.
+mixup: Higher consumer prices may sound like a problem from trade. Critics focused on jobs, and lower costs did not raise prices.
+strategy: Separate supporters from critics. Supporters say markets and lower prices. Critics say jobs.
+= 2024 Q9
+asks: Use a passage from the Cato Institute to identify its view of climate policy, then choose supporting evidence.
+answer: The group doubts that proposed government policies would work, because it sees no proven strategy.
+why: The passage says lawmakers have different plans but no proven way to reach the goal. The evidence in Part B must support that doubt.
+mixup: Doubting a policy is not the same as saying climate change will have no effect. The passage makes no claim about the final impact.
+strategy: State the author’s view in one sentence. Do not add your own opinion or facts from outside the passage.
+= 2023 Q29
+asks: Identify what happened after Iraq invaded Kuwait.
+answer: A group of countries led by the United States attacked Iraqi forces and freed Kuwait.
+why: The United States built the coalition and supplied most of the forces. The goal was to force Iraq out of Kuwait.
+mixup: The hostage crisis took place in Iran more than ten years earlier.
+strategy: Check the country and the decade. Kuwait goes with 1990 and 1991.
+= 2025 Q39
+asks: Identify a common argument about how Ross Perot affected the election of 1992.
+answer: He took votes away from President George H. W. Bush, the Republican candidate.
+why: TEA explains that Perot’s platform was similar to Bush’s, so his voters might have chosen Bush. Clinton won with about 43 percent of the popular vote.
+mixup: This is an argument people made, not a proven fact. Historians disagree about how Perot’s voters would have chosen.
+strategy: Ask which major candidate shared the most ideas with the third-party candidate.
+= 2026 Q13
+asks: Select the words that explain how robotics or new technology improved a product.
+answer: The phrase about a design by the electronics team that enhances how an acoustic guitar is amplified.
+why: Enhance means improve. The phrase tells what became better about the guitar.
+mixup: Several other lines mention robots and lasers. They say technology was used but do not say how the guitar got better.
+strategy: Look for a result. Used technology is not enough. The answer must tell what improved.

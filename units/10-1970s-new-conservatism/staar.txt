@@ -1,0 +1,30 @@
+= 2026 Q29
+asks: Explain reasons for migration from the Rust Belt in a short written response.
+answer: TEA’s rationale file sends readers to a separate scoring guide. This is our own sample. Many people left the Rust Belt because factories closed and jobs disappeared. They moved to Sun Belt states such as Texas because new industries offered work and living costs were lower.
+why: The response gives a push factor and a pull factor and connects both to moving.
+mixup: Students may confuse this move with the Great Migration, when Black southerners moved north decades earlier.
+strategy: Draw an arrow on a map. Write a push at the start and a pull at the end.
+= 2023 Q7
+asks: Match causes and effects for events in the Middle East.
+answer: U.S. support for Israel led to a fuel shortage. A dispute over the Sinai led to the Camp David Accords. Conflict in Lebanon led to an attack on U.S. Marines.
+why: Each pair has a direct link. Oil producers punished support for Israel, Carter helped settle the Sinai dispute and Marines were serving as peacekeepers in Lebanon.
+mixup: All of these events involve the same region, so it is easy to pair the wrong ones.
+strategy: Learn one key word per event. Embargo, peace treaty, barracks.
+= 2025 Q18
+asks: Complete sentences about the causes of the Iran hostage crisis.
+answer: The exiled shah was allowed to travel to the United States for medical care. Iranian students objected to U.S. interference in their affairs.
+why: The United States had long supported the shah. His arrival made many Iranians fear more American involvement.
+mixup: The United States did place economic sanctions on Iran. Those came because of the crisis and did not cause it.
+strategy: Ask what happened first. A cause must come before the event.
+= 2023 Q52
+asks: Identify a goal of the Moral Majority.
+answer: A larger role for religion in public life.
+why: The group was a conservative Christian movement. It supported traditional families and opposed the Equal Rights Amendment.
+mixup: The word majority may suggest that the group supported every popular cause of the time. Its goals were conservative.
+strategy: Connect moral to religion and tradition. Rule out liberal goals.
+= 2026 Q38
+asks: Complete sentences about where the weapons and the money went in the Iran-Contra affair.
+answer: Weapons were sold to Iran. The money went to anti-communist rebels in Nicaragua.
+why: The name holds both parts. Iran received the weapons, and the Contras received the money.
+mixup: Iran and Iraq look alike in print. Lebanon is also connected, because Americans were held hostage there.
+strategy: Break the name in two. Iran is the buyer. Contra is the group that got the money.
